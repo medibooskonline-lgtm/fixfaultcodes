@@ -18,7 +18,7 @@ const i=langs.indexOf(lang),t=n=>labels[n][i],cat=c=>categories[c][i],link=(p,s)
 const brandLinks=brands.map(b=>link(brandPath(b),b)).join(' ');
 const catLinks=Object.keys(categories).map(c=>link(catPath(c),cat(c))).join(' ');
 const safety='<aside class="safety"><h2>'+t(6)+'</h2><p>'+t(7)+'</p></aside>';
-const cards=rs=>'<div class="cards">'+rs.map(r=>'<article class="code-card" data-brand="'+r.brand+'" data-category="'+r.category+'" data-search="'+esc([r.brand,r.code,cat(r.category),categories[r.category][0],r.status==='reference-listed'?issues[r.issue][i]:''].join(' ').toLowerCase())+'"><h2>'+link(codePath(r),r.brand+' '+r.code)+'</h2><p>'+esc(cat(r.category))+'</p><p>'+esc(r.status==='reference-listed'?issues[r.issue][i]:t(35))+'</p></article>').join('')+'</div>';
+const cards=rs=>'<div class="cards">'+rs.map(r=>'<article class="code-card" data-brand="'+r.brand+'" data-category="'+r.category+'" data-code="'+esc(r.code)+'" data-search="'+esc([r.brand,r.code,cat(r.category),categories[r.category][0],r.status==='reference-listed'?issues[r.issue][i]:''].join(' ').toLowerCase())+'"><h2>'+link(codePath(r),r.brand+' '+r.code)+'</h2><p>'+esc(cat(r.category))+'</p><p>'+esc(r.status==='reference-listed'?issues[r.issue][i]:t(35))+'</p></article>').join('')+'</div>';
 async function page(p,title,body,{faq=[],index=true,description=title}={}){
  const url=path(lang,p),canonical=origin+url;
  const alternates=langs.map(l=>'<link rel="alternate" hreflang="'+l+'" href="'+origin+path(l,p)+'">').join('')+'<link rel="alternate" hreflang="x-default" href="'+origin+p+'">';
@@ -35,11 +35,11 @@ for(const c of Object.keys(categories))await page(catPath(c),cat(c)+' | FixFault
 for(const r of records){
  const title=r.brand+' '+r.code+' — '+cat(r.category)+' | FixFaultCodes';
  if(r.status!=='reference-listed'){await page(codePath(r),title,'<h1>'+esc(r.brand+' '+r.code)+'</h1><p>'+t(35)+'</p>'+safety+'<p><a href="'+esc(r.source)+'">'+t(26)+'</a></p>'+link(brandPath(r.brand),r.brand),{index:false});continue;}
- const meaning=issues[r.issue][i],check=checks[r.issue]?.[0][i]||t(36),causes=checks[r.issue]?.[1][i]||t(38),parts=checks[r.issue]?.[2][i]||t(37);
- const faq=[[t(21),meaning+'. '+t(9)],[t(22),t(10)+'. '+t(19)],[t(23),check],[t(24),t(17)],[t(25),t(39)]];
+ const meaning=issues[r.issue][i],scope=r.scope?.[i]||t(9),specific=checks[r.issue],check=specific?.[0][i]||t(36),causes=specific?.[1][i]||meaning+'. '+t(38),parts=specific?.[2][i]||t(37);
+ const faq=[[t(21),meaning+'. '+scope+' '+t(9)],[t(22),t(10)+'. '+t(19)],[t(23),check],[t(24),t(17)],[t(25),t(39)]];
  // Five user-facing FAQ questions; last question uses the exact localized confirmation label.
  faq[4][0]=labels[25][i]===t(25)?labels[25][i]:t(25);
- const body='<p class="crumb">'+link('/',t(28))+' · '+link(brandPath(r.brand),r.brand)+' · '+link(catPath(r.category),cat(r.category))+'</p><h1>'+esc(r.brand+' '+r.code)+' — '+esc(cat(r.category))+'</h1><p class="severity">'+t(10)+'</p><h2>'+t(8)+'</h2><p>'+esc(meaning)+'. '+t(9)+'</p>'+safety+'<section><h2>'+t(11)+'</h2><p>'+esc(causes)+'</p><p>'+t(12)+'</p><h2>'+t(13)+'</h2><ol><li>'+t(14)+'</li><li>'+esc(check)+'</li><li>'+t(15)+'</li></ol><h2>'+t(16)+'</h2><p>'+esc(parts)+'</p><p>'+t(17)+'</p><div data-affiliate-slot hidden></div><h2>'+t(18)+'</h2><p>'+t(19)+'</p><h2>'+t(20)+'</h2>'+faq.map(([q,a])=>'<details><summary>'+esc(q)+'</summary><p>'+esc(a)+'</p></details>').join('')+'<h2>'+t(26)+'</h2><p><a href="'+esc(r.source)+'" rel="noopener noreferrer">'+esc(r.brand)+'</a></p></section>';
+ const body='<p class="crumb">'+link('/',t(28))+' · '+link(brandPath(r.brand),r.brand)+' · '+link(catPath(r.category),cat(r.category))+'</p><h1>'+esc(r.brand+' '+r.code)+' — '+esc(cat(r.category))+'</h1><p class="severity">'+t(10)+'</p><h2>'+t(8)+'</h2><p>'+esc(meaning)+'. '+t(9)+'</p><p class="scope">'+esc(scope)+'</p>'+safety+'<section><h2>'+t(11)+'</h2><p>'+esc(causes)+'</p><p>'+t(12)+'</p><h2>'+t(13)+'</h2><ol><li>'+t(14)+'</li><li>'+esc(check)+'</li><li>'+t(15)+'</li></ol><h2>'+t(16)+'</h2><p>'+esc(parts)+'</p><p>'+t(17)+'</p><div data-affiliate-slot hidden></div><h2>'+t(18)+'</h2><p>'+t(19)+'</p><h2>'+t(20)+'</h2>'+faq.map(([q,a])=>'<details><summary>'+esc(q)+'</summary><p>'+esc(a)+'</p></details>').join('')+'<h2>'+t(26)+'</h2><p><a href="'+esc(r.source)+'" rel="noopener noreferrer">'+esc(r.brand)+'</a> · <time datetime="2026-12-10">2026-12-10</time></p></section>';
  await page(codePath(r),title,body,{faq,description:meaning+'. '+r.brand+' '+r.code+' — '+cat(r.category)});
 }
 for(let j=0;j<legalRoutes.length;j++)await page('/'+legalRoutes[j]+'/',t(29+j)+' | FixFaultCodes','<h1>'+t(29+j)+'</h1><p>'+legal[j][i]+'</p><p>BICHARA SERVICES LLC · <a href="mailto:support@fixfaultcodes.com">support@fixfaultcodes.com</a></p>'+ (j===4?safety:''));
@@ -50,3 +50,4 @@ await writeFile(new URL('404.html',out),'<!doctype html><html lang="en"><head><m
 console.log(records.length+' total records, '+published.length+' reference-listed; '+all.length+' sitemap URLs');
 
 await writeFile(new URL('publication.json',out),JSON.stringify(all.map(x=>new URL(x).pathname)));
+await mkdir(new URL('../generated/',import.meta.url),{recursive:true});await writeFile(new URL('../generated/publication.mjs',import.meta.url),'export const publication='+JSON.stringify(all.map(x=>new URL(x).pathname))+';\n');
