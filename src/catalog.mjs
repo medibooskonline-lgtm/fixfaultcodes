@@ -8787,7 +8787,7 @@ export const records=[
     "brand": "Daikin",
     "category": "ac",
     "code": "J3",
-    "issue": "dischargeTemp",
+    "issue": "dischargePipeSensor",
     "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
     "scope": [
       "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
@@ -9454,5 +9454,149 @@ export const records=[
     "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "daikin-ac-mc"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F0 E2",
+    "issue": "suds",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F0_E2_-_Front_Load_Washer",
+    "scope": [
+      "Whirlpool front-load washer support; confirm exact model.",
+      "Assistance Whirlpool, lave-linge frontal ; vérifier le modèle.",
+      "دعم Whirlpool لغسالات التحميل الأمامي؛ تحقق من الطراز.",
+      "Soporte Whirlpool lavadora frontal; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f0-e2"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F0 E2",
+    "issue": "suds",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F0_E2_-_Front_Load_Washer",
+    "scope": [
+      "Maytag front-load washer support; confirm exact model.",
+      "Assistance Maytag, lave-linge frontal ; vérifier le modèle.",
+      "دعم Maytag لغسالات التحميل الأمامي؛ تحقق من الطراز.",
+      "Soporte Maytag lavadora frontal; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f0-e2"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F5 E1",
+    "issue": "doorSensor",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F5_E1_-_Front_Load_Washer",
+    "scope": [
+      "Whirlpool front-load washer support; confirm exact model.",
+      "Assistance Whirlpool, lave-linge frontal ; vérifier le modèle.",
+      "دعم Whirlpool لغسالات التحميل الأمامي؛ تحقق من الطراز.",
+      "Soporte Whirlpool lavadora frontal; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f5-e1"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F5 E1",
+    "issue": "doorSensor",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F5_E1_-_Front_Load_Washer",
+    "scope": [
+      "Maytag front-load washer support; confirm exact model.",
+      "Assistance Maytag, lave-linge frontal ; vérifier le modèle.",
+      "دعم Maytag لغسالات التحميل الأمامي؛ تحقق من الطراز.",
+      "Soporte Maytag lavadora frontal; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f5-e1"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F20",
+    "issue": "fill",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F20_-_Front_Load_Washer",
+    "scope": [
+      "Maytag front-load washer support; confirm exact model.",
+      "Assistance Maytag, lave-linge frontal ; vérifier le modèle.",
+      "دعم Maytag لغسالات التحميل الأمامي؛ تحقق من الطراز.",
+      "Soporte Maytag lavadora frontal; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f20"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F21",
+    "issue": "drain",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F21_-_Front_Load_Washer",
+    "scope": [
+      "Maytag front-load washer support; confirm exact model.",
+      "Assistance Maytag, lave-linge frontal ; vérifier le modèle.",
+      "دعم Maytag لغسالات التحميل الأمامي؛ تحقق من الطراز.",
+      "Soporte Maytag lavadora frontal; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f21"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F8 E3",
+    "issue": "overflow",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F8_E3_-_Front_Load_Washer",
+    "scope": [
+      "Whirlpool front-load washer support; confirm exact model.",
+      "Assistance Whirlpool, lave-linge frontal ; vérifier le modèle.",
+      "دعم Whirlpool لغسالات التحميل الأمامي؛ تحقق من الطراز.",
+      "Soporte Whirlpool lavadora frontal; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f8-e3"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F8 E3",
+    "issue": "overflow",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F8_E3_-_Front_Load_Washer",
+    "scope": [
+      "Maytag front-load washer support; confirm exact model.",
+      "Assistance Maytag, lave-linge frontal ; vérifier le modèle.",
+      "دعم Maytag لغسالات التحميل الأمامي؛ تحقق من الطراز.",
+      "Soporte Maytag lavadora frontal; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f8-e3"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F22",
+    "issue": "door",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F22_-_Front_Load_Washer",
+    "scope": [
+      "Maytag front-load washer support; confirm exact model.",
+      "Assistance Maytag, lave-linge frontal ; vérifier le modèle.",
+      "دعم Maytag لغسالات التحميل الأمامي؛ تحقق من الطراز.",
+      "Soporte Maytag lavadora frontal; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f22"
   }
 ];

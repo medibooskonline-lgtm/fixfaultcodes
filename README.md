@@ -34,3 +34,5 @@ Added 24 source-listed code records from retrieved LG front-load washer, Bosch d
 
 ## Phase 7 expansion continuation
 Added 117 source-listed records using Bosch US dishwasher support, LG US dryer support and Daikin SM-TS3 page 1 (visual matrix inspected). Total 591 records; 2468 expected sitemap URLs. Related display versions and model-specific warnings are counted as records, not independent mechanisms. Existing 14 brands retained. No fabricated OEM numbers, measurement values or prices; no new claims about search volume. Existing records not comprehensively re-audited. No DNS changes.
+
+Phase 7 final increment: 9 additional Whirlpool/Maytag front-load codes with individual manufacturer articles, reaching 600 source-listed records and 2,504 expected sitemap URLs. Expansion concentrated in five brands; all 14 retained. Technical validation is not independent certification of model compatibility or prior content. No DNS changes.

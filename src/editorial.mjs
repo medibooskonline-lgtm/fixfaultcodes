@@ -19,3 +19,5 @@ for(const [key,base] of Object.entries({"hubFlashing":"hubSoftware","indoorMemor
 byIssue.set('frozenWater',byIssue.get('fillDrain')||byIssue.get('fill'));byIssue.set('moistureSensor',byIssue.get('sensor'));
 
 for(const [key,base] of Object.entries({"sprayPosition":"diverter","steamFault":"heat","gasSupply":"control","lowWater":"fill","humidifierFault":"control","capacitySetting":"control","dischargeAirSensor":"sensor","humiditySensor":"sensor","reversingValve":"refrigerant","wetAlarm":"refrigerant","sensorWiring":"sensor","addressSetting":"control"})){if(!byIssue.has(base))throw Error('Missing profile '+base);byIssue.set(key,byIssue.get(base));}
+
+byIssue.set('dischargePipeSensor',byIssue.get('sensor'));
