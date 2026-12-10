@@ -9,3 +9,5 @@ const words=[
 export function editorialFor(record,i,meaning,category){const p=byIssue.get(record.issue);if(!p)throw Error('Missing editorial profile '+record.issue);const w=words[i];return {observation:p[0][i],cause:p[1][i],parts:p[2][i],heading:w[0],partHeading:w[1],partSteps:w.slice(2,5),verify:w[5],meta:record.brand+' '+record.code+' — '+category+': '+meaning+'. '+w[6],partFAQ:[w[7],w[8]+' '+p[2][i]]};}
 
 for(const [key,base] of Object.entries({"dryerHeat":"heat","frequency":"voltage","heaterSupply":"voltage","condenserFan":"fan","iceFan":"fan","iceSensor":"sensor","iceMotor":"motor","defrostHeat":"heat","powerInterrupted":"voltage","fridgeWarm":"fridgeFan","zeroCross":"control","inverterFault":"compressorCurrent"}))byIssue.set(key,byIssue.get(base));
+
+for(const [key,base] of Object.entries({"modeConflict":"control","phaseDetection":"voltage","installationConnection":"communication","indoorFan":"fan","outdoorFan":"fan","testRun":"communication","shortDrain":"drain","waterCold":"heat","washMotor":"motor"}))byIssue.set(key,byIssue.get(base));

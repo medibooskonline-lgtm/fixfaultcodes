@@ -3918,5 +3918,885 @@ export const records=[
     "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "midea-ac-pc49"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH04",
+    "issue": "drainLevel",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch04"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "FL",
+    "issue": "drainLevel",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-fl"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH05",
+    "issue": "communication",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch05"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "E0",
+    "issue": "communication",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-e0"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH53",
+    "issue": "communication",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch53"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH07",
+    "issue": "modeConflict",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch07"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH38",
+    "issue": "refrigerant",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch38"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH54",
+    "issue": "phaseDetection",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch54"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH61",
+    "issue": "overheat",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch61"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH34",
+    "issue": "overheat",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch34"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "P4",
+    "issue": "overheat",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-p4"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "P6",
+    "issue": "overheat",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-p6"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "P7",
+    "issue": "overheat",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-p7"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "P8",
+    "issue": "overheat",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-p8"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH66",
+    "issue": "installationConnection",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch66"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH10",
+    "issue": "indoorFan",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch10"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "E6",
+    "issue": "indoorFan",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-e6"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH67",
+    "issue": "outdoorFan",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch67"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "EF",
+    "issue": "outdoorFan",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ef"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH90",
+    "issue": "testRun",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch90"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH91",
+    "issue": "testRun",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch91"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH93",
+    "issue": "communication",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch93"
+  },
+  {
+    "brand": "GE",
+    "category": "dishwasher",
+    "code": "C1",
+    "issue": "drain",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673",
+    "scope": [
+      "GE support for applicable electronic-control models; confirm the exact appliance manual.",
+      "Assistance GE pour modèles électroniques concernés ; vérifiez la notice exacte.",
+      "دعم GE للطرازات الإلكترونية المعنية؛ تحقق من الدليل الدقيق.",
+      "Soporte GE para modelos electrónicos aplicables; confirma manual exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-dishwasher-c1"
+  },
+  {
+    "brand": "GE",
+    "category": "dishwasher",
+    "code": "C2",
+    "issue": "drain",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673",
+    "scope": [
+      "GE support for applicable electronic-control models; confirm the exact appliance manual.",
+      "Assistance GE pour modèles électroniques concernés ; vérifiez la notice exacte.",
+      "دعم GE للطرازات الإلكترونية المعنية؛ تحقق من الدليل الدقيق.",
+      "Soporte GE para modelos electrónicos aplicables; confirma manual exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-dishwasher-c2"
+  },
+  {
+    "brand": "GE",
+    "category": "dishwasher",
+    "code": "C3",
+    "issue": "drain",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673",
+    "scope": [
+      "GE support for applicable electronic-control models; confirm the exact appliance manual.",
+      "Assistance GE pour modèles électroniques concernés ; vérifiez la notice exacte.",
+      "دعم GE للطرازات الإلكترونية المعنية؛ تحقق من الدليل الدقيق.",
+      "Soporte GE para modelos electrónicos aplicables; confirma manual exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-dishwasher-c3"
+  },
+  {
+    "brand": "GE",
+    "category": "dishwasher",
+    "code": "C4",
+    "issue": "overflow",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673",
+    "scope": [
+      "GE support for applicable electronic-control models; confirm the exact appliance manual.",
+      "Assistance GE pour modèles électroniques concernés ; vérifiez la notice exacte.",
+      "دعم GE للطرازات الإلكترونية المعنية؛ تحقق من الدليل الدقيق.",
+      "Soporte GE para modelos electrónicos aplicables; confirma manual exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-dishwasher-c4"
+  },
+  {
+    "brand": "GE",
+    "category": "dishwasher",
+    "code": "C5",
+    "issue": "shortDrain",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673",
+    "scope": [
+      "GE support for applicable electronic-control models; confirm the exact appliance manual.",
+      "Assistance GE pour modèles électroniques concernés ; vérifiez la notice exacte.",
+      "دعم GE للطرازات الإلكترونية المعنية؛ تحقق من الدليل الدقيق.",
+      "Soporte GE para modelos electrónicos aplicables; confirma manual exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-dishwasher-c5"
+  },
+  {
+    "brand": "GE",
+    "category": "dishwasher",
+    "code": "C6",
+    "issue": "waterCold",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673",
+    "scope": [
+      "GE support for applicable electronic-control models; confirm the exact appliance manual.",
+      "Assistance GE pour modèles électroniques concernés ; vérifiez la notice exacte.",
+      "دعم GE للطرازات الإلكترونية المعنية؛ تحقق من الدليل الدقيق.",
+      "Soporte GE para modelos electrónicos aplicables; confirma manual exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-dishwasher-c6"
+  },
+  {
+    "brand": "GE",
+    "category": "dishwasher",
+    "code": "C7",
+    "issue": "sensor",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673",
+    "scope": [
+      "GE support for applicable electronic-control models; confirm the exact appliance manual.",
+      "Assistance GE pour modèles électroniques concernés ; vérifiez la notice exacte.",
+      "دعم GE للطرازات الإلكترونية المعنية؛ تحقق من الدليل الدقيق.",
+      "Soporte GE para modelos electrónicos aplicables; confirma manual exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-dishwasher-c7"
+  },
+  {
+    "brand": "GE",
+    "category": "dishwasher",
+    "code": "C8",
+    "issue": "dispenser",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673",
+    "scope": [
+      "GE support for applicable electronic-control models; confirm the exact appliance manual.",
+      "Assistance GE pour modèles électroniques concernés ; vérifiez la notice exacte.",
+      "دعم GE للطرازات الإلكترونية المعنية؛ تحقق من الدليل الدقيق.",
+      "Soporte GE para modelos electrónicos aplicables; confirma manual exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-dishwasher-c8"
+  },
+  {
+    "brand": "GE",
+    "category": "dishwasher",
+    "code": "PF",
+    "issue": "powerInterrupted",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673",
+    "scope": [
+      "GE support for applicable electronic-control models; confirm the exact appliance manual.",
+      "Assistance GE pour modèles électroniques concernés ; vérifiez la notice exacte.",
+      "دعم GE للطرازات الإلكترونية المعنية؛ تحقق من الدليل الدقيق.",
+      "Soporte GE para modelos electrónicos aplicables; confirma manual exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-dishwasher-pf"
+  },
+  {
+    "brand": "GE",
+    "category": "dishwasher",
+    "code": "FTD",
+    "issue": "drain",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673",
+    "scope": [
+      "GE support for applicable electronic-control models; confirm the exact appliance manual.",
+      "Assistance GE pour modèles électroniques concernés ; vérifiez la notice exacte.",
+      "دعم GE للطرازات الإلكترونية المعنية؛ تحقق من الدليل الدقيق.",
+      "Soporte GE para modelos electrónicos aplicables; confirma manual exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-dishwasher-ftd"
+  },
+  {
+    "brand": "GE",
+    "category": "dishwasher",
+    "code": "F56",
+    "issue": "drain",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673",
+    "scope": [
+      "GE support for applicable electronic-control models; confirm the exact appliance manual.",
+      "Assistance GE pour modèles électroniques concernés ; vérifiez la notice exacte.",
+      "دعم GE للطرازات الإلكترونية المعنية؛ تحقق من الدليل الدقيق.",
+      "Soporte GE para modelos electrónicos aplicables; confirma manual exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-dishwasher-f56"
+  },
+  {
+    "brand": "GE",
+    "category": "dishwasher",
+    "code": "LEAK DETECTED",
+    "issue": "leak",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673",
+    "scope": [
+      "GE support for applicable electronic-control models; confirm the exact appliance manual.",
+      "Assistance GE pour modèles électroniques concernés ; vérifiez la notice exacte.",
+      "دعم GE للطرازات الإلكترونية المعنية؛ تحقق من الدليل الدقيق.",
+      "Soporte GE para modelos electrónicos aplicables; confirma manual exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-dishwasher-leak-detected"
+  },
+  {
+    "brand": "GE",
+    "category": "dishwasher",
+    "code": "H2O",
+    "issue": "fill",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673",
+    "scope": [
+      "GE support for applicable electronic-control models; confirm the exact appliance manual.",
+      "Assistance GE pour modèles électroniques concernés ; vérifiez la notice exacte.",
+      "دعم GE للطرازات الإلكترونية المعنية؛ تحقق من الدليل الدقيق.",
+      "Soporte GE para modelos electrónicos aplicables; confirma manual exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-dishwasher-h2o"
+  },
+  {
+    "brand": "GE",
+    "category": "dishwasher",
+    "code": "PrS",
+    "issue": "pressure",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673",
+    "scope": [
+      "GE support for applicable electronic-control models; confirm the exact appliance manual.",
+      "Assistance GE pour modèles électroniques concernés ; vérifiez la notice exacte.",
+      "دعم GE للطرازات الإلكترونية المعنية؛ تحقق من الدليل الدقيق.",
+      "Soporte GE para modelos electrónicos aplicables; confirma manual exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-dishwasher-prs"
+  },
+  {
+    "brand": "GE",
+    "category": "washer",
+    "code": "H2O SUPPLY",
+    "issue": "fill",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=35949",
+    "scope": [
+      "GE support for applicable electronic-control models; confirm the exact appliance manual.",
+      "Assistance GE pour modèles électroniques concernés ; vérifiez la notice exacte.",
+      "دعم GE للطرازات الإلكترونية المعنية؛ تحقق من الدليل الدقيق.",
+      "Soporte GE para modelos electrónicos aplicables; confirma manual exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-washer-h2o-supply"
+  },
+  {
+    "brand": "GE",
+    "category": "washer",
+    "code": "IE",
+    "issue": "fill",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=35949",
+    "scope": [
+      "GE support for applicable electronic-control models; confirm the exact appliance manual.",
+      "Assistance GE pour modèles électroniques concernés ; vérifiez la notice exacte.",
+      "دعم GE للطرازات الإلكترونية المعنية؛ تحقق من الدليل الدقيق.",
+      "Soporte GE para modelos electrónicos aplicables; confirma manual exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-washer-ie"
+  },
+  {
+    "brand": "Electrolux",
+    "category": "dishwasher",
+    "code": "i50",
+    "issue": "washMotor",
+    "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
+    "scope": [
+      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "electrolux-dishwasher-i50"
+  },
+  {
+    "brand": "Electrolux",
+    "category": "dishwasher",
+    "code": "i51",
+    "issue": "washMotor",
+    "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
+    "scope": [
+      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "electrolux-dishwasher-i51"
+  },
+  {
+    "brand": "Electrolux",
+    "category": "dishwasher",
+    "code": "i52",
+    "issue": "washMotor",
+    "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
+    "scope": [
+      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "electrolux-dishwasher-i52"
+  },
+  {
+    "brand": "Electrolux",
+    "category": "dishwasher",
+    "code": "i53",
+    "issue": "washMotor",
+    "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
+    "scope": [
+      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "electrolux-dishwasher-i53"
+  },
+  {
+    "brand": "Electrolux",
+    "category": "dishwasher",
+    "code": "i54",
+    "issue": "washMotor",
+    "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
+    "scope": [
+      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "electrolux-dishwasher-i54"
+  },
+  {
+    "brand": "Electrolux",
+    "category": "dishwasher",
+    "code": "i55",
+    "issue": "washMotor",
+    "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
+    "scope": [
+      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "electrolux-dishwasher-i55"
+  },
+  {
+    "brand": "Electrolux",
+    "category": "dishwasher",
+    "code": "i56",
+    "issue": "washMotor",
+    "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
+    "scope": [
+      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "electrolux-dishwasher-i56"
+  },
+  {
+    "brand": "Electrolux",
+    "category": "dishwasher",
+    "code": "i57",
+    "issue": "washMotor",
+    "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
+    "scope": [
+      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "electrolux-dishwasher-i57"
+  },
+  {
+    "brand": "Electrolux",
+    "category": "dishwasher",
+    "code": "i58",
+    "issue": "washMotor",
+    "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
+    "scope": [
+      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "electrolux-dishwasher-i58"
+  },
+  {
+    "brand": "Electrolux",
+    "category": "dishwasher",
+    "code": "i59",
+    "issue": "washMotor",
+    "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
+    "scope": [
+      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "electrolux-dishwasher-i59"
+  },
+  {
+    "brand": "Electrolux",
+    "category": "dishwasher",
+    "code": "i5A",
+    "issue": "washMotor",
+    "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
+    "scope": [
+      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "electrolux-dishwasher-i5a"
+  },
+  {
+    "brand": "Electrolux",
+    "category": "dishwasher",
+    "code": "i5B",
+    "issue": "washMotor",
+    "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
+    "scope": [
+      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "electrolux-dishwasher-i5b"
+  },
+  {
+    "brand": "Electrolux",
+    "category": "dishwasher",
+    "code": "i5H",
+    "issue": "washMotor",
+    "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
+    "scope": [
+      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "electrolux-dishwasher-i5h"
+  },
+  {
+    "brand": "Electrolux",
+    "category": "dishwasher",
+    "code": "i5C",
+    "issue": "washMotor",
+    "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
+    "scope": [
+      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "electrolux-dishwasher-i5c"
+  },
+  {
+    "brand": "Electrolux",
+    "category": "dishwasher",
+    "code": "i5D",
+    "issue": "washMotor",
+    "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
+    "scope": [
+      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "electrolux-dishwasher-i5d"
+  },
+  {
+    "brand": "Electrolux",
+    "category": "dishwasher",
+    "code": "i5E",
+    "issue": "washMotor",
+    "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
+    "scope": [
+      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "electrolux-dishwasher-i5e"
+  },
+  {
+    "brand": "Electrolux",
+    "category": "dishwasher",
+    "code": "i5F",
+    "issue": "washMotor",
+    "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
+    "scope": [
+      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "electrolux-dishwasher-i5f"
   }
 ];
