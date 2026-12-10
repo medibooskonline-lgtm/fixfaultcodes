@@ -7198,5 +7198,389 @@ export const records=[
     "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "maytag-washer-pf"
+  },
+  {
+    "brand": "LG",
+    "category": "washer",
+    "code": "E03",
+    "issue": "drain",
+    "source": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20155069413456",
+    "scope": [
+      "LG front-load washer support; confirm exact model and display.",
+      "Assistance LG, lave-linge frontal ; vérifier le modèle exact.",
+      "دعم LG، غسالات التحميل الأمامي؛ تحقق من الطراز الدقيق.",
+      "Soporte LG, lavadora frontal; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-washer-e03"
+  },
+  {
+    "brand": "LG",
+    "category": "washer",
+    "code": "E21",
+    "issue": "drain",
+    "source": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20155069413456",
+    "scope": [
+      "LG front-load washer support; confirm exact model and display.",
+      "Assistance LG, lave-linge frontal ; vérifier le modèle exact.",
+      "دعم LG، غسالات التحميل الأمامي؛ تحقق من الطراز الدقيق.",
+      "Soporte LG, lavadora frontal; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-washer-e21"
+  },
+  {
+    "brand": "LG",
+    "category": "washer",
+    "code": "E02",
+    "issue": "fill",
+    "source": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20155069413456",
+    "scope": [
+      "LG front-load washer support; confirm exact model and display.",
+      "Assistance LG, lave-linge frontal ; vérifier le modèle exact.",
+      "دعم LG، غسالات التحميل الأمامي؛ تحقق من الطراز الدقيق.",
+      "Soporte LG, lavadora frontal; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-washer-e02"
+  },
+  {
+    "brand": "LG",
+    "category": "washer",
+    "code": "E10",
+    "issue": "fill",
+    "source": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20155069413456",
+    "scope": [
+      "LG front-load washer support; confirm exact model and display.",
+      "Assistance LG, lave-linge frontal ; vérifier le modèle exact.",
+      "دعم LG، غسالات التحميل الأمامي؛ تحقق من الطراز الدقيق.",
+      "Soporte LG, lavadora frontal; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-washer-e10"
+  },
+  {
+    "brand": "LG",
+    "category": "washer",
+    "code": "dE1",
+    "issue": "door",
+    "source": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20155069413456",
+    "scope": [
+      "LG front-load washer support; confirm exact model and display.",
+      "Assistance LG, lave-linge frontal ; vérifier le modèle exact.",
+      "دعم LG، غسالات التحميل الأمامي؛ تحقق من الطراز الدقيق.",
+      "Soporte LG, lavadora frontal; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-washer-de1"
+  },
+  {
+    "brand": "LG",
+    "category": "washer",
+    "code": "dE2",
+    "issue": "door",
+    "source": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20155069413456",
+    "scope": [
+      "LG front-load washer support; confirm exact model and display.",
+      "Assistance LG, lave-linge frontal ; vérifier le modèle exact.",
+      "دعم LG، غسالات التحميل الأمامي؛ تحقق من الطراز الدقيق.",
+      "Soporte LG, lavadora frontal; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-washer-de2"
+  },
+  {
+    "brand": "LG",
+    "category": "washer",
+    "code": "E01",
+    "issue": "door",
+    "source": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20155069413456",
+    "scope": [
+      "LG front-load washer support; confirm exact model and display.",
+      "Assistance LG, lave-linge frontal ; vérifier le modèle exact.",
+      "دعم LG، غسالات التحميل الأمامي؛ تحقق من الطراز الدقيق.",
+      "Soporte LG, lavadora frontal; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-washer-e01"
+  },
+  {
+    "brand": "LG",
+    "category": "washer",
+    "code": "E30",
+    "issue": "door",
+    "source": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20155069413456",
+    "scope": [
+      "LG front-load washer support; confirm exact model and display.",
+      "Assistance LG, lave-linge frontal ; vérifier le modèle exact.",
+      "دعم LG، غسالات التحميل الأمامي؛ تحقق من الطراز الدقيق.",
+      "Soporte LG, lavadora frontal; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-washer-e30"
+  },
+  {
+    "brand": "LG",
+    "category": "washer",
+    "code": "E04",
+    "issue": "overflow",
+    "source": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20155069413456",
+    "scope": [
+      "LG front-load washer support; confirm exact model and display.",
+      "Assistance LG, lave-linge frontal ; vérifier le modèle exact.",
+      "دعم LG، غسالات التحميل الأمامي؛ تحقق من الطراز الدقيق.",
+      "Soporte LG, lavadora frontal; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-washer-e04"
+  },
+  {
+    "brand": "LG",
+    "category": "washer",
+    "code": "E12",
+    "issue": "overflow",
+    "source": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20155069413456",
+    "scope": [
+      "LG front-load washer support; confirm exact model and display.",
+      "Assistance LG, lave-linge frontal ; vérifier le modèle exact.",
+      "دعم LG، غسالات التحميل الأمامي؛ تحقق من الطراز الدقيق.",
+      "Soporte LG, lavadora frontal; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-washer-e12"
+  },
+  {
+    "brand": "LG",
+    "category": "washer",
+    "code": "E33",
+    "issue": "pressure",
+    "source": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20155069413456",
+    "scope": [
+      "LG front-load washer support; confirm exact model and display.",
+      "Assistance LG, lave-linge frontal ; vérifier le modèle exact.",
+      "دعم LG، غسالات التحميل الأمامي؛ تحقق من الطراز الدقيق.",
+      "Soporte LG, lavadora frontal; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-washer-e33"
+  },
+  {
+    "brand": "LG",
+    "category": "washer",
+    "code": "PF",
+    "issue": "powerInterrupted",
+    "source": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20155069413456",
+    "scope": [
+      "LG front-load washer support; confirm exact model and display.",
+      "Assistance LG, lave-linge frontal ; vérifier le modèle exact.",
+      "دعم LG، غسالات التحميل الأمامي؛ تحقق من الطراز الدقيق.",
+      "Soporte LG, lavadora frontal; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-washer-pf"
+  },
+  {
+    "brand": "LG",
+    "category": "washer",
+    "code": "dHE",
+    "issue": "dryerSystem",
+    "source": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20155069413456",
+    "scope": [
+      "LG front-load washer support; confirm exact model and display.",
+      "Assistance LG, lave-linge frontal ; vérifier le modèle exact.",
+      "دعم LG، غسالات التحميل الأمامي؛ تحقق من الطراز الدقيق.",
+      "Soporte LG, lavadora frontal; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-washer-dhe"
+  },
+  {
+    "brand": "LG",
+    "category": "washer",
+    "code": "Sud",
+    "issue": "suds",
+    "source": "https://www.lg.com/us/support/help-library/lg-washer-error-code-list--20155069413456",
+    "scope": [
+      "LG front-load washer support; confirm exact model and display.",
+      "Assistance LG, lave-linge frontal ; vérifier le modèle exact.",
+      "دعم LG، غسالات التحميل الأمامي؛ تحقق من الطراز الدقيق.",
+      "Soporte LG, lavadora frontal; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-washer-sud"
+  },
+  {
+    "brand": "LG",
+    "category": "washer",
+    "code": "dE4",
+    "issue": "door",
+    "source": "https://www.lg.com/africa/support/product-help/CT20080042-20152500935884",
+    "scope": [
+      "LG front-load washer common messages; confirm exact model and display.",
+      "Assistance LG, lave-linge frontal ; vérifier le modèle exact.",
+      "دعم LG، غسالات التحميل الأمامي؛ تحقق من الطراز الدقيق.",
+      "Soporte LG, lavadora frontal; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-washer-de4"
+  },
+  {
+    "brand": "LG",
+    "category": "washer",
+    "code": "FF",
+    "issue": "frozenWater",
+    "source": "https://www.lg.com/africa/support/product-help/CT20080042-20152500935884",
+    "scope": [
+      "LG front-load washer common messages; confirm exact model and display.",
+      "Assistance LG, lave-linge frontal ; vérifier le modèle exact.",
+      "دعم LG، غسالات التحميل الأمامي؛ تحقق من الطراز الدقيق.",
+      "Soporte LG, lavadora frontal; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-washer-ff"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dryer",
+    "code": "E01",
+    "issue": "filter",
+    "source": "https://www.bosch-home.com/eg/en/service/get-support/28_support_error_codes_dryers_seo_update",
+    "scope": [
+      "Bosch regional dryer support; confirm exact model and display.",
+      "Assistance Bosch, sèche-linge ; vérifier le modèle exact.",
+      "دعم Bosch، مجففات الملابس؛ تحقق من الطراز الدقيق.",
+      "Soporte Bosch, secadora; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dryer-e01"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dryer",
+    "code": "E02",
+    "issue": "filter",
+    "source": "https://www.bosch-home.com/eg/en/service/get-support/28_support_error_codes_dryers_seo_update",
+    "scope": [
+      "Bosch regional dryer support; confirm exact model and display.",
+      "Assistance Bosch, sèche-linge ; vérifier le modèle exact.",
+      "دعم Bosch، مجففات الملابس؛ تحقق من الطراز الدقيق.",
+      "Soporte Bosch, secadora; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dryer-e02"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dryer",
+    "code": "E03",
+    "issue": "drainSetup",
+    "source": "https://www.bosch-home.com/eg/en/service/get-support/28_support_error_codes_dryers_seo_update",
+    "scope": [
+      "Bosch regional dryer support; confirm exact model and display.",
+      "Assistance Bosch, sèche-linge ; vérifier le modèle exact.",
+      "دعم Bosch، مجففات الملابس؛ تحقق من الطراز الدقيق.",
+      "Soporte Bosch, secadora; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dryer-e03"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dryer",
+    "code": "E06",
+    "issue": "heat",
+    "source": "https://www.bosch-home.com/eg/en/service/get-support/28_support_error_codes_dryers_seo_update",
+    "scope": [
+      "Bosch regional dryer support; confirm exact model and display.",
+      "Assistance Bosch, sèche-linge ; vérifier le modèle exact.",
+      "دعم Bosch، مجففات الملابس؛ تحقق من الطراز الدقيق.",
+      "Soporte Bosch, secadora; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dryer-e06"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dryer",
+    "code": "E56",
+    "issue": "moistureSensor",
+    "source": "https://www.bosch-home.com/us/en/c/spotlight/blt56ded3b491bda225/owner-support/dryers/error-codes",
+    "scope": [
+      "Bosch US dryer support; confirm exact model and display.",
+      "Assistance Bosch, sèche-linge ; vérifier le modèle exact.",
+      "دعم Bosch، مجففات الملابس؛ تحقق من الطراز الدقيق.",
+      "Soporte Bosch, secadora; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dryer-e56"
+  },
+  {
+    "brand": "GE",
+    "category": "fridge",
+    "code": "FF",
+    "issue": "fridgeWarm",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16912",
+    "scope": [
+      "GE refrigerator models equipped with diagnostic display; confirm exact model and display.",
+      "Assistance GE, réfrigérateur avec afficheur de diagnostic ; vérifier le modèle exact.",
+      "دعم GE، ثلاجات بشاشة تشخيص؛ تحقق من الطراز الدقيق.",
+      "Soporte GE, frigorífico con pantalla de diagnóstico; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-fridge-ff"
+  },
+  {
+    "brand": "GE",
+    "category": "fridge",
+    "code": "PF",
+    "issue": "powerInterrupted",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16912",
+    "scope": [
+      "GE refrigerator models equipped with diagnostic display; confirm exact model and display.",
+      "Assistance GE, réfrigérateur avec afficheur de diagnostic ; vérifier le modèle exact.",
+      "دعم GE، ثلاجات بشاشة تشخيص؛ تحقق من الطراز الدقيق.",
+      "Soporte GE, frigorífico con pantalla de diagnóstico; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-fridge-pf"
+  },
+  {
+    "brand": "GE",
+    "category": "fridge",
+    "code": "CI",
+    "issue": "iceFunction",
+    "source": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16912",
+    "scope": [
+      "GE refrigerator models equipped with diagnostic display; confirm exact model and display.",
+      "Assistance GE, réfrigérateur avec afficheur de diagnostic ; vérifier le modèle exact.",
+      "دعم GE، ثلاجات بشاشة تشخيص؛ تحقق من الطراز الدقيق.",
+      "Soporte GE, frigorífico con pantalla de diagnóstico; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "ge-fridge-ci"
   }
 ];
