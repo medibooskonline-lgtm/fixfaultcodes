@@ -4,6 +4,9 @@ export function indexingAllowed(request,env={}){const u=new URL(request.url),hos
 export async function onRequest(context){
  const url=new URL(context.request.url),live=indexingAllowed(context.request,context.env);
  if(url.hostname==='www.fixfaultcodes.com'){url.hostname='fixfaultcodes.com';url.protocol='https:';url.port='';return new Response(null,{status:301,headers:{Location:url.toString(),'X-Robots-Tag':live?'index, follow':'noindex, nofollow'}});}
+ const aliases={'/samsung/4e':'/codes/samsung-washer-4e/','/bosch/e15':'/codes/bosch-dishwasher-e15/'};
+ const match=url.pathname.match(/^(\/(?:fr|ar|es))?(\/[^/]+\/[^/]+)\/?$/);
+ if(match&&Object.hasOwn(aliases,match[2])){url.pathname=(match[1]||'')+aliases[match[2]];return new Response(null,{status:301,headers:{Location:url.toString(),'X-Robots-Tag':live?'index, follow':'noindex, nofollow'}});}
  const response=await context.next(),headers=new Headers(response.headers),html=headers.get('Content-Type')?.includes('text/html'),publishable=paths.has(url.pathname)||paths.has(url.pathname+'/'),index=live&&response.ok&&(html?publishable:['/sitemap.xml','/robots.txt','/ads.txt'].includes(url.pathname));
  headers.set('X-Robots-Tag',index?'index, follow':'noindex, nofollow');
  if(url.pathname==='/ads.txt'&&response.ok)headers.set('Content-Type','text/plain; charset=utf-8');
