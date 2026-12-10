@@ -2334,5 +2334,1589 @@ export const records=[
     "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dryer-e40"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "9C1",
+    "issue": "voltage",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-9c1"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "9E",
+    "issue": "voltage",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-9e"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "2E",
+    "issue": "voltage",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-2e"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "9E1",
+    "issue": "voltage",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-9e1"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "bE",
+    "issue": "keypanel",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-be"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "bE2",
+    "issue": "keypanel",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-be2"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "bC2",
+    "issue": "keypanel",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-bc2"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "6E",
+    "issue": "keypanel",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-6e"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "6E2",
+    "issue": "keypanel",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-6e2"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "6C2",
+    "issue": "keypanel",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-6c2"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "dC",
+    "issue": "door",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-dc"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "dE",
+    "issue": "door",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-de"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "dF",
+    "issue": "door",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-df"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "d0",
+    "issue": "door",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-d0"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "1 DC",
+    "issue": "door",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-1-dc"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "1 dF",
+    "issue": "door",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-1-df"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "tS",
+    "issue": "sensor",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-ts"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "tC",
+    "issue": "sensor",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-tc"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "t0",
+    "issue": "sensor",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-t0"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "tE",
+    "issue": "sensor",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-te"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "tE3",
+    "issue": "sensor",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-te3"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "tC5",
+    "issue": "sensor",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-tc5"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "tCS",
+    "issue": "sensor",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-tcs"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "1 tC",
+    "issue": "sensor",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-1-tc"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "1tC5",
+    "issue": "sensor",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-1tc5"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "1tCS",
+    "issue": "sensor",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-1tcs"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "HC",
+    "issue": "dryerHeat",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-hc"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "hE",
+    "issue": "dryerHeat",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-he"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "HC4",
+    "issue": "dryerHeat",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-hc4"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "1 HC",
+    "issue": "dryerHeat",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-1-hc"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "AC",
+    "issue": "communication",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-ac"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "Et",
+    "issue": "communication",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-et"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "AE",
+    "issue": "communication",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-ae"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "EEE",
+    "issue": "communication",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-eee"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "AE4",
+    "issue": "communication",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-ae4"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "AE3",
+    "issue": "communication",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-ae3"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "AE5",
+    "issue": "communication",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-ae5"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "E3",
+    "issue": "communication",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-e3"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "1 AC",
+    "issue": "communication",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-1-ac"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "FC",
+    "issue": "frequency",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-fc"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "FE",
+    "issue": "frequency",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-fe"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "1 FC",
+    "issue": "frequency",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-1-fc"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "3C",
+    "issue": "motor",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-3c"
+  },
+  {
+    "brand": "Samsung",
+    "category": "dryer",
+    "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
+    "code": "1 AC7",
+    "issue": "control",
+    "scope": [
+      "Samsung manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Samsung؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-dryer-1-ac7"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-codes-CT10000011-20152310891742",
+    "code": "tE1",
+    "issue": "sensor",
+    "scope": [
+      "LG manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant LG ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة LG؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante LG; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-te1"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-codes-CT10000011-20152310891742",
+    "code": "tE3",
+    "issue": "sensor",
+    "scope": [
+      "LG manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant LG ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة LG؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante LG; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-te3"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-codes-CT10000011-20152310891742",
+    "code": "nP",
+    "issue": "heaterSupply",
+    "scope": [
+      "LG manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant LG ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة LG؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante LG; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-np"
+  },
+  {
+    "brand": "LG",
+    "category": "fridge",
+    "source": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+    "code": "CF",
+    "issue": "condenserFan",
+    "scope": [
+      "LG manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant LG ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة LG؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante LG; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-fridge-cf"
+  },
+  {
+    "brand": "LG",
+    "category": "fridge",
+    "source": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+    "code": "CO",
+    "issue": "communication",
+    "scope": [
+      "LG manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant LG ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة LG؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante LG; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-fridge-co"
+  },
+  {
+    "brand": "LG",
+    "category": "fridge",
+    "source": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+    "code": "FF",
+    "issue": "freezerFan",
+    "scope": [
+      "LG manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant LG ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة LG؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante LG; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-fridge-ff"
+  },
+  {
+    "brand": "LG",
+    "category": "fridge",
+    "source": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+    "code": "IF",
+    "issue": "iceFan",
+    "scope": [
+      "LG manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant LG ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة LG؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante LG; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-fridge-if"
+  },
+  {
+    "brand": "LG",
+    "category": "fridge",
+    "source": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+    "code": "IS",
+    "issue": "iceSensor",
+    "scope": [
+      "LG manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant LG ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة LG؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante LG; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-fridge-is"
+  },
+  {
+    "brand": "LG",
+    "category": "fridge",
+    "source": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+    "code": "It",
+    "issue": "iceMotor",
+    "scope": [
+      "LG manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant LG ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة LG؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante LG; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-fridge-it"
+  },
+  {
+    "brand": "LG",
+    "category": "fridge",
+    "source": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+    "code": "rS",
+    "issue": "sensor",
+    "scope": [
+      "LG manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant LG ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة LG؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante LG; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-fridge-rs"
+  },
+  {
+    "brand": "LG",
+    "category": "fridge",
+    "source": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+    "code": "dS",
+    "issue": "defrostSensor",
+    "scope": [
+      "LG manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant LG ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة LG؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante LG; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-fridge-ds"
+  },
+  {
+    "brand": "LG",
+    "category": "fridge",
+    "source": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+    "code": "rT",
+    "issue": "roomThermistor",
+    "scope": [
+      "LG manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant LG ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة LG؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante LG; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-fridge-rt"
+  },
+  {
+    "brand": "LG",
+    "category": "fridge",
+    "source": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+    "code": "dH",
+    "issue": "defrostHeat",
+    "scope": [
+      "LG manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant LG ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة LG؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante LG; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-fridge-dh"
+  },
+  {
+    "brand": "LG",
+    "category": "fridge",
+    "source": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+    "code": "FdH",
+    "issue": "defrostHeat",
+    "scope": [
+      "LG manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant LG ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة LG؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante LG; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-fridge-fdh"
+  },
+  {
+    "brand": "LG",
+    "category": "fridge",
+    "source": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096",
+    "code": "dHF",
+    "issue": "defrostHeat",
+    "scope": [
+      "LG manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant LG ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة LG؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante LG; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-fridge-dhf"
+  },
+  {
+    "brand": "KitchenAid",
+    "category": "dishwasher",
+    "source": "https://producthelp.kitchenaid.com/Dishwashers/Product_Info/Dishwasher_Product_Assistance/Dishwasher_Error_Codes_-_Reading",
+    "code": "F8E4",
+    "issue": "leak",
+    "scope": [
+      "KitchenAid manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant KitchenAid ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة KitchenAid؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante KitchenAid; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "kitchenaid-dishwasher-f8e4"
+  },
+  {
+    "brand": "KitchenAid",
+    "category": "dishwasher",
+    "source": "https://producthelp.kitchenaid.com/Dishwashers/Product_Info/Dishwasher_Product_Assistance/Dishwasher_Error_Codes_-_Reading",
+    "code": "F7E2",
+    "issue": "motor",
+    "scope": [
+      "KitchenAid manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant KitchenAid ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة KitchenAid؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante KitchenAid; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "kitchenaid-dishwasher-f7e2"
+  },
+  {
+    "brand": "KitchenAid",
+    "category": "dishwasher",
+    "source": "https://producthelp.kitchenaid.com/Dishwashers/Product_Info/Dishwasher_Product_Assistance/Dishwasher_Error_Codes_-_Reading",
+    "code": "F9E1",
+    "issue": "drain",
+    "scope": [
+      "KitchenAid manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant KitchenAid ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة KitchenAid؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante KitchenAid; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "kitchenaid-dishwasher-f9e1"
+  },
+  {
+    "brand": "KitchenAid",
+    "category": "dishwasher",
+    "source": "https://producthelp.kitchenaid.com/Dishwashers/Product_Info/Dishwasher_Product_Assistance/Dishwasher_Error_Codes_-_Reading",
+    "code": "F6E1",
+    "issue": "communication",
+    "scope": [
+      "KitchenAid manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant KitchenAid ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة KitchenAid؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante KitchenAid; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "kitchenaid-dishwasher-f6e1"
+  },
+  {
+    "brand": "KitchenAid",
+    "category": "dishwasher",
+    "source": "https://producthelp.kitchenaid.com/Dishwashers/Product_Info/Dishwasher_Product_Assistance/Dishwasher_Error_Codes_-_Reading",
+    "code": "H20",
+    "issue": "fill",
+    "scope": [
+      "KitchenAid manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant KitchenAid ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة KitchenAid؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante KitchenAid; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "kitchenaid-dishwasher-h20"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "dryer",
+    "source": "https://producthelp.whirlpool.com/Laundry/Dryers/Product_Info/Dryer_Product_Assistance/Error_Codes_in_Dryers",
+    "code": "AF",
+    "issue": "airflow",
+    "scope": [
+      "Whirlpool manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Whirlpool ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Whirlpool؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Whirlpool; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-dryer-af"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "dryer",
+    "source": "https://producthelp.whirlpool.com/Laundry/Dryers/Product_Info/Dryer_Product_Assistance/Error_Codes_in_Dryers",
+    "code": "F4 E3",
+    "issue": "airflow",
+    "scope": [
+      "Whirlpool manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Whirlpool ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Whirlpool؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Whirlpool; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-dryer-f4-e3"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "dryer",
+    "source": "https://producthelp.whirlpool.com/Laundry/Dryers/Product_Info/Dryer_Product_Assistance/Error_Codes_in_Dryers",
+    "code": "L2",
+    "issue": "heaterSupply",
+    "scope": [
+      "Whirlpool manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Whirlpool ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Whirlpool؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Whirlpool; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-dryer-l2"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "dryer",
+    "source": "https://producthelp.whirlpool.com/Laundry/Dryers/Product_Info/Dryer_Product_Assistance/Error_Codes_in_Dryers",
+    "code": "PF",
+    "issue": "powerInterrupted",
+    "scope": [
+      "Whirlpool manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Whirlpool ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Whirlpool؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Whirlpool; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-dryer-pf"
+  },
+  {
+    "brand": "Maytag",
+    "category": "dryer",
+    "source": "https://producthelp.maytag.com/Laundry/Dryers/Product_Info/Dryer_Product_Assistance/Error_Codes_in_Dryers",
+    "code": "AF",
+    "issue": "airflow",
+    "scope": [
+      "Maytag manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Maytag ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Maytag؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Maytag; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-dryer-af"
+  },
+  {
+    "brand": "Maytag",
+    "category": "dryer",
+    "source": "https://producthelp.maytag.com/Laundry/Dryers/Product_Info/Dryer_Product_Assistance/Error_Codes_in_Dryers",
+    "code": "F4 E3",
+    "issue": "airflow",
+    "scope": [
+      "Maytag manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Maytag ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Maytag؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Maytag; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-dryer-f4-e3"
+  },
+  {
+    "brand": "Maytag",
+    "category": "dryer",
+    "source": "https://producthelp.maytag.com/Laundry/Dryers/Product_Info/Dryer_Product_Assistance/Error_Codes_in_Dryers",
+    "code": "L2",
+    "issue": "heaterSupply",
+    "scope": [
+      "Maytag manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Maytag ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Maytag؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Maytag; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-dryer-l2"
+  },
+  {
+    "brand": "Maytag",
+    "category": "dryer",
+    "source": "https://producthelp.maytag.com/Laundry/Dryers/Product_Info/Dryer_Product_Assistance/Error_Codes_in_Dryers",
+    "code": "PF",
+    "issue": "powerInterrupted",
+    "scope": [
+      "Maytag manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Maytag ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Maytag؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Maytag; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-dryer-pf"
+  },
+  {
+    "brand": "Frigidaire",
+    "category": "dishwasher",
+    "source": "https://owner.frigidaire.com/support-articles/article/1830367-dishwasher-error-code-i20-unit-did-not-drain-properly",
+    "code": "i20",
+    "issue": "drain",
+    "scope": [
+      "Frigidaire manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Frigidaire ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Frigidaire؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Frigidaire; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "frigidaire-dishwasher-i20"
+  },
+  {
+    "brand": "Frigidaire",
+    "category": "dishwasher",
+    "source": "https://owner.frigidaire.com/support-articles/article/1831281-dishwasher-error-code-i40-clogged-filter-or-sump",
+    "code": "i40",
+    "issue": "filter",
+    "scope": [
+      "Frigidaire manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Frigidaire ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Frigidaire؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Frigidaire; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "frigidaire-dishwasher-i40"
+  },
+  {
+    "brand": "Frigidaire",
+    "category": "fridge",
+    "source": "https://owner.frigidaire.com/support-articles/article/1917064-refrigerator-error-code-h-or-hi-high-temperature",
+    "code": "H",
+    "issue": "fridgeWarm",
+    "scope": [
+      "Frigidaire manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Frigidaire ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Frigidaire؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Frigidaire; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "frigidaire-fridge-h"
+  },
+  {
+    "brand": "Frigidaire",
+    "category": "fridge",
+    "source": "https://owner.frigidaire.com/support-articles/article/1917064-refrigerator-error-code-h-or-hi-high-temperature",
+    "code": "HI",
+    "issue": "fridgeWarm",
+    "scope": [
+      "Frigidaire manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Frigidaire ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Frigidaire؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Frigidaire; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "frigidaire-fridge-hi"
+  },
+  {
+    "brand": "Frigidaire",
+    "category": "fridge",
+    "source": "https://owner.frigidaire.com/support-articles/article/refrigerators-pf-or-power-failure-light-error-code-power-outage",
+    "code": "PF",
+    "issue": "powerInterrupted",
+    "scope": [
+      "Frigidaire manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Frigidaire ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Frigidaire؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Frigidaire; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "frigidaire-fridge-pf"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EH00",
+    "issue": "control",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-eh00"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EH0A",
+    "issue": "control",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-eh0a"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EH02",
+    "issue": "zeroCross",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-eh02"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EH03",
+    "issue": "fan",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-eh03"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EC51",
+    "issue": "control",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-ec51"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EC52",
+    "issue": "coilThermistor",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-ec52"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EC53",
+    "issue": "roomThermistor",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-ec53"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EC54",
+    "issue": "sensor",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-ec54"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EC56",
+    "issue": "coilThermistor",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-ec56"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EH60",
+    "issue": "roomThermistor",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-eh60"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EH61",
+    "issue": "coilThermistor",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-eh61"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EC07",
+    "issue": "fan",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-ec07"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EH0b",
+    "issue": "communication",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-eh0b"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EL01",
+    "issue": "communication",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-el01"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EL0C",
+    "issue": "refrigerant",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-el0c"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "PC00",
+    "issue": "inverterFault",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-pc00"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "PC40",
+    "issue": "communication",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-pc40"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "PC04",
+    "issue": "compressor",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-pc04"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "PC10",
+    "issue": "voltageLow",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-pc10"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "PC11",
+    "issue": "voltageHigh",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-pc11"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "PC42",
+    "issue": "compressor",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-pc42"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "PC49",
+    "issue": "compressorCurrent",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-pc49"
   }
 ];
