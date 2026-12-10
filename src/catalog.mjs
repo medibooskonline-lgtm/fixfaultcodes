@@ -6110,5 +6110,1093 @@ export const records=[
     "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "maytag-washer-f5-e3"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E24",
+    "issue": "drain",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens Ireland dishwasher support",
+      "Assistance Siemens lave-vaisselle ; confirmer le modèle.",
+      "دعم سيمنز غسالات الصحون؛ تحقق من الطراز.",
+      "Soporte Siemens lavavajillas; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e24"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E25",
+    "issue": "drain",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens Ireland dishwasher support",
+      "Assistance Siemens lave-vaisselle ; confirmer le modèle.",
+      "دعم سيمنز غسالات الصحون؛ تحقق من الطراز.",
+      "Soporte Siemens lavavajillas; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e25"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E27",
+    "issue": "voltageLow",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens Ireland dishwasher support",
+      "Assistance Siemens lave-vaisselle ; confirmer le modèle.",
+      "دعم سيمنز غسالات الصحون؛ تحقق من الطراز.",
+      "Soporte Siemens lavavajillas; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e27"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E31",
+    "issue": "dryerSystem",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens Ireland dishwasher support",
+      "Assistance Siemens lave-vaisselle ; confirmer le modèle.",
+      "دعم سيمنز غسالات الصحون؛ تحقق من الطراز.",
+      "Soporte Siemens lavavajillas; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e31"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "E32",
+    "issue": "balance",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens UAE washing machine support",
+      "Assistance Siemens lave-linge ; confirmer le modèle.",
+      "دعم سيمنز غسالات الملابس؛ تحقق من الطراز.",
+      "Soporte Siemens lavadoras; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-e32"
+  },
+  {
+    "brand": "Samsung",
+    "category": "fridge",
+    "code": "41",
+    "issue": "hubFlashing",
+    "source": "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
+    "scope": [
+      "Samsung Canada Family Hub; applies only when interior blue lights flash",
+      "Samsung Canada Family Hub : uniquement avec voyants bleus intérieurs clignotants.",
+      "سامسونج كندا Family Hub: فقط مع وميض الأضواء الزرقاء الداخلية.",
+      "Samsung Canadá Family Hub: solo con luces azules interiores parpadeantes."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-fridge-41"
+  },
+  {
+    "brand": "Samsung",
+    "category": "fridge",
+    "code": "42",
+    "issue": "hubFlashing",
+    "source": "https://www.samsung.com/ca/support/home-appliances/samsung-refrigerator-error-codes/",
+    "scope": [
+      "Samsung Canada Family Hub; applies only when interior blue lights flash",
+      "Samsung Canada Family Hub : uniquement avec voyants bleus intérieurs clignotants.",
+      "سامسونج كندا Family Hub: فقط مع وميض الأضواء الزرقاء الداخلية.",
+      "Samsung Canadá Family Hub: solo con luces azules interiores parpadeantes."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-fridge-42"
+  },
+  {
+    "brand": "Samsung",
+    "category": "fridge",
+    "code": "5C",
+    "issue": "defrostSensor",
+    "source": "https://support-cacyber.samsung.com/cacyber/popup/iframe/pop_troubleshooting_fr.jsp?idx=899001&lang=ca&modelcode=RF32FMQDBSR%2FAA&modelname=&session_id=2YFXJM6T_qLzOeAIr3rI-GlfsqLBvN6E7IZSWQHg5BJIfZxdQ_ZB%21531840462%21NONE%211697974111891",
+    "scope": [
+      "Samsung RF32FMQDBSR/AA support reference",
+      "Assistance Samsung RF32FMQDBSR/AA ; confirmer le modèle.",
+      "دعم سامسونج RF32FMQDBSR/AA؛ تحقق من الطراز.",
+      "Soporte Samsung RF32FMQDBSR/AA; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "samsung-fridge-5c"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "E0",
+    "issue": "indoorMemory",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-e0"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "E1",
+    "issue": "communication",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-e1"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "E3",
+    "issue": "indoorFan",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-e3"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "E4",
+    "issue": "roomThermistor",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-e4"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "E5",
+    "issue": "coilThermistor",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-e5"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "EC",
+    "issue": "refrigerant",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-ec"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "F0",
+    "issue": "currentProtection",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-f0"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "F1",
+    "issue": "outdoorTempSensor",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-f1"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "F2",
+    "issue": "condenserTempSensor",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-f2"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "F3",
+    "issue": "exhaustTempSensor",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-f3"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "F4",
+    "issue": "outdoorMemory",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-f4"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "P0",
+    "issue": "inverterModule",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-p0"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "P1",
+    "issue": "voltage",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-p1"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "P2",
+    "issue": "inverterHot",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-p2"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "P3",
+    "issue": "outdoorCold",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-p3"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "P4",
+    "issue": "compressorPosition",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-p4"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "P7",
+    "issue": "igbtSensor",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-p7"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "A0",
+    "issue": "externalProtection",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=EB9A47B35985182BC51091ECC254E40F&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 page 1, RA/SkyAir/VRV/PA combined matrix; applies only to systems using this code",
+      "Daikin SM-TS3 p. 1, tableau combiné RA/SkyAir/VRV/PA ; confirmer la série exacte.",
+      "دايكن SM-TS3 صفحة 1، جدول RA/SkyAir/VRV/PA المشترك؛ تحقق من السلسلة الدقيقة.",
+      "Daikin SM-TS3 pág. 1, tabla conjunta RA/SkyAir/VRV/PA; confirma serie exacta."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-a0"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "A4",
+    "issue": "freezeProtection",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=EB9A47B35985182BC51091ECC254E40F&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 page 1, RA/SkyAir/VRV/PA combined matrix; applies only to systems using this code",
+      "Daikin SM-TS3 p. 1, tableau combiné RA/SkyAir/VRV/PA ; confirmer la série exacte.",
+      "دايكن SM-TS3 صفحة 1، جدول RA/SkyAir/VRV/PA المشترك؛ تحقق من السلسلة الدقيقة.",
+      "Daikin SM-TS3 pág. 1, tabla conjunta RA/SkyAir/VRV/PA; confirma serie exacta."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-a4"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "A7",
+    "issue": "swingMotor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=EB9A47B35985182BC51091ECC254E40F&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 page 1, RA/SkyAir/VRV/PA combined matrix; applies only to systems using this code",
+      "Daikin SM-TS3 p. 1, tableau combiné RA/SkyAir/VRV/PA ; confirmer la série exacte.",
+      "دايكن SM-TS3 صفحة 1، جدول RA/SkyAir/VRV/PA المشترك؛ تحقق من السلسلة الدقيقة.",
+      "Daikin SM-TS3 pág. 1, tabla conjunta RA/SkyAir/VRV/PA; confirma serie exacta."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-a7"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "C0",
+    "issue": "sensorSystem",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=EB9A47B35985182BC51091ECC254E40F&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 page 1, RA/SkyAir/VRV/PA combined matrix; applies only to systems using this code",
+      "Daikin SM-TS3 p. 1, tableau combiné RA/SkyAir/VRV/PA ; confirmer la série exacte.",
+      "دايكن SM-TS3 صفحة 1، جدول RA/SkyAir/VRV/PA المشترك؛ تحقق من السلسلة الدقيقة.",
+      "Daikin SM-TS3 pág. 1, tabla conjunta RA/SkyAir/VRV/PA; confirma serie exacta."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-c0"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "C1",
+    "issue": "boardCommunication",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=EB9A47B35985182BC51091ECC254E40F&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 page 1, RA/SkyAir/VRV/PA combined matrix; applies only to systems using this code",
+      "Daikin SM-TS3 p. 1, tableau combiné RA/SkyAir/VRV/PA ; confirmer la série exacte.",
+      "دايكن SM-TS3 صفحة 1، جدول RA/SkyAir/VRV/PA المشترك؛ تحقق من السلسلة الدقيقة.",
+      "Daikin SM-TS3 pág. 1, tabla conjunta RA/SkyAir/VRV/PA; confirma serie exacta."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-c1"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "C3",
+    "issue": "drainSensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=EB9A47B35985182BC51091ECC254E40F&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 page 1, RA/SkyAir/VRV/PA combined matrix; applies only to systems using this code",
+      "Daikin SM-TS3 p. 1, tableau combiné RA/SkyAir/VRV/PA ; confirmer la série exacte.",
+      "دايكن SM-TS3 صفحة 1، جدول RA/SkyAir/VRV/PA المشترك؛ تحقق من السلسلة الدقيقة.",
+      "Daikin SM-TS3 pág. 1, tabla conjunta RA/SkyAir/VRV/PA; confirma serie exacta."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-c3"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "C5",
+    "issue": "gasPipeSensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=EB9A47B35985182BC51091ECC254E40F&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 page 1, RA/SkyAir/VRV/PA combined matrix; applies only to systems using this code",
+      "Daikin SM-TS3 p. 1, tableau combiné RA/SkyAir/VRV/PA ; confirmer la série exacte.",
+      "دايكن SM-TS3 صفحة 1، جدول RA/SkyAir/VRV/PA المشترك؛ تحقق من السلسلة الدقيقة.",
+      "Daikin SM-TS3 pág. 1, tabla conjunta RA/SkyAir/VRV/PA; confirma serie exacta."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-c5"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "C6",
+    "issue": "fanFeedback",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=EB9A47B35985182BC51091ECC254E40F&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 page 1, RA/SkyAir/VRV/PA combined matrix; applies only to systems using this code",
+      "Daikin SM-TS3 p. 1, tableau combiné RA/SkyAir/VRV/PA ; confirmer la série exacte.",
+      "دايكن SM-TS3 صفحة 1، جدول RA/SkyAir/VRV/PA المشترك؛ تحقق من السلسلة الدقيقة.",
+      "Daikin SM-TS3 pág. 1, tabla conjunta RA/SkyAir/VRV/PA; confirma serie exacta."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-c6"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "C7",
+    "issue": "panelMotor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=EB9A47B35985182BC51091ECC254E40F&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 page 1, RA/SkyAir/VRV/PA combined matrix; applies only to systems using this code",
+      "Daikin SM-TS3 p. 1, tableau combiné RA/SkyAir/VRV/PA ; confirmer la série exacte.",
+      "دايكن SM-TS3 صفحة 1، جدول RA/SkyAir/VRV/PA المشترك؛ تحقق من السلسلة الدقيقة.",
+      "Daikin SM-TS3 pág. 1, tabla conjunta RA/SkyAir/VRV/PA; confirma serie exacta."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-c7"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "C8",
+    "issue": "currentSensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=EB9A47B35985182BC51091ECC254E40F&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 page 1, RA/SkyAir/VRV/PA combined matrix; applies only to systems using this code",
+      "Daikin SM-TS3 p. 1, tableau combiné RA/SkyAir/VRV/PA ; confirmer la série exacte.",
+      "دايكن SM-TS3 صفحة 1، جدول RA/SkyAir/VRV/PA المشترك؛ تحقق من السلسلة الدقيقة.",
+      "Daikin SM-TS3 pág. 1, tabla conjunta RA/SkyAir/VRV/PA; confirma serie exacta."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-c8"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "E0",
+    "issue": "externalProtection",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=EB9A47B35985182BC51091ECC254E40F&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 page 1, RA/SkyAir/VRV/PA combined matrix; applies only to systems using this code",
+      "Daikin SM-TS3 p. 1, tableau combiné RA/SkyAir/VRV/PA ; confirmer la série exacte.",
+      "دايكن SM-TS3 صفحة 1، جدول RA/SkyAir/VRV/PA المشترك؛ تحقق من السلسلة الدقيقة.",
+      "Daikin SM-TS3 pág. 1, tabla conjunta RA/SkyAir/VRV/PA; confirma serie exacta."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-e0"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "E2",
+    "issue": "earthDetection",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=EB9A47B35985182BC51091ECC254E40F&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 page 1, RA/SkyAir/VRV/PA combined matrix; applies only to systems using this code",
+      "Daikin SM-TS3 p. 1, tableau combiné RA/SkyAir/VRV/PA ; confirmer la série exacte.",
+      "دايكن SM-TS3 صفحة 1، جدول RA/SkyAir/VRV/PA المشترك؛ تحقق من السلسلة الدقيقة.",
+      "Daikin SM-TS3 pág. 1, tabla conjunta RA/SkyAir/VRV/PA; confirma serie exacta."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-e2"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "H5",
+    "issue": "compressorThermistor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=EB9A47B35985182BC51091ECC254E40F&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 page 1, RA/SkyAir/VRV/PA combined matrix; applies only to systems using this code",
+      "Daikin SM-TS3 p. 1, tableau combiné RA/SkyAir/VRV/PA ; confirmer la série exacte.",
+      "دايكن SM-TS3 صفحة 1، جدول RA/SkyAir/VRV/PA المشترك؛ تحقق من السلسلة الدقيقة.",
+      "Daikin SM-TS3 pág. 1, tabla conjunta RA/SkyAir/VRV/PA; confirma serie exacta."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-h5"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "H6",
+    "issue": "compressorPositionSensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=EB9A47B35985182BC51091ECC254E40F&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 page 1, RA/SkyAir/VRV/PA combined matrix; applies only to systems using this code",
+      "Daikin SM-TS3 p. 1, tableau combiné RA/SkyAir/VRV/PA ; confirmer la série exacte.",
+      "دايكن SM-TS3 صفحة 1، جدول RA/SkyAir/VRV/PA المشترك؛ تحقق من السلسلة الدقيقة.",
+      "Daikin SM-TS3 pág. 1, tabla conjunta RA/SkyAir/VRV/PA; confirma serie exacta."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-h6"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "H9",
+    "issue": "outdoorTempSensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=EB9A47B35985182BC51091ECC254E40F&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 page 1, RA/SkyAir/VRV/PA combined matrix; applies only to systems using this code",
+      "Daikin SM-TS3 p. 1, tableau combiné RA/SkyAir/VRV/PA ; confirmer la série exacte.",
+      "دايكن SM-TS3 صفحة 1، جدول RA/SkyAir/VRV/PA المشترك؛ تحقق من السلسلة الدقيقة.",
+      "Daikin SM-TS3 pág. 1, tabla conjunta RA/SkyAir/VRV/PA; confirma serie exacta."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-h9"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "dET",
+    "issue": "cartridgeMissing",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Whirlpool front-load washer support",
+      "Assistance Whirlpool, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-det"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "rL",
+    "issue": "cleanLoad",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Whirlpool front-load washer support",
+      "Assistance Whirlpool, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-rl"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F34",
+    "issue": "cleanLoad",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Whirlpool front-load washer support",
+      "Assistance Whirlpool, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f34"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F0 E1",
+    "issue": "cleanLoad",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F0_E1_or_rL_-_Front_Load_Washer",
+    "scope": [
+      "Whirlpool front-load washer Clean Washer cycle",
+      "Assistance Whirlpool, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f0-e1"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "drn",
+    "issue": "drain",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Whirlpool top-load HE washer support",
+      "Assistance Whirlpool, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-drn"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "HC",
+    "issue": "reversedHoses",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Whirlpool top-load HE washer support",
+      "Assistance Whirlpool, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-hc"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "LdL",
+    "issue": "lidLock",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Whirlpool top-load HE washer support",
+      "Assistance Whirlpool, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-ldl"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "LdU",
+    "issue": "lidUnlock",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Whirlpool top-load HE washer support",
+      "Assistance Whirlpool, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-ldu"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "LF",
+    "issue": "fill",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Whirlpool top-load HE washer support",
+      "Assistance Whirlpool, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-lf"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "lid",
+    "issue": "lidOpen",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Whirlpool top-load HE washer support",
+      "Assistance Whirlpool, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-lid"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "Ofb",
+    "issue": "balance",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Whirlpool top-load HE washer support",
+      "Assistance Whirlpool, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-ofb"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "OL",
+    "issue": "overload",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Whirlpool top-load HE washer support",
+      "Assistance Whirlpool, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-ol"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "PF",
+    "issue": "powerInterrupted",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Whirlpool top-load HE washer support",
+      "Assistance Whirlpool, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-pf"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "dET",
+    "issue": "cartridgeMissing",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Maytag front-load washer support",
+      "Assistance Maytag, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-det"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "rL",
+    "issue": "cleanLoad",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Maytag front-load washer support",
+      "Assistance Maytag, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-rl"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F34",
+    "issue": "cleanLoad",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Maytag front-load washer support",
+      "Assistance Maytag, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f34"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "Sud",
+    "issue": "suds",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Maytag front-load washer support",
+      "Assistance Maytag, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-sud"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "Sd",
+    "issue": "suds",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Maytag front-load washer support",
+      "Assistance Maytag, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-sd"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F0 E1",
+    "issue": "cleanLoad",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F0_E1_or_rL_-_Front_Load_Washer",
+    "scope": [
+      "Maytag front-load washer Clean Washer cycle",
+      "Assistance Maytag, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f0-e1"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "drn",
+    "issue": "drain",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Maytag top-load HE washer support",
+      "Assistance Maytag, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-drn"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "HC",
+    "issue": "reversedHoses",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Maytag top-load HE washer support",
+      "Assistance Maytag, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-hc"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "LdL",
+    "issue": "lidLock",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Maytag top-load HE washer support",
+      "Assistance Maytag, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-ldl"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "LdU",
+    "issue": "lidUnlock",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Maytag top-load HE washer support",
+      "Assistance Maytag, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-ldu"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "LF",
+    "issue": "fill",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Maytag top-load HE washer support",
+      "Assistance Maytag, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-lf"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "lid",
+    "issue": "lidOpen",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Maytag top-load HE washer support",
+      "Assistance Maytag, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-lid"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "Ofb",
+    "issue": "balance",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Maytag top-load HE washer support",
+      "Assistance Maytag, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-ofb"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "OL",
+    "issue": "overload",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Maytag top-load HE washer support",
+      "Assistance Maytag, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-ol"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "PF",
+    "issue": "powerInterrupted",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Maytag top-load HE washer support",
+      "Assistance Maytag, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-pf"
   }
 ];
