@@ -2,6 +2,7 @@ import {mkdir,writeFile,cp,rm} from 'node:fs/promises';
 import {records} from './catalog.mjs';
 import {issues,checks} from './locales.mjs';
 import {editorialFor} from './editorial.mjs';
+import {relatedFor,relatedHeading,relatedNote} from './related.mjs';
 import {repairFor} from './repair.mjs';
 import {langs,categories,labels,legal} from './ui.mjs';
 const origin='https://fixfaultcodes.com',out=new URL('../dist/',import.meta.url),release=false;
@@ -43,7 +44,7 @@ for(const r of records){
  // Five user-facing FAQ questions; last question uses the exact localized confirmation label.
  faq[4][0]=labels[25][i]===t(25)?labels[25][i]:t(25);
  const stats=repairFor(r,i),w=stats.w,quick='<section class="quick-stats"><h2>'+esc(w[0])+'</h2><dl>'+[[w[1],stats.difficulty],[w[2],stats.time],[w[3],stats.cost]].map(([k,v])=>'<div><dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl><p>'+esc(w[17])+'</p></section>',oem='<h3>'+esc(w[7])+'</h3><p>'+esc(w[8])+'</p><h3>'+esc(w[9])+'</h3><p>'+esc(w[10])+'</p>';const body='<p class="crumb">'+link('/',t(28))+' · '+link(brandPath(r.brand),r.brand)+' · '+link(catPath(r.category),cat(r.category))+'</p><h1>'+esc(r.brand+' '+r.code)+' — '+esc(cat(r.category))+'</h1><p class="severity">'+t(10)+'</p><h2>'+t(8)+'</h2><p>'+esc(meaning)+'. '+t(9)+'</p><p class="scope">'+esc(scope)+'</p>'+safety+quick+'<section><h2>'+t(11)+'</h2><p>'+esc(causes)+'</p><p>'+t(12)+'</p><h2>'+esc(ed.heading)+'</h2><p>'+esc(ed.observation)+'</p><h2>'+t(13)+'</h2><ol><li>'+t(14)+'</li><li>'+esc(check)+'</li><li>'+t(15)+'</li></ol><h2>'+t(16)+'</h2><p>'+esc(parts)+'</p><p>'+t(17)+'</p><h3>'+esc(ed.partHeading)+'</h3><ol class="part-checklist">'+ed.partSteps.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ol><p>'+esc(ed.verify)+'</p>'+oem+'<div data-affiliate-slot hidden></div><h2>'+t(18)+'</h2><p>'+t(19)+'</p><h2>'+t(20)+'</h2>'+faq.map(([q,a])=>'<details><summary>'+esc(q)+'</summary><p>'+esc(a)+'</p></details>').join('')+'<h2>'+t(26)+'</h2><p><a href="'+esc(r.source)+'" rel="noopener noreferrer">'+esc(r.brand)+'</a> · <time datetime="2026-12-10">2026-12-10</time></p></section>';
- await page(codePath(r),title,body,{faq,description:ed.meta});
+ const related='<section class="related-codes"><h2>'+esc(relatedHeading[i])+'</h2><p>'+esc(relatedNote[i])+'</p><ul>'+relatedFor(r,published).map(x=>'<li>'+link(codePath(x),x.brand+' '+x.code)+' — '+esc(issues[x.issue][i])+'</li>').join('')+'</ul></section>'; await page(codePath(r),title,body+related,{faq,description:ed.meta});
 }
 for(let j=0;j<legalRoutes.length;j++)await page('/'+legalRoutes[j]+'/',t(29+j)+' | FixFaultCodes','<h1>'+t(29+j)+'</h1><p>'+legal[j][i]+'</p><p>BICHARA SERVICES LLC · <a href="mailto:support@fixfaultcodes.com">support@fixfaultcodes.com</a></p>'+ (j===4?safety:''));
 }

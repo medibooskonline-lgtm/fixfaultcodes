@@ -11,3 +11,5 @@ export function editorialFor(record,i,meaning,category){const p=byIssue.get(reco
 for(const [key,base] of Object.entries({"dryerHeat":"heat","frequency":"voltage","heaterSupply":"voltage","condenserFan":"fan","iceFan":"fan","iceSensor":"sensor","iceMotor":"motor","defrostHeat":"heat","powerInterrupted":"voltage","fridgeWarm":"fridgeFan","zeroCross":"control","inverterFault":"compressorCurrent"}))byIssue.set(key,byIssue.get(base));
 
 for(const [key,base] of Object.entries({"modeConflict":"control","phaseDetection":"voltage","installationConnection":"communication","indoorFan":"fan","outdoorFan":"fan","testRun":"communication","shortDrain":"drain","waterCold":"heat","washMotor":"motor"}))byIssue.set(key,byIssue.get(base));
+
+for(const [key,base] of Object.entries({"dryerSystem":"heat","lowRinse":"fill","scaleHeat":"heat","waterCircuit":"fill","turbidity":"sensor","suds":"drain","motorCircuit":"motor","iceHeater":"heat","iceFunction":"iceMotor","hubSoftware":"control","autofillWater":"leak"}))byIssue.set(key,byIssue.get(base));

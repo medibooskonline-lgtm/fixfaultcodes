@@ -22,3 +22,6 @@ Added 99 manufacturer-reference-listed code records, including display aliases, 
 
 ## Phase 5 Batch 2
 Added 55 manufacturer-documented display records from LG US air conditioner support, GE dishwasher/washer support and Electrolux UK i50 family support (including aliases and family variants, not 55 independent mechanisms). Total 300 records across 13 brands; 1,300 expected sitemap URLs. No new Bosch, Beko, Daikin or Carrier entries in this batch. No new OEM numbers, electrical measurements or repair-price claims. Existing scope limitations retained. No DNS changes.
+
+## Phase 6 verified batch
+Added 82 reference-listed records from explicitly retrieved Siemens, Bosch, Samsung, Whirlpool and Maytag support documentation. Total 382 records, 14 brands, 1632 expected sitemap URLs. The 450-record goal remains incomplete; no Carrier, Midea or Daikin expansion was certified in this batch. Some official tables describe grouped display aliases. No invented electrical specifications or OEM compatibility. Related guides prioritize same brand within appliance category, then cross-brand category siblings where needed; model equivalence is not implied. Existing URLs preserved. No Cloudflare/DNS writes.
