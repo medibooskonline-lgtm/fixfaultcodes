@@ -7582,5 +7582,1877 @@ export const records=[
     "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "ge-fridge-ci"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E12",
+    "issue": "scaleHeat",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e12"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E21",
+    "issue": "washMotor",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e21"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E0100",
+    "issue": "motorCircuit",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e0100"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E0103",
+    "issue": "control",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e0103"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E0105",
+    "issue": "heaterElectronics",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e0105"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E0106",
+    "issue": "diverter",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e0106"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E0107",
+    "issue": "control",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e0107"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E0110",
+    "issue": "communication",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e0110"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E2030",
+    "issue": "heatPump",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e2030"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E2060",
+    "issue": "scaleHeat",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e2060"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E2120",
+    "issue": "dryHeater",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e2120"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E2130",
+    "issue": "dryFan",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e2130"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E3000",
+    "issue": "flowMeter",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e3000"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E3100",
+    "issue": "leak",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e3100"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E3200",
+    "issue": "fill",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e3200"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E3300",
+    "issue": "fill",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e3300"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E3400",
+    "issue": "fill",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e3400"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E6001",
+    "issue": "heatPump",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e6001"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E6002",
+    "issue": "washMotor",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e6002"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E6101",
+    "issue": "drainMotor",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e6101"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E6102",
+    "issue": "drain",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e6102"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E6103",
+    "issue": "drain",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e6103"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E6160",
+    "issue": "sprayPosition",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e6160"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E6900",
+    "issue": "dispenserCircuit",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e6900"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E8000",
+    "issue": "doorSensor",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e8000"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E9001",
+    "issue": "voltageLow",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e9001"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E9240",
+    "issue": "filter",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e9240"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "tE4",
+    "issue": "sensor",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-te4"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "tE5",
+    "issue": "sensor",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-te5"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "tE6",
+    "issue": "sensor",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-te6"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "LE1",
+    "issue": "motor",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-le1"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "LE2",
+    "issue": "compressor",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-le2"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "AE",
+    "issue": "compressor",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-ae"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "CE1",
+    "issue": "compressor",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-ce1"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "LE3",
+    "issue": "fan",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-le3"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "IF",
+    "issue": "filter",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-if"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "E1",
+    "issue": "steamFault",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-e1"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "E4",
+    "issue": "steamFault",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-e4"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "PS",
+    "issue": "voltage",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-ps"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "dE4",
+    "issue": "door",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-de4"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "E13",
+    "issue": "drain",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-e13"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "FO",
+    "issue": "filter",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-fo"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "HS",
+    "issue": "moistureSensor",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-hs"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "PF",
+    "issue": "powerInterrupted",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-pf"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "gAS",
+    "issue": "gasSupply",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-gas"
+  },
+  {
+    "brand": "LG",
+    "category": "dryer",
+    "code": "E05",
+    "issue": "fill",
+    "source": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20154710772482",
+    "scope": [
+      "LG US dryer support guide, applicable dryer technology only; E1/E4 refer to steam models and E13 to hybrid condensing models.",
+      "Guide LG US sèche-linge selon technologie ; E1/E4 vapeur et E13 condensation hybride.",
+      "دليل مجففات إل جي الأمريكي حسب التقنية؛ E1/E4 للبخار وE13 للتكثيف الهجين.",
+      "Guía LG US de secadoras según tecnología; E1/E4 vapor y E13 condensación híbrida."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-dryer-e05"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "AA",
+    "issue": "overheat",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-aa"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "AC",
+    "issue": "lowWater",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-ac"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "AE",
+    "issue": "fill",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-ae"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "AF",
+    "issue": "humidifierFault",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-af"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "AJ",
+    "issue": "capacitySetting",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-aj"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "CA",
+    "issue": "dischargeAirSensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-ca"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "CC",
+    "issue": "humiditySensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-cc"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "CE",
+    "issue": "sensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-ce"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "CF",
+    "issue": "pressureSwitch",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-cf"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "CJ",
+    "issue": "roomThermistor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-cj"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "EA",
+    "issue": "reversingValve",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-ea"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "EC",
+    "issue": "sensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-ec"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "EE",
+    "issue": "drainSensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-ee"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "EJ",
+    "issue": "externalProtection",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-ej"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "F4",
+    "issue": "wetAlarm",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-f4"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "F6",
+    "issue": "pressureHigh",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-f6"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "FA",
+    "issue": "pressureHigh",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-fa"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "H0",
+    "issue": "sensorSystem",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-h0"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "H1",
+    "issue": "sensorSystem",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-h1"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "H2",
+    "issue": "sensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-h2"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "H7",
+    "issue": "fanFeedback",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-h7"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "H8",
+    "issue": "currentSensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-h8"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "HA",
+    "issue": "dischargeAirSensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-ha"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "HC",
+    "issue": "sensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-hc"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "HE",
+    "issue": "drainSensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-he"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "HH",
+    "issue": "overheat",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-hh"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "J0",
+    "issue": "sensorWiring",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-j0"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "J1",
+    "issue": "pressure",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-j1"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "J2",
+    "issue": "currentSensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-j2"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "J3",
+    "issue": "dischargeTemp",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-j3"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "J4",
+    "issue": "sensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-j4"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "J5",
+    "issue": "sensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-j5"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "J6",
+    "issue": "coilThermistor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-j6"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "J7",
+    "issue": "sensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-j7"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "J8",
+    "issue": "sensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-j8"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "J9",
+    "issue": "sensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-j9"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "JA",
+    "issue": "pressure",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-ja"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "JC",
+    "issue": "pressure",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-jc"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "L0",
+    "issue": "inverterFault",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-l0"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "L1",
+    "issue": "control",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-l1"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "L3",
+    "issue": "overheat",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-l3"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "L4",
+    "issue": "inverterHot",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-l4"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "L5",
+    "issue": "currentProtection",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-l5"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "L6",
+    "issue": "currentProtection",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-l6"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "L7",
+    "issue": "currentProtection",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-l7"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "L8",
+    "issue": "compressorCurrent",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-l8"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "L9",
+    "issue": "compressorPosition",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-l9"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "LA",
+    "issue": "inverterModule",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-la"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "LC",
+    "issue": "boardCommunication",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-lc"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "P1",
+    "issue": "voltage",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-p1"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "P4",
+    "issue": "sensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-p4"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "P5",
+    "issue": "currentSensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-p5"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "P6",
+    "issue": "currentSensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-p6"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "P7",
+    "issue": "currentSensor",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-p7"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "PJ",
+    "issue": "installationConnection",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-pj"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "U1",
+    "issue": "phaseDetection",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-u1"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "U3",
+    "issue": "testRun",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-u3"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "U6",
+    "issue": "communication",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-u6"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "U7",
+    "issue": "communication",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-u7"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "U8",
+    "issue": "remoteCommunication",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-u8"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "U9",
+    "issue": "communication",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-u9"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "UA",
+    "issue": "installationConnection",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-ua"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "UC",
+    "issue": "addressSetting",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-uc"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "UE",
+    "issue": "communication",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-ue"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "UF",
+    "issue": "addressSetting",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-uf"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "UH",
+    "issue": "control",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-uh"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "UJ",
+    "issue": "communication",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-uj"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "M1",
+    "issue": "control",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-m1"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "M8",
+    "issue": "communication",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-m8"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "MA",
+    "issue": "installationConnection",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-ma"
+  },
+  {
+    "brand": "Daikin",
+    "category": "ac",
+    "code": "MC",
+    "issue": "addressSetting",
+    "source": "https://www.daikin.com/-/media/Project/Daikin/daikin_com/products/ac/services/error_codes/pdf/sm-ts3_p1-6_errorcode-pdf.pdf?hash=0C5B15A10CD08DD64B417662A3365EF9&rev=-1#page=1",
+    "scope": [
+      "Daikin SM-TS3 combined RA/SkyAir/VRV/PA matrix, p. 1; only systems with the listed function, not universal.",
+      "Daikin SM-TS3, tableau combiné p. 1 ; uniquement systèmes dotés de la fonction indiquée.",
+      "جدول دايكن SM-TS3 المشترك ص1؛ للأنظمة المزودة بالوظيفة المذكورة فقط.",
+      "Matriz conjunta Daikin SM-TS3 pág. 1; solo sistemas con la función indicada."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "daikin-ac-mc"
   }
 ];

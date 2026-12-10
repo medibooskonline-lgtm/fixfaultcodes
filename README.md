@@ -31,3 +31,6 @@ Added 82 reference-listed records from explicitly retrieved Siemens, Bosch, Sams
 
 ## Phase 7 first verified batch and UX
 Added 24 source-listed code records from retrieved LG front-load washer, Bosch dryer, and GE refrigerator manufacturer support pages; 474 total, 2000 sitemap URLs. The 600-record target is not complete. Existing records have not been comprehensively re-audited. The finder uses only published homepage cards and local language paths; selections require no network query. Reset guidance names brand/code and links the model reference, never asserts a universal power-cycle duration or button sequence; safety-critical faults do not receive a restart procedure. No OEM values, prices or voltages added. No Cloudflare configuration writes.
+
+## Phase 7 expansion continuation
+Added 117 source-listed records using Bosch US dishwasher support, LG US dryer support and Daikin SM-TS3 page 1 (visual matrix inspected). Total 591 records; 2468 expected sitemap URLs. Related display versions and model-specific warnings are counted as records, not independent mechanisms. Existing 14 brands retained. No fabricated OEM numbers, measurement values or prices; no new claims about search volume. Existing records not comprehensively re-audited. No DNS changes.
