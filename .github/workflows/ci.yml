@@ -1,7 +1,7 @@
 name: Static MVP CI
 on:
   push:
-    branches: [main]
+    branches: [main, phase-11a-data-quality]
   pull_request:
 permissions:
   contents: read
@@ -15,6 +15,7 @@ jobs:
           node-version: 22
       - run: npm install --no-audit --no-fund
       - run: npm run build
+      - run: npm run qa:audit
       - run: npm test
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
