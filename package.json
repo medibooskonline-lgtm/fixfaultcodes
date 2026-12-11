@@ -8,6 +8,7 @@
   "scripts": {
     "build": "node src/build.mjs",
     "test": "node --test tests/*.test.mjs",
+    "qa:audit": "node scripts/qa-audit.mjs --built",
     "test:e2e": "node tests/browser-e2e.mjs"
   },
   "devDependencies": {
