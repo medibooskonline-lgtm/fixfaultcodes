@@ -1,0 +1,5953 @@
+{
+  "records": 672,
+  "coverage": {
+    "Samsung": 93,
+    "LG": 92,
+    "Bosch": 72,
+    "Whirlpool": 32,
+    "Beko": 2,
+    "Electrolux": 30,
+    "GE": 34,
+    "Maytag": 33,
+    "Daikin": 109,
+    "Carrier": 7,
+    "KitchenAid": 5,
+    "Frigidaire": 5,
+    "Midea": 39,
+    "Siemens": 47,
+    "AEG": 28,
+    "Indesit": 11,
+    "Haier": 31,
+    "Hisense": 2
+  },
+  "counts": {
+    "wrong": 6,
+    "leaks": 84,
+    "missing": 0,
+    "duplicates": 368,
+    "siblings": 240
+  },
+  "wrong": [
+    "samsung-dryer-be",
+    "samsung-dryer-be2",
+    "samsung-dryer-bc2",
+    "samsung-dryer-6e",
+    "samsung-dryer-6e2",
+    "samsung-dryer-6c2"
+  ],
+  "leaks": [
+    [
+      "electrolux-dishwasher-i50",
+      "en"
+    ],
+    [
+      "electrolux-dishwasher-i50",
+      "fr"
+    ],
+    [
+      "electrolux-dishwasher-i50",
+      "ar"
+    ],
+    [
+      "electrolux-dishwasher-i50",
+      "es"
+    ],
+    [
+      "electrolux-dishwasher-i51",
+      "en"
+    ],
+    [
+      "electrolux-dishwasher-i51",
+      "fr"
+    ],
+    [
+      "electrolux-dishwasher-i51",
+      "ar"
+    ],
+    [
+      "electrolux-dishwasher-i51",
+      "es"
+    ],
+    [
+      "electrolux-dishwasher-i52",
+      "en"
+    ],
+    [
+      "electrolux-dishwasher-i52",
+      "fr"
+    ],
+    [
+      "electrolux-dishwasher-i52",
+      "ar"
+    ],
+    [
+      "electrolux-dishwasher-i52",
+      "es"
+    ],
+    [
+      "electrolux-dishwasher-i53",
+      "en"
+    ],
+    [
+      "electrolux-dishwasher-i53",
+      "fr"
+    ],
+    [
+      "electrolux-dishwasher-i53",
+      "ar"
+    ],
+    [
+      "electrolux-dishwasher-i53",
+      "es"
+    ],
+    [
+      "electrolux-dishwasher-i54",
+      "en"
+    ],
+    [
+      "electrolux-dishwasher-i54",
+      "fr"
+    ],
+    [
+      "electrolux-dishwasher-i54",
+      "ar"
+    ],
+    [
+      "electrolux-dishwasher-i54",
+      "es"
+    ],
+    [
+      "electrolux-dishwasher-i55",
+      "en"
+    ],
+    [
+      "electrolux-dishwasher-i55",
+      "fr"
+    ],
+    [
+      "electrolux-dishwasher-i55",
+      "ar"
+    ],
+    [
+      "electrolux-dishwasher-i55",
+      "es"
+    ],
+    [
+      "electrolux-dishwasher-i56",
+      "en"
+    ],
+    [
+      "electrolux-dishwasher-i56",
+      "fr"
+    ],
+    [
+      "electrolux-dishwasher-i56",
+      "ar"
+    ],
+    [
+      "electrolux-dishwasher-i56",
+      "es"
+    ],
+    [
+      "electrolux-dishwasher-i57",
+      "en"
+    ],
+    [
+      "electrolux-dishwasher-i57",
+      "fr"
+    ],
+    [
+      "electrolux-dishwasher-i57",
+      "ar"
+    ],
+    [
+      "electrolux-dishwasher-i57",
+      "es"
+    ],
+    [
+      "electrolux-dishwasher-i58",
+      "en"
+    ],
+    [
+      "electrolux-dishwasher-i58",
+      "fr"
+    ],
+    [
+      "electrolux-dishwasher-i58",
+      "ar"
+    ],
+    [
+      "electrolux-dishwasher-i58",
+      "es"
+    ],
+    [
+      "electrolux-dishwasher-i59",
+      "en"
+    ],
+    [
+      "electrolux-dishwasher-i59",
+      "fr"
+    ],
+    [
+      "electrolux-dishwasher-i59",
+      "ar"
+    ],
+    [
+      "electrolux-dishwasher-i59",
+      "es"
+    ],
+    [
+      "electrolux-dishwasher-i5a",
+      "en"
+    ],
+    [
+      "electrolux-dishwasher-i5a",
+      "fr"
+    ],
+    [
+      "electrolux-dishwasher-i5a",
+      "ar"
+    ],
+    [
+      "electrolux-dishwasher-i5a",
+      "es"
+    ],
+    [
+      "electrolux-dishwasher-i5b",
+      "en"
+    ],
+    [
+      "electrolux-dishwasher-i5b",
+      "fr"
+    ],
+    [
+      "electrolux-dishwasher-i5b",
+      "ar"
+    ],
+    [
+      "electrolux-dishwasher-i5b",
+      "es"
+    ],
+    [
+      "electrolux-dishwasher-i5h",
+      "en"
+    ],
+    [
+      "electrolux-dishwasher-i5h",
+      "fr"
+    ],
+    [
+      "electrolux-dishwasher-i5h",
+      "ar"
+    ],
+    [
+      "electrolux-dishwasher-i5h",
+      "es"
+    ],
+    [
+      "electrolux-dishwasher-i5c",
+      "en"
+    ],
+    [
+      "electrolux-dishwasher-i5c",
+      "fr"
+    ],
+    [
+      "electrolux-dishwasher-i5c",
+      "ar"
+    ],
+    [
+      "electrolux-dishwasher-i5c",
+      "es"
+    ],
+    [
+      "electrolux-dishwasher-i5d",
+      "en"
+    ],
+    [
+      "electrolux-dishwasher-i5d",
+      "fr"
+    ],
+    [
+      "electrolux-dishwasher-i5d",
+      "ar"
+    ],
+    [
+      "electrolux-dishwasher-i5d",
+      "es"
+    ],
+    [
+      "electrolux-dishwasher-i5e",
+      "en"
+    ],
+    [
+      "electrolux-dishwasher-i5e",
+      "fr"
+    ],
+    [
+      "electrolux-dishwasher-i5e",
+      "ar"
+    ],
+    [
+      "electrolux-dishwasher-i5e",
+      "es"
+    ],
+    [
+      "electrolux-dishwasher-i5f",
+      "en"
+    ],
+    [
+      "electrolux-dishwasher-i5f",
+      "fr"
+    ],
+    [
+      "electrolux-dishwasher-i5f",
+      "ar"
+    ],
+    [
+      "electrolux-dishwasher-i5f",
+      "es"
+    ],
+    [
+      "siemens-dishwasher-e20",
+      "en"
+    ],
+    [
+      "siemens-dishwasher-e20",
+      "fr"
+    ],
+    [
+      "siemens-dishwasher-e20",
+      "ar"
+    ],
+    [
+      "siemens-dishwasher-e20",
+      "es"
+    ],
+    [
+      "siemens-dishwasher-e21",
+      "en"
+    ],
+    [
+      "siemens-dishwasher-e21",
+      "fr"
+    ],
+    [
+      "siemens-dishwasher-e21",
+      "ar"
+    ],
+    [
+      "siemens-dishwasher-e21",
+      "es"
+    ],
+    [
+      "bosch-dishwasher-e21",
+      "en"
+    ],
+    [
+      "bosch-dishwasher-e21",
+      "fr"
+    ],
+    [
+      "bosch-dishwasher-e21",
+      "ar"
+    ],
+    [
+      "bosch-dishwasher-e21",
+      "es"
+    ],
+    [
+      "bosch-dishwasher-e6002",
+      "en"
+    ],
+    [
+      "bosch-dishwasher-e6002",
+      "fr"
+    ],
+    [
+      "bosch-dishwasher-e6002",
+      "ar"
+    ],
+    [
+      "bosch-dishwasher-e6002",
+      "es"
+    ]
+  ],
+  "missing": [],
+  "duplicates": [
+    [
+      "en water supply or filling fault",
+      [
+        "samsung-washer-4e",
+        "samsung-washer-4c",
+        "lg-washer-ie",
+        "bosch-dishwasher-e18",
+        "whirlpool-washer-f20",
+        "whirlpool-washer-f8-e1",
+        "electrolux-dishwasher-i10",
+        "maytag-washer-f8-e1",
+        "bosch-dishwasher-e16",
+        "bosch-dishwasher-e17",
+        "beko-dishwasher-e02",
+        "electrolux-dishwasher-i11",
+        "kitchenaid-dishwasher-h20",
+        "ge-dishwasher-h2o",
+        "ge-washer-h2o-supply",
+        "ge-washer-ie",
+        "siemens-dishwasher-e14",
+        "siemens-dishwasher-e16",
+        "siemens-dishwasher-e18",
+        "siemens-washer-e17",
+        "siemens-washer-f17",
+        "siemens-washer-e29",
+        "bosch-washer-e17",
+        "bosch-washer-f17",
+        "bosch-washer-f29",
+        "whirlpool-washer-lo-fl",
+        "maytag-washer-lo-fl",
+        "whirlpool-washer-lf",
+        "maytag-washer-lf",
+        "lg-washer-e02",
+        "lg-washer-e10",
+        "bosch-dishwasher-e3200",
+        "bosch-dishwasher-e3300",
+        "bosch-dishwasher-e3400",
+        "lg-dryer-e05",
+        "daikin-ac-ae",
+        "maytag-washer-f20",
+        "aeg-washer-e10",
+        "aeg-washer-e11",
+        "aeg-washer-c1",
+        "aeg-dishwasher-i10",
+        "aeg-dishwasher-i11",
+        "aeg-dishwasher-al5",
+        "aeg-dishwasher-c1",
+        "indesit-dishwasher-f02",
+        "hisense-washer-f01"
+      ]
+    ],
+    [
+      "fr défaut d’arrivée d’eau",
+      [
+        "samsung-washer-4e",
+        "samsung-washer-4c",
+        "lg-washer-ie",
+        "bosch-dishwasher-e18",
+        "whirlpool-washer-f20",
+        "whirlpool-washer-f8-e1",
+        "electrolux-dishwasher-i10",
+        "maytag-washer-f8-e1",
+        "bosch-dishwasher-e16",
+        "bosch-dishwasher-e17",
+        "beko-dishwasher-e02",
+        "electrolux-dishwasher-i11",
+        "kitchenaid-dishwasher-h20",
+        "ge-dishwasher-h2o",
+        "ge-washer-h2o-supply",
+        "ge-washer-ie",
+        "siemens-dishwasher-e14",
+        "siemens-dishwasher-e16",
+        "siemens-dishwasher-e18",
+        "siemens-washer-e17",
+        "siemens-washer-f17",
+        "siemens-washer-e29",
+        "bosch-washer-e17",
+        "bosch-washer-f17",
+        "bosch-washer-f29",
+        "whirlpool-washer-lo-fl",
+        "maytag-washer-lo-fl",
+        "whirlpool-washer-lf",
+        "maytag-washer-lf",
+        "lg-washer-e02",
+        "lg-washer-e10",
+        "bosch-dishwasher-e3200",
+        "bosch-dishwasher-e3300",
+        "bosch-dishwasher-e3400",
+        "lg-dryer-e05",
+        "daikin-ac-ae",
+        "maytag-washer-f20",
+        "aeg-washer-e10",
+        "aeg-washer-e11",
+        "aeg-washer-c1",
+        "aeg-dishwasher-i10",
+        "aeg-dishwasher-i11",
+        "aeg-dishwasher-al5",
+        "aeg-dishwasher-c1",
+        "indesit-dishwasher-f02",
+        "hisense-washer-f01"
+      ]
+    ],
+    [
+      "ar خلل في دخول الماء",
+      [
+        "samsung-washer-4e",
+        "samsung-washer-4c",
+        "lg-washer-ie",
+        "bosch-dishwasher-e18",
+        "whirlpool-washer-f20",
+        "whirlpool-washer-f8-e1",
+        "electrolux-dishwasher-i10",
+        "maytag-washer-f8-e1",
+        "bosch-dishwasher-e16",
+        "bosch-dishwasher-e17",
+        "beko-dishwasher-e02",
+        "electrolux-dishwasher-i11",
+        "kitchenaid-dishwasher-h20",
+        "ge-dishwasher-h2o",
+        "ge-washer-h2o-supply",
+        "ge-washer-ie",
+        "siemens-dishwasher-e14",
+        "siemens-dishwasher-e16",
+        "siemens-dishwasher-e18",
+        "siemens-washer-e17",
+        "siemens-washer-f17",
+        "siemens-washer-e29",
+        "bosch-washer-e17",
+        "bosch-washer-f17",
+        "bosch-washer-f29",
+        "whirlpool-washer-lo-fl",
+        "maytag-washer-lo-fl",
+        "whirlpool-washer-lf",
+        "maytag-washer-lf",
+        "lg-washer-e02",
+        "lg-washer-e10",
+        "bosch-dishwasher-e3200",
+        "bosch-dishwasher-e3300",
+        "bosch-dishwasher-e3400",
+        "lg-dryer-e05",
+        "daikin-ac-ae",
+        "maytag-washer-f20",
+        "aeg-washer-e10",
+        "aeg-washer-e11",
+        "aeg-washer-c1",
+        "aeg-dishwasher-i10",
+        "aeg-dishwasher-i11",
+        "aeg-dishwasher-al5",
+        "aeg-dishwasher-c1",
+        "indesit-dishwasher-f02",
+        "hisense-washer-f01"
+      ]
+    ],
+    [
+      "es fallo de entrada de agua",
+      [
+        "samsung-washer-4e",
+        "samsung-washer-4c",
+        "lg-washer-ie",
+        "bosch-dishwasher-e18",
+        "whirlpool-washer-f20",
+        "whirlpool-washer-f8-e1",
+        "electrolux-dishwasher-i10",
+        "maytag-washer-f8-e1",
+        "bosch-dishwasher-e16",
+        "bosch-dishwasher-e17",
+        "beko-dishwasher-e02",
+        "electrolux-dishwasher-i11",
+        "kitchenaid-dishwasher-h20",
+        "ge-dishwasher-h2o",
+        "ge-washer-h2o-supply",
+        "ge-washer-ie",
+        "siemens-dishwasher-e14",
+        "siemens-dishwasher-e16",
+        "siemens-dishwasher-e18",
+        "siemens-washer-e17",
+        "siemens-washer-f17",
+        "siemens-washer-e29",
+        "bosch-washer-e17",
+        "bosch-washer-f17",
+        "bosch-washer-f29",
+        "whirlpool-washer-lo-fl",
+        "maytag-washer-lo-fl",
+        "whirlpool-washer-lf",
+        "maytag-washer-lf",
+        "lg-washer-e02",
+        "lg-washer-e10",
+        "bosch-dishwasher-e3200",
+        "bosch-dishwasher-e3300",
+        "bosch-dishwasher-e3400",
+        "lg-dryer-e05",
+        "daikin-ac-ae",
+        "maytag-washer-f20",
+        "aeg-washer-e10",
+        "aeg-washer-e11",
+        "aeg-washer-c1",
+        "aeg-dishwasher-i10",
+        "aeg-dishwasher-i11",
+        "aeg-dishwasher-al5",
+        "aeg-dishwasher-c1",
+        "indesit-dishwasher-f02",
+        "hisense-washer-f01"
+      ]
+    ],
+    [
+      "en drainage fault",
+      [
+        "samsung-washer-5e",
+        "samsung-washer-5c",
+        "lg-washer-oe",
+        "bosch-dishwasher-e24",
+        "bosch-dishwasher-e25",
+        "whirlpool-washer-f21",
+        "whirlpool-washer-f9-e1",
+        "electrolux-washer-e20",
+        "electrolux-dishwasher-i20",
+        "maytag-washer-f9-e1",
+        "kitchenaid-dishwasher-f9e1",
+        "frigidaire-dishwasher-i20",
+        "ge-dishwasher-c1",
+        "ge-dishwasher-c2",
+        "ge-dishwasher-c3",
+        "ge-dishwasher-ftd",
+        "ge-dishwasher-f56",
+        "siemens-washer-e18",
+        "siemens-washer-f18",
+        "siemens-dishwasher-e24",
+        "siemens-dishwasher-e25",
+        "whirlpool-washer-drn",
+        "maytag-washer-drn",
+        "lg-washer-e03",
+        "lg-washer-e21",
+        "bosch-dishwasher-e6102",
+        "bosch-dishwasher-e6103",
+        "lg-dryer-e13",
+        "maytag-washer-f21",
+        "aeg-washer-e20",
+        "aeg-washer-e21",
+        "aeg-washer-e22",
+        "aeg-washer-e23",
+        "aeg-washer-e24",
+        "aeg-washer-c2",
+        "aeg-dishwasher-i20",
+        "aeg-dishwasher-c2",
+        "aeg-dishwasher-f2",
+        "aeg-dishwasher-al6",
+        "indesit-washer-f05",
+        "indesit-dishwasher-f03",
+        "haier-washer-e1",
+        "hisense-washer-f03"
+      ]
+    ],
+    [
+      "fr défaut de vidange",
+      [
+        "samsung-washer-5e",
+        "samsung-washer-5c",
+        "lg-washer-oe",
+        "bosch-dishwasher-e24",
+        "bosch-dishwasher-e25",
+        "whirlpool-washer-f21",
+        "whirlpool-washer-f9-e1",
+        "electrolux-washer-e20",
+        "electrolux-dishwasher-i20",
+        "maytag-washer-f9-e1",
+        "kitchenaid-dishwasher-f9e1",
+        "frigidaire-dishwasher-i20",
+        "ge-dishwasher-c1",
+        "ge-dishwasher-c2",
+        "ge-dishwasher-c3",
+        "ge-dishwasher-ftd",
+        "ge-dishwasher-f56",
+        "siemens-washer-e18",
+        "siemens-washer-f18",
+        "siemens-dishwasher-e24",
+        "siemens-dishwasher-e25",
+        "whirlpool-washer-drn",
+        "maytag-washer-drn",
+        "lg-washer-e03",
+        "lg-washer-e21",
+        "bosch-dishwasher-e6102",
+        "bosch-dishwasher-e6103",
+        "lg-dryer-e13",
+        "maytag-washer-f21",
+        "aeg-washer-e20",
+        "aeg-washer-e21",
+        "aeg-washer-e22",
+        "aeg-washer-e23",
+        "aeg-washer-e24",
+        "aeg-washer-c2",
+        "aeg-dishwasher-i20",
+        "aeg-dishwasher-c2",
+        "aeg-dishwasher-f2",
+        "aeg-dishwasher-al6",
+        "indesit-washer-f05",
+        "indesit-dishwasher-f03",
+        "haier-washer-e1",
+        "hisense-washer-f03"
+      ]
+    ],
+    [
+      "ar خلل في تصريف الماء",
+      [
+        "samsung-washer-5e",
+        "samsung-washer-5c",
+        "lg-washer-oe",
+        "bosch-dishwasher-e24",
+        "bosch-dishwasher-e25",
+        "whirlpool-washer-f21",
+        "whirlpool-washer-f9-e1",
+        "electrolux-washer-e20",
+        "electrolux-dishwasher-i20",
+        "maytag-washer-f9-e1",
+        "kitchenaid-dishwasher-f9e1",
+        "frigidaire-dishwasher-i20",
+        "ge-dishwasher-c1",
+        "ge-dishwasher-c2",
+        "ge-dishwasher-c3",
+        "ge-dishwasher-ftd",
+        "ge-dishwasher-f56",
+        "siemens-washer-e18",
+        "siemens-washer-f18",
+        "siemens-dishwasher-e24",
+        "siemens-dishwasher-e25",
+        "whirlpool-washer-drn",
+        "maytag-washer-drn",
+        "lg-washer-e03",
+        "lg-washer-e21",
+        "bosch-dishwasher-e6102",
+        "bosch-dishwasher-e6103",
+        "lg-dryer-e13",
+        "maytag-washer-f21",
+        "aeg-washer-e20",
+        "aeg-washer-e21",
+        "aeg-washer-e22",
+        "aeg-washer-e23",
+        "aeg-washer-e24",
+        "aeg-washer-c2",
+        "aeg-dishwasher-i20",
+        "aeg-dishwasher-c2",
+        "aeg-dishwasher-f2",
+        "aeg-dishwasher-al6",
+        "indesit-washer-f05",
+        "indesit-dishwasher-f03",
+        "haier-washer-e1",
+        "hisense-washer-f03"
+      ]
+    ],
+    [
+      "es fallo de desagüe",
+      [
+        "samsung-washer-5e",
+        "samsung-washer-5c",
+        "lg-washer-oe",
+        "bosch-dishwasher-e24",
+        "bosch-dishwasher-e25",
+        "whirlpool-washer-f21",
+        "whirlpool-washer-f9-e1",
+        "electrolux-washer-e20",
+        "electrolux-dishwasher-i20",
+        "maytag-washer-f9-e1",
+        "kitchenaid-dishwasher-f9e1",
+        "frigidaire-dishwasher-i20",
+        "ge-dishwasher-c1",
+        "ge-dishwasher-c2",
+        "ge-dishwasher-c3",
+        "ge-dishwasher-ftd",
+        "ge-dishwasher-f56",
+        "siemens-washer-e18",
+        "siemens-washer-f18",
+        "siemens-dishwasher-e24",
+        "siemens-dishwasher-e25",
+        "whirlpool-washer-drn",
+        "maytag-washer-drn",
+        "lg-washer-e03",
+        "lg-washer-e21",
+        "bosch-dishwasher-e6102",
+        "bosch-dishwasher-e6103",
+        "lg-dryer-e13",
+        "maytag-washer-f21",
+        "aeg-washer-e20",
+        "aeg-washer-e21",
+        "aeg-washer-e22",
+        "aeg-washer-e23",
+        "aeg-washer-e24",
+        "aeg-washer-c2",
+        "aeg-dishwasher-i20",
+        "aeg-dishwasher-c2",
+        "aeg-dishwasher-f2",
+        "aeg-dishwasher-al6",
+        "indesit-washer-f05",
+        "indesit-dishwasher-f03",
+        "haier-washer-e1",
+        "hisense-washer-f03"
+      ]
+    ],
+    [
+      "en load imbalance",
+      [
+        "samsung-washer-ue",
+        "lg-washer-ue",
+        "whirlpool-washer-f0-e5",
+        "maytag-washer-f0-e5",
+        "samsung-washer-ub",
+        "bosch-washer-e32",
+        "bosch-washer-f32",
+        "siemens-washer-e32",
+        "whirlpool-washer-ofb",
+        "maytag-washer-ofb"
+      ]
+    ],
+    [
+      "fr charge déséquilibrée",
+      [
+        "samsung-washer-ue",
+        "lg-washer-ue",
+        "whirlpool-washer-f0-e5",
+        "maytag-washer-f0-e5",
+        "samsung-washer-ub",
+        "bosch-washer-e32",
+        "bosch-washer-f32",
+        "siemens-washer-e32",
+        "whirlpool-washer-ofb",
+        "maytag-washer-ofb"
+      ]
+    ],
+    [
+      "ar عدم توازن الحمولة",
+      [
+        "samsung-washer-ue",
+        "lg-washer-ue",
+        "whirlpool-washer-f0-e5",
+        "maytag-washer-f0-e5",
+        "samsung-washer-ub",
+        "bosch-washer-e32",
+        "bosch-washer-f32",
+        "siemens-washer-e32",
+        "whirlpool-washer-ofb",
+        "maytag-washer-ofb"
+      ]
+    ],
+    [
+      "es carga desequilibrada",
+      [
+        "samsung-washer-ue",
+        "lg-washer-ue",
+        "whirlpool-washer-f0-e5",
+        "maytag-washer-f0-e5",
+        "samsung-washer-ub",
+        "bosch-washer-e32",
+        "bosch-washer-f32",
+        "siemens-washer-e32",
+        "whirlpool-washer-ofb",
+        "maytag-washer-ofb"
+      ]
+    ],
+    [
+      "en door or locking fault",
+      [
+        "samsung-washer-de",
+        "samsung-washer-dc",
+        "lg-washer-de",
+        "whirlpool-washer-f5-e2",
+        "electrolux-washer-e40",
+        "ge-oven-f9",
+        "maytag-washer-f5-e2",
+        "samsung-washer-dc1",
+        "samsung-washer-de1",
+        "lg-washer-dl",
+        "lg-dryer-de",
+        "ge-oven-fc",
+        "electrolux-washer-e41",
+        "electrolux-dryer-e40",
+        "samsung-dryer-dc",
+        "samsung-dryer-de",
+        "samsung-dryer-df",
+        "samsung-dryer-d0",
+        "samsung-dryer-1-dc",
+        "samsung-dryer-1-df",
+        "siemens-washer-e16",
+        "siemens-washer-f16",
+        "siemens-washer-e34",
+        "bosch-washer-e16",
+        "bosch-washer-f16",
+        "bosch-washer-e34",
+        "bosch-washer-f34",
+        "whirlpool-washer-f5-e3",
+        "maytag-washer-f5-e3",
+        "lg-washer-de1",
+        "lg-washer-de2",
+        "lg-washer-e01",
+        "lg-washer-e30",
+        "lg-washer-de4",
+        "lg-dryer-de4",
+        "maytag-washer-f22",
+        "indesit-washer-f06",
+        "haier-washer-e2"
+      ]
+    ],
+    [
+      "fr défaut de porte ou verrouillage",
+      [
+        "samsung-washer-de",
+        "samsung-washer-dc",
+        "lg-washer-de",
+        "whirlpool-washer-f5-e2",
+        "electrolux-washer-e40",
+        "ge-oven-f9",
+        "maytag-washer-f5-e2",
+        "samsung-washer-dc1",
+        "samsung-washer-de1",
+        "lg-washer-dl",
+        "lg-dryer-de",
+        "ge-oven-fc",
+        "electrolux-washer-e41",
+        "electrolux-dryer-e40",
+        "samsung-dryer-dc",
+        "samsung-dryer-de",
+        "samsung-dryer-df",
+        "samsung-dryer-d0",
+        "samsung-dryer-1-dc",
+        "samsung-dryer-1-df",
+        "siemens-washer-e16",
+        "siemens-washer-f16",
+        "siemens-washer-e34",
+        "bosch-washer-e16",
+        "bosch-washer-f16",
+        "bosch-washer-e34",
+        "bosch-washer-f34",
+        "whirlpool-washer-f5-e3",
+        "maytag-washer-f5-e3",
+        "lg-washer-de1",
+        "lg-washer-de2",
+        "lg-washer-e01",
+        "lg-washer-e30",
+        "lg-washer-de4",
+        "lg-dryer-de4",
+        "maytag-washer-f22",
+        "indesit-washer-f06",
+        "haier-washer-e2"
+      ]
+    ],
+    [
+      "ar خلل الباب أو القفل",
+      [
+        "samsung-washer-de",
+        "samsung-washer-dc",
+        "lg-washer-de",
+        "whirlpool-washer-f5-e2",
+        "electrolux-washer-e40",
+        "ge-oven-f9",
+        "maytag-washer-f5-e2",
+        "samsung-washer-dc1",
+        "samsung-washer-de1",
+        "lg-washer-dl",
+        "lg-dryer-de",
+        "ge-oven-fc",
+        "electrolux-washer-e41",
+        "electrolux-dryer-e40",
+        "samsung-dryer-dc",
+        "samsung-dryer-de",
+        "samsung-dryer-df",
+        "samsung-dryer-d0",
+        "samsung-dryer-1-dc",
+        "samsung-dryer-1-df",
+        "siemens-washer-e16",
+        "siemens-washer-f16",
+        "siemens-washer-e34",
+        "bosch-washer-e16",
+        "bosch-washer-f16",
+        "bosch-washer-e34",
+        "bosch-washer-f34",
+        "whirlpool-washer-f5-e3",
+        "maytag-washer-f5-e3",
+        "lg-washer-de1",
+        "lg-washer-de2",
+        "lg-washer-e01",
+        "lg-washer-e30",
+        "lg-washer-de4",
+        "lg-dryer-de4",
+        "maytag-washer-f22",
+        "indesit-washer-f06",
+        "haier-washer-e2"
+      ]
+    ],
+    [
+      "es fallo de puerta o bloqueo",
+      [
+        "samsung-washer-de",
+        "samsung-washer-dc",
+        "lg-washer-de",
+        "whirlpool-washer-f5-e2",
+        "electrolux-washer-e40",
+        "ge-oven-f9",
+        "maytag-washer-f5-e2",
+        "samsung-washer-dc1",
+        "samsung-washer-de1",
+        "lg-washer-dl",
+        "lg-dryer-de",
+        "ge-oven-fc",
+        "electrolux-washer-e41",
+        "electrolux-dryer-e40",
+        "samsung-dryer-dc",
+        "samsung-dryer-de",
+        "samsung-dryer-df",
+        "samsung-dryer-d0",
+        "samsung-dryer-1-dc",
+        "samsung-dryer-1-df",
+        "siemens-washer-e16",
+        "siemens-washer-f16",
+        "siemens-washer-e34",
+        "bosch-washer-e16",
+        "bosch-washer-f16",
+        "bosch-washer-e34",
+        "bosch-washer-f34",
+        "whirlpool-washer-f5-e3",
+        "maytag-washer-f5-e3",
+        "lg-washer-de1",
+        "lg-washer-de2",
+        "lg-washer-e01",
+        "lg-washer-e30",
+        "lg-washer-de4",
+        "lg-dryer-de4",
+        "maytag-washer-f22",
+        "indesit-washer-f06",
+        "haier-washer-e2"
+      ]
+    ],
+    [
+      "en drain hose installation or flow warning",
+      [
+        "samsung-washer-le",
+        "samsung-washer-lc",
+        "samsung-washer-lc1",
+        "samsung-washer-le1",
+        "bosch-dryer-e03"
+      ]
+    ],
+    [
+      "fr alerte installation ou débit du tuyau de vidange",
+      [
+        "samsung-washer-le",
+        "samsung-washer-lc",
+        "samsung-washer-lc1",
+        "samsung-washer-le1",
+        "bosch-dryer-e03"
+      ]
+    ],
+    [
+      "ar تحذير تركيب أو تدفق خرطوم التصريف",
+      [
+        "samsung-washer-le",
+        "samsung-washer-lc",
+        "samsung-washer-lc1",
+        "samsung-washer-le1",
+        "bosch-dryer-e03"
+      ]
+    ],
+    [
+      "es aviso de instalación o flujo de desagüe",
+      [
+        "samsung-washer-le",
+        "samsung-washer-lc",
+        "samsung-washer-lc1",
+        "samsung-washer-le1",
+        "bosch-dryer-e03"
+      ]
+    ],
+    [
+      "en water level too high",
+      [
+        "samsung-washer-oe",
+        "lg-washer-fe",
+        "samsung-washer-oc",
+        "samsung-washer-of",
+        "ge-dishwasher-c4",
+        "lg-washer-e04",
+        "lg-washer-e12",
+        "whirlpool-washer-f8-e3",
+        "maytag-washer-f8-e3"
+      ]
+    ],
+    [
+      "fr niveau d’eau trop élevé",
+      [
+        "samsung-washer-oe",
+        "lg-washer-fe",
+        "samsung-washer-oc",
+        "samsung-washer-of",
+        "ge-dishwasher-c4",
+        "lg-washer-e04",
+        "lg-washer-e12",
+        "whirlpool-washer-f8-e3",
+        "maytag-washer-f8-e3"
+      ]
+    ],
+    [
+      "ar ارتفاع مستوى الماء",
+      [
+        "samsung-washer-oe",
+        "lg-washer-fe",
+        "samsung-washer-oc",
+        "samsung-washer-of",
+        "ge-dishwasher-c4",
+        "lg-washer-e04",
+        "lg-washer-e12",
+        "whirlpool-washer-f8-e3",
+        "maytag-washer-f8-e3"
+      ]
+    ],
+    [
+      "es nivel de agua demasiado alto",
+      [
+        "samsung-washer-oe",
+        "lg-washer-fe",
+        "samsung-washer-oc",
+        "samsung-washer-of",
+        "ge-dishwasher-c4",
+        "lg-washer-e04",
+        "lg-washer-e12",
+        "whirlpool-washer-f8-e3",
+        "maytag-washer-f8-e3"
+      ]
+    ],
+    [
+      "en heating system fault",
+      [
+        "samsung-washer-he",
+        "electrolux-washer-e60",
+        "samsung-washer-hc",
+        "siemens-dishwasher-e09",
+        "siemens-dishwasher-e11",
+        "siemens-washer-e19",
+        "siemens-washer-f19",
+        "bosch-washer-e19",
+        "bosch-washer-f19",
+        "bosch-dryer-e06",
+        "aeg-dishwasher-i60",
+        "aeg-dishwasher-i61",
+        "aeg-dishwasher-i69",
+        "aeg-dishwasher-i6c",
+        "indesit-washer-f07",
+        "indesit-washer-f08"
+      ]
+    ],
+    [
+      "fr défaut de chauffage",
+      [
+        "samsung-washer-he",
+        "electrolux-washer-e60",
+        "samsung-washer-hc",
+        "siemens-dishwasher-e09",
+        "siemens-dishwasher-e11",
+        "siemens-washer-e19",
+        "siemens-washer-f19",
+        "bosch-washer-e19",
+        "bosch-washer-f19",
+        "bosch-dryer-e06",
+        "aeg-dishwasher-i60",
+        "aeg-dishwasher-i61",
+        "aeg-dishwasher-i69",
+        "aeg-dishwasher-i6c",
+        "indesit-washer-f07",
+        "indesit-washer-f08"
+      ]
+    ],
+    [
+      "ar خلل نظام التسخين",
+      [
+        "samsung-washer-he",
+        "electrolux-washer-e60",
+        "samsung-washer-hc",
+        "siemens-dishwasher-e09",
+        "siemens-dishwasher-e11",
+        "siemens-washer-e19",
+        "siemens-washer-f19",
+        "bosch-washer-e19",
+        "bosch-washer-f19",
+        "bosch-dryer-e06",
+        "aeg-dishwasher-i60",
+        "aeg-dishwasher-i61",
+        "aeg-dishwasher-i69",
+        "aeg-dishwasher-i6c",
+        "indesit-washer-f07",
+        "indesit-washer-f08"
+      ]
+    ],
+    [
+      "es fallo del sistema de calentamiento",
+      [
+        "samsung-washer-he",
+        "electrolux-washer-e60",
+        "samsung-washer-hc",
+        "siemens-dishwasher-e09",
+        "siemens-dishwasher-e11",
+        "siemens-washer-e19",
+        "siemens-washer-f19",
+        "bosch-washer-e19",
+        "bosch-washer-f19",
+        "bosch-dryer-e06",
+        "aeg-dishwasher-i60",
+        "aeg-dishwasher-i61",
+        "aeg-dishwasher-i69",
+        "aeg-dishwasher-i6c",
+        "indesit-washer-f07",
+        "indesit-washer-f08"
+      ]
+    ],
+    [
+      "en motor or drive fault",
+      [
+        "lg-washer-le",
+        "electrolux-washer-e50",
+        "samsung-washer-3c",
+        "lg-washer-ae",
+        "lg-washer-le1",
+        "whirlpool-washer-f7-e1",
+        "maytag-washer-f7-e1",
+        "samsung-dryer-3c",
+        "kitchenaid-dishwasher-f7e2",
+        "lg-dryer-le1",
+        "aeg-dishwasher-i50"
+      ]
+    ],
+    [
+      "fr défaut moteur ou entraînement",
+      [
+        "lg-washer-le",
+        "electrolux-washer-e50",
+        "samsung-washer-3c",
+        "lg-washer-ae",
+        "lg-washer-le1",
+        "whirlpool-washer-f7-e1",
+        "maytag-washer-f7-e1",
+        "samsung-dryer-3c",
+        "kitchenaid-dishwasher-f7e2",
+        "lg-dryer-le1",
+        "aeg-dishwasher-i50"
+      ]
+    ],
+    [
+      "ar خلل المحرك أو نظام الحركة",
+      [
+        "lg-washer-le",
+        "electrolux-washer-e50",
+        "samsung-washer-3c",
+        "lg-washer-ae",
+        "lg-washer-le1",
+        "whirlpool-washer-f7-e1",
+        "maytag-washer-f7-e1",
+        "samsung-dryer-3c",
+        "kitchenaid-dishwasher-f7e2",
+        "lg-dryer-le1",
+        "aeg-dishwasher-i50"
+      ]
+    ],
+    [
+      "es fallo del motor o accionamiento",
+      [
+        "lg-washer-le",
+        "electrolux-washer-e50",
+        "samsung-washer-3c",
+        "lg-washer-ae",
+        "lg-washer-le1",
+        "whirlpool-washer-f7-e1",
+        "maytag-washer-f7-e1",
+        "samsung-dryer-3c",
+        "kitchenaid-dishwasher-f7e2",
+        "lg-dryer-le1",
+        "aeg-dishwasher-i50"
+      ]
+    ],
+    [
+      "en water-level sensing fault",
+      [
+        "lg-washer-pe",
+        "samsung-washer-1c",
+        "electrolux-washer-e30",
+        "ge-dishwasher-prs",
+        "siemens-washer-e26",
+        "siemens-washer-f26",
+        "siemens-washer-e27",
+        "siemens-washer-f27",
+        "bosch-washer-e26",
+        "bosch-washer-f26",
+        "lg-washer-e33",
+        "daikin-ac-j1",
+        "daikin-ac-ja",
+        "daikin-ac-jc",
+        "aeg-dishwasher-i40",
+        "aeg-dishwasher-i43",
+        "aeg-dishwasher-i44",
+        "aeg-dishwasher-if0",
+        "aeg-dishwasher-if1"
+      ]
+    ],
+    [
+      "fr défaut de mesure du niveau d’eau",
+      [
+        "lg-washer-pe",
+        "samsung-washer-1c",
+        "electrolux-washer-e30",
+        "ge-dishwasher-prs",
+        "siemens-washer-e26",
+        "siemens-washer-f26",
+        "siemens-washer-e27",
+        "siemens-washer-f27",
+        "bosch-washer-e26",
+        "bosch-washer-f26",
+        "lg-washer-e33",
+        "daikin-ac-j1",
+        "daikin-ac-ja",
+        "daikin-ac-jc",
+        "aeg-dishwasher-i40",
+        "aeg-dishwasher-i43",
+        "aeg-dishwasher-i44",
+        "aeg-dishwasher-if0",
+        "aeg-dishwasher-if1"
+      ]
+    ],
+    [
+      "ar خلل استشعار مستوى الماء",
+      [
+        "lg-washer-pe",
+        "samsung-washer-1c",
+        "electrolux-washer-e30",
+        "ge-dishwasher-prs",
+        "siemens-washer-e26",
+        "siemens-washer-f26",
+        "siemens-washer-e27",
+        "siemens-washer-f27",
+        "bosch-washer-e26",
+        "bosch-washer-f26",
+        "lg-washer-e33",
+        "daikin-ac-j1",
+        "daikin-ac-ja",
+        "daikin-ac-jc",
+        "aeg-dishwasher-i40",
+        "aeg-dishwasher-i43",
+        "aeg-dishwasher-i44",
+        "aeg-dishwasher-if0",
+        "aeg-dishwasher-if1"
+      ]
+    ],
+    [
+      "es fallo del sensor de nivel de agua",
+      [
+        "lg-washer-pe",
+        "samsung-washer-1c",
+        "electrolux-washer-e30",
+        "ge-dishwasher-prs",
+        "siemens-washer-e26",
+        "siemens-washer-f26",
+        "siemens-washer-e27",
+        "siemens-washer-f27",
+        "bosch-washer-e26",
+        "bosch-washer-f26",
+        "lg-washer-e33",
+        "daikin-ac-j1",
+        "daikin-ac-ja",
+        "daikin-ac-jc",
+        "aeg-dishwasher-i40",
+        "aeg-dishwasher-i43",
+        "aeg-dishwasher-i44",
+        "aeg-dishwasher-if0",
+        "aeg-dishwasher-if1"
+      ]
+    ],
+    [
+      "en temperature or sensor circuit fault",
+      [
+        "lg-washer-te",
+        "ge-oven-f3",
+        "lg-dryer-te2",
+        "ge-oven-f4",
+        "samsung-dryer-ts",
+        "samsung-dryer-tc",
+        "samsung-dryer-t0",
+        "samsung-dryer-te",
+        "samsung-dryer-te3",
+        "samsung-dryer-tc5",
+        "samsung-dryer-tcs",
+        "samsung-dryer-1-tc",
+        "samsung-dryer-1tc5",
+        "samsung-dryer-1tcs",
+        "lg-dryer-te1",
+        "lg-dryer-te3",
+        "lg-fridge-rs",
+        "midea-ac-ec54",
+        "ge-dishwasher-c7",
+        "lg-dryer-te4",
+        "lg-dryer-te5",
+        "lg-dryer-te6",
+        "daikin-ac-ce",
+        "daikin-ac-ec",
+        "daikin-ac-h2",
+        "daikin-ac-hc",
+        "daikin-ac-j4",
+        "daikin-ac-j5",
+        "daikin-ac-j7",
+        "daikin-ac-j8",
+        "daikin-ac-j9",
+        "daikin-ac-p4",
+        "haier-fridge-f1",
+        "haier-fridge-f2",
+        "haier-fridge-f3",
+        "haier-fridge-f4",
+        "haier-fridge-f5",
+        "haier-fridge-f6",
+        "haier-fridge-f7",
+        "haier-fridge-f8",
+        "haier-fridge-f9"
+      ]
+    ],
+    [
+      "fr défaut de température ou de capteur",
+      [
+        "lg-washer-te",
+        "ge-oven-f3",
+        "lg-dryer-te2",
+        "ge-oven-f4",
+        "samsung-dryer-ts",
+        "samsung-dryer-tc",
+        "samsung-dryer-t0",
+        "samsung-dryer-te",
+        "samsung-dryer-te3",
+        "samsung-dryer-tc5",
+        "samsung-dryer-tcs",
+        "samsung-dryer-1-tc",
+        "samsung-dryer-1tc5",
+        "samsung-dryer-1tcs",
+        "lg-dryer-te1",
+        "lg-dryer-te3",
+        "lg-fridge-rs",
+        "midea-ac-ec54",
+        "ge-dishwasher-c7",
+        "lg-dryer-te4",
+        "lg-dryer-te5",
+        "lg-dryer-te6",
+        "daikin-ac-ce",
+        "daikin-ac-ec",
+        "daikin-ac-h2",
+        "daikin-ac-hc",
+        "daikin-ac-j4",
+        "daikin-ac-j5",
+        "daikin-ac-j7",
+        "daikin-ac-j8",
+        "daikin-ac-j9",
+        "daikin-ac-p4",
+        "haier-fridge-f1",
+        "haier-fridge-f2",
+        "haier-fridge-f3",
+        "haier-fridge-f4",
+        "haier-fridge-f5",
+        "haier-fridge-f6",
+        "haier-fridge-f7",
+        "haier-fridge-f8",
+        "haier-fridge-f9"
+      ]
+    ],
+    [
+      "ar خلل درجة الحرارة أو دائرة المستشعر",
+      [
+        "lg-washer-te",
+        "ge-oven-f3",
+        "lg-dryer-te2",
+        "ge-oven-f4",
+        "samsung-dryer-ts",
+        "samsung-dryer-tc",
+        "samsung-dryer-t0",
+        "samsung-dryer-te",
+        "samsung-dryer-te3",
+        "samsung-dryer-tc5",
+        "samsung-dryer-tcs",
+        "samsung-dryer-1-tc",
+        "samsung-dryer-1tc5",
+        "samsung-dryer-1tcs",
+        "lg-dryer-te1",
+        "lg-dryer-te3",
+        "lg-fridge-rs",
+        "midea-ac-ec54",
+        "ge-dishwasher-c7",
+        "lg-dryer-te4",
+        "lg-dryer-te5",
+        "lg-dryer-te6",
+        "daikin-ac-ce",
+        "daikin-ac-ec",
+        "daikin-ac-h2",
+        "daikin-ac-hc",
+        "daikin-ac-j4",
+        "daikin-ac-j5",
+        "daikin-ac-j7",
+        "daikin-ac-j8",
+        "daikin-ac-j9",
+        "daikin-ac-p4",
+        "haier-fridge-f1",
+        "haier-fridge-f2",
+        "haier-fridge-f3",
+        "haier-fridge-f4",
+        "haier-fridge-f5",
+        "haier-fridge-f6",
+        "haier-fridge-f7",
+        "haier-fridge-f8",
+        "haier-fridge-f9"
+      ]
+    ],
+    [
+      "es fallo de temperatura o circuito de sensor",
+      [
+        "lg-washer-te",
+        "ge-oven-f3",
+        "lg-dryer-te2",
+        "ge-oven-f4",
+        "samsung-dryer-ts",
+        "samsung-dryer-tc",
+        "samsung-dryer-t0",
+        "samsung-dryer-te",
+        "samsung-dryer-te3",
+        "samsung-dryer-tc5",
+        "samsung-dryer-tcs",
+        "samsung-dryer-1-tc",
+        "samsung-dryer-1tc5",
+        "samsung-dryer-1tcs",
+        "lg-dryer-te1",
+        "lg-dryer-te3",
+        "lg-fridge-rs",
+        "midea-ac-ec54",
+        "ge-dishwasher-c7",
+        "lg-dryer-te4",
+        "lg-dryer-te5",
+        "lg-dryer-te6",
+        "daikin-ac-ce",
+        "daikin-ac-ec",
+        "daikin-ac-h2",
+        "daikin-ac-hc",
+        "daikin-ac-j4",
+        "daikin-ac-j5",
+        "daikin-ac-j7",
+        "daikin-ac-j8",
+        "daikin-ac-j9",
+        "daikin-ac-p4",
+        "haier-fridge-f1",
+        "haier-fridge-f2",
+        "haier-fridge-f3",
+        "haier-fridge-f4",
+        "haier-fridge-f5",
+        "haier-fridge-f6",
+        "haier-fridge-f7",
+        "haier-fridge-f8",
+        "haier-fridge-f9"
+      ]
+    ],
+    [
+      "en restricted exhaust airflow",
+      [
+        "lg-dryer-d90",
+        "lg-dryer-d95",
+        "lg-dryer-d80",
+        "lg-dryer-d75",
+        "whirlpool-dryer-af",
+        "whirlpool-dryer-f4-e3",
+        "maytag-dryer-af",
+        "maytag-dryer-f4-e3"
+      ]
+    ],
+    [
+      "fr débit d’évacuation réduit",
+      [
+        "lg-dryer-d90",
+        "lg-dryer-d95",
+        "lg-dryer-d80",
+        "lg-dryer-d75",
+        "whirlpool-dryer-af",
+        "whirlpool-dryer-f4-e3",
+        "maytag-dryer-af",
+        "maytag-dryer-f4-e3"
+      ]
+    ],
+    [
+      "ar ضعف تدفق هواء العادم",
+      [
+        "lg-dryer-d90",
+        "lg-dryer-d95",
+        "lg-dryer-d80",
+        "lg-dryer-d75",
+        "whirlpool-dryer-af",
+        "whirlpool-dryer-f4-e3",
+        "maytag-dryer-af",
+        "maytag-dryer-f4-e3"
+      ]
+    ],
+    [
+      "es flujo de escape restringido",
+      [
+        "lg-dryer-d90",
+        "lg-dryer-d95",
+        "lg-dryer-d80",
+        "lg-dryer-d75",
+        "whirlpool-dryer-af",
+        "whirlpool-dryer-f4-e3",
+        "maytag-dryer-af",
+        "maytag-dryer-f4-e3"
+      ]
+    ],
+    [
+      "en refrigerator compartment fan fault",
+      [
+        "samsung-fridge-22e",
+        "samsung-fridge-22c"
+      ]
+    ],
+    [
+      "fr défaut du ventilateur du réfrigérateur",
+      [
+        "samsung-fridge-22e",
+        "samsung-fridge-22c"
+      ]
+    ],
+    [
+      "ar خلل مروحة حجرة الثلاجة",
+      [
+        "samsung-fridge-22e",
+        "samsung-fridge-22c"
+      ]
+    ],
+    [
+      "es fallo del ventilador del frigorífico",
+      [
+        "samsung-fridge-22e",
+        "samsung-fridge-22c"
+      ]
+    ],
+    [
+      "en freezer fan feedback fault",
+      [
+        "samsung-fridge-21e",
+        "lg-fridge-ff"
+      ]
+    ],
+    [
+      "fr défaut de retour du ventilateur congélateur",
+      [
+        "samsung-fridge-21e",
+        "lg-fridge-ff"
+      ]
+    ],
+    [
+      "ar خلل إشارة مروحة المجمد",
+      [
+        "samsung-fridge-21e",
+        "lg-fridge-ff"
+      ]
+    ],
+    [
+      "es fallo de señal del ventilador del congelador",
+      [
+        "samsung-fridge-21e",
+        "lg-fridge-ff"
+      ]
+    ],
+    [
+      "en refrigerator defrost temperature sensor fault",
+      [
+        "samsung-fridge-5e",
+        "lg-fridge-ds",
+        "samsung-fridge-5c"
+      ]
+    ],
+    [
+      "fr défaut du capteur de dégivrage",
+      [
+        "samsung-fridge-5e",
+        "lg-fridge-ds",
+        "samsung-fridge-5c"
+      ]
+    ],
+    [
+      "ar خلل مستشعر حرارة إزالة الجليد",
+      [
+        "samsung-fridge-5e",
+        "lg-fridge-ds",
+        "samsung-fridge-5c"
+      ]
+    ],
+    [
+      "es fallo del sensor de desescarche",
+      [
+        "samsung-fridge-5e",
+        "lg-fridge-ds",
+        "samsung-fridge-5c"
+      ]
+    ],
+    [
+      "en heat-pump heating circuit fault",
+      [
+        "bosch-dishwasher-e09",
+        "bosch-dishwasher-e20",
+        "bosch-dishwasher-e2030",
+        "bosch-dishwasher-e6001"
+      ]
+    ],
+    [
+      "fr défaut du chauffage de la pompe à chaleur",
+      [
+        "bosch-dishwasher-e09",
+        "bosch-dishwasher-e20",
+        "bosch-dishwasher-e2030",
+        "bosch-dishwasher-e6001"
+      ]
+    ],
+    [
+      "ar خلل دائرة تسخين المضخة الحرارية",
+      [
+        "bosch-dishwasher-e09",
+        "bosch-dishwasher-e20",
+        "bosch-dishwasher-e2030",
+        "bosch-dishwasher-e6001"
+      ]
+    ],
+    [
+      "es fallo de calentamiento de la bomba de calor",
+      [
+        "bosch-dishwasher-e09",
+        "bosch-dishwasher-e20",
+        "bosch-dishwasher-e2030",
+        "bosch-dishwasher-e6001"
+      ]
+    ],
+    [
+      "en possible leak or flood protection",
+      [
+        "bosch-dishwasher-e15",
+        "beko-dishwasher-e01",
+        "electrolux-dishwasher-i30",
+        "kitchenaid-dishwasher-f8e4",
+        "ge-dishwasher-leak-detected",
+        "siemens-dishwasher-e15",
+        "siemens-washer-e23",
+        "bosch-washer-e23",
+        "bosch-washer-f23",
+        "bosch-dishwasher-e3100",
+        "aeg-dishwasher-i30",
+        "indesit-dishwasher-f01"
+      ]
+    ],
+    [
+      "fr fuite possible ou protection antifuite",
+      [
+        "bosch-dishwasher-e15",
+        "beko-dishwasher-e01",
+        "electrolux-dishwasher-i30",
+        "kitchenaid-dishwasher-f8e4",
+        "ge-dishwasher-leak-detected",
+        "siemens-dishwasher-e15",
+        "siemens-washer-e23",
+        "bosch-washer-e23",
+        "bosch-washer-f23",
+        "bosch-dishwasher-e3100",
+        "aeg-dishwasher-i30",
+        "indesit-dishwasher-f01"
+      ]
+    ],
+    [
+      "ar تسرب محتمل أو حماية من الفيضان",
+      [
+        "bosch-dishwasher-e15",
+        "beko-dishwasher-e01",
+        "electrolux-dishwasher-i30",
+        "kitchenaid-dishwasher-f8e4",
+        "ge-dishwasher-leak-detected",
+        "siemens-dishwasher-e15",
+        "siemens-washer-e23",
+        "bosch-washer-e23",
+        "bosch-washer-f23",
+        "bosch-dishwasher-e3100",
+        "aeg-dishwasher-i30",
+        "indesit-dishwasher-f01"
+      ]
+    ],
+    [
+      "es posible fuga o protección antifugas",
+      [
+        "bosch-dishwasher-e15",
+        "beko-dishwasher-e01",
+        "electrolux-dishwasher-i30",
+        "kitchenaid-dishwasher-f8e4",
+        "ge-dishwasher-leak-detected",
+        "siemens-dishwasher-e15",
+        "siemens-washer-e23",
+        "bosch-washer-e23",
+        "bosch-washer-f23",
+        "bosch-dishwasher-e3100",
+        "aeg-dishwasher-i30",
+        "indesit-dishwasher-f01"
+      ]
+    ],
+    [
+      "en filter or water circulation restriction",
+      [
+        "bosch-dishwasher-e22",
+        "frigidaire-dishwasher-i40",
+        "siemens-dishwasher-e22",
+        "bosch-dryer-e01",
+        "bosch-dryer-e02",
+        "bosch-dishwasher-e9240",
+        "lg-dryer-if",
+        "lg-dryer-fo"
+      ]
+    ],
+    [
+      "fr filtre ou circulation d’eau obstruée",
+      [
+        "bosch-dishwasher-e22",
+        "frigidaire-dishwasher-i40",
+        "siemens-dishwasher-e22",
+        "bosch-dryer-e01",
+        "bosch-dryer-e02",
+        "bosch-dishwasher-e9240",
+        "lg-dryer-if",
+        "lg-dryer-fo"
+      ]
+    ],
+    [
+      "ar انسداد المرشح أو دوران الماء",
+      [
+        "bosch-dishwasher-e22",
+        "frigidaire-dishwasher-i40",
+        "siemens-dishwasher-e22",
+        "bosch-dryer-e01",
+        "bosch-dryer-e02",
+        "bosch-dishwasher-e9240",
+        "lg-dryer-if",
+        "lg-dryer-fo"
+      ]
+    ],
+    [
+      "es restricción del filtro o circulación de agua",
+      [
+        "bosch-dishwasher-e22",
+        "frigidaire-dishwasher-i40",
+        "siemens-dishwasher-e22",
+        "bosch-dryer-e01",
+        "bosch-dryer-e02",
+        "bosch-dishwasher-e9240",
+        "lg-dryer-if",
+        "lg-dryer-fo"
+      ]
+    ],
+    [
+      "en detergent dispenser solenoid circuit fault",
+      [
+        "bosch-dishwasher-e19",
+        "bosch-dishwasher-e6900"
+      ]
+    ],
+    [
+      "fr défaut du circuit de l’électroaimant du distributeur",
+      [
+        "bosch-dishwasher-e19",
+        "bosch-dishwasher-e6900"
+      ]
+    ],
+    [
+      "ar خلل دائرة ملف موزع المنظف",
+      [
+        "bosch-dishwasher-e19",
+        "bosch-dishwasher-e6900"
+      ]
+    ],
+    [
+      "es fallo del circuito del solenoide del dispensador",
+      [
+        "bosch-dishwasher-e19",
+        "bosch-dishwasher-e6900"
+      ]
+    ],
+    [
+      "en low supply voltage detected",
+      [
+        "bosch-dishwasher-e27",
+        "samsung-fridge-85e",
+        "midea-ac-pc10",
+        "samsung-fridge-85c",
+        "siemens-dishwasher-e27",
+        "bosch-dishwasher-e9001"
+      ]
+    ],
+    [
+      "fr tension d’alimentation insuffisante",
+      [
+        "bosch-dishwasher-e27",
+        "samsung-fridge-85e",
+        "midea-ac-pc10",
+        "samsung-fridge-85c",
+        "siemens-dishwasher-e27",
+        "bosch-dishwasher-e9001"
+      ]
+    ],
+    [
+      "ar اكتشاف انخفاض جهد التغذية",
+      [
+        "bosch-dishwasher-e27",
+        "samsung-fridge-85e",
+        "midea-ac-pc10",
+        "samsung-fridge-85c",
+        "siemens-dishwasher-e27",
+        "bosch-dishwasher-e9001"
+      ]
+    ],
+    [
+      "es tensión de alimentación baja",
+      [
+        "bosch-dishwasher-e27",
+        "samsung-fridge-85e",
+        "midea-ac-pc10",
+        "samsung-fridge-85c",
+        "siemens-dishwasher-e27",
+        "bosch-dishwasher-e9001"
+      ]
+    ],
+    [
+      "en water intake or drainage problem",
+      [
+        "electrolux-washer-e10",
+        "electrolux-washer-e11",
+        "haier-washer-e4"
+      ]
+    ],
+    [
+      "fr problème d’arrivée d’eau ou de vidange",
+      [
+        "electrolux-washer-e10",
+        "electrolux-washer-e11",
+        "haier-washer-e4"
+      ]
+    ],
+    [
+      "ar مشكلة دخول الماء أو التصريف",
+      [
+        "electrolux-washer-e10",
+        "electrolux-washer-e11",
+        "haier-washer-e4"
+      ]
+    ],
+    [
+      "es problema de entrada o desagüe",
+      [
+        "electrolux-washer-e10",
+        "electrolux-washer-e11",
+        "haier-washer-e4"
+      ]
+    ],
+    [
+      "en abnormal high temperature",
+      [
+        "ge-oven-f2",
+        "ge-oven-f20",
+        "lg-ac-ch61",
+        "lg-ac-ch34",
+        "lg-ac-p4",
+        "lg-ac-p6",
+        "lg-ac-p7",
+        "lg-ac-p8",
+        "siemens-washer-e20",
+        "siemens-washer-f20",
+        "bosch-washer-e20",
+        "bosch-washer-f20",
+        "daikin-ac-aa",
+        "daikin-ac-hh",
+        "daikin-ac-l3"
+      ]
+    ],
+    [
+      "fr température anormalement élevée",
+      [
+        "ge-oven-f2",
+        "ge-oven-f20",
+        "lg-ac-ch61",
+        "lg-ac-ch34",
+        "lg-ac-p4",
+        "lg-ac-p6",
+        "lg-ac-p7",
+        "lg-ac-p8",
+        "siemens-washer-e20",
+        "siemens-washer-f20",
+        "bosch-washer-e20",
+        "bosch-washer-f20",
+        "daikin-ac-aa",
+        "daikin-ac-hh",
+        "daikin-ac-l3"
+      ]
+    ],
+    [
+      "ar ارتفاع غير طبيعي في الحرارة",
+      [
+        "ge-oven-f2",
+        "ge-oven-f20",
+        "lg-ac-ch61",
+        "lg-ac-ch34",
+        "lg-ac-p4",
+        "lg-ac-p6",
+        "lg-ac-p7",
+        "lg-ac-p8",
+        "siemens-washer-e20",
+        "siemens-washer-f20",
+        "bosch-washer-e20",
+        "bosch-washer-f20",
+        "daikin-ac-aa",
+        "daikin-ac-hh",
+        "daikin-ac-l3"
+      ]
+    ],
+    [
+      "es temperatura anormalmente alta",
+      [
+        "ge-oven-f2",
+        "ge-oven-f20",
+        "lg-ac-ch61",
+        "lg-ac-ch34",
+        "lg-ac-p4",
+        "lg-ac-p6",
+        "lg-ac-p7",
+        "lg-ac-p8",
+        "siemens-washer-e20",
+        "siemens-washer-f20",
+        "bosch-washer-e20",
+        "bosch-washer-f20",
+        "daikin-ac-aa",
+        "daikin-ac-hh",
+        "daikin-ac-l3"
+      ]
+    ],
+    [
+      "en communication fault on applicable systems",
+      [
+        "daikin-ac-u4",
+        "carrier-ac-e1",
+        "samsung-washer-ac",
+        "samsung-washer-ae",
+        "samsung-fridge-pc-er",
+        "samsung-fridge-pc-ch",
+        "samsung-dryer-ac",
+        "samsung-dryer-et",
+        "samsung-dryer-ae",
+        "samsung-dryer-eee",
+        "samsung-dryer-ae4",
+        "samsung-dryer-ae3",
+        "samsung-dryer-ae5",
+        "samsung-dryer-e3",
+        "samsung-dryer-1-ac",
+        "lg-fridge-co",
+        "kitchenaid-dishwasher-f6e1",
+        "midea-ac-eh0b",
+        "midea-ac-el01",
+        "midea-ac-pc40",
+        "lg-ac-ch05",
+        "lg-ac-e0",
+        "lg-ac-ch53",
+        "lg-ac-ch93",
+        "midea-ac-e1",
+        "bosch-dishwasher-e0110",
+        "daikin-ac-u6",
+        "daikin-ac-u7",
+        "daikin-ac-u9",
+        "daikin-ac-ue",
+        "daikin-ac-uj",
+        "daikin-ac-m8",
+        "haier-fridge-e0",
+        "haier-ac-e7"
+      ]
+    ],
+    [
+      "fr défaut de communication sur les systèmes concernés",
+      [
+        "daikin-ac-u4",
+        "carrier-ac-e1",
+        "samsung-washer-ac",
+        "samsung-washer-ae",
+        "samsung-fridge-pc-er",
+        "samsung-fridge-pc-ch",
+        "samsung-dryer-ac",
+        "samsung-dryer-et",
+        "samsung-dryer-ae",
+        "samsung-dryer-eee",
+        "samsung-dryer-ae4",
+        "samsung-dryer-ae3",
+        "samsung-dryer-ae5",
+        "samsung-dryer-e3",
+        "samsung-dryer-1-ac",
+        "lg-fridge-co",
+        "kitchenaid-dishwasher-f6e1",
+        "midea-ac-eh0b",
+        "midea-ac-el01",
+        "midea-ac-pc40",
+        "lg-ac-ch05",
+        "lg-ac-e0",
+        "lg-ac-ch53",
+        "lg-ac-ch93",
+        "midea-ac-e1",
+        "bosch-dishwasher-e0110",
+        "daikin-ac-u6",
+        "daikin-ac-u7",
+        "daikin-ac-u9",
+        "daikin-ac-ue",
+        "daikin-ac-uj",
+        "daikin-ac-m8",
+        "haier-fridge-e0",
+        "haier-ac-e7"
+      ]
+    ],
+    [
+      "ar خلل الاتصال في الأنظمة المعنية",
+      [
+        "daikin-ac-u4",
+        "carrier-ac-e1",
+        "samsung-washer-ac",
+        "samsung-washer-ae",
+        "samsung-fridge-pc-er",
+        "samsung-fridge-pc-ch",
+        "samsung-dryer-ac",
+        "samsung-dryer-et",
+        "samsung-dryer-ae",
+        "samsung-dryer-eee",
+        "samsung-dryer-ae4",
+        "samsung-dryer-ae3",
+        "samsung-dryer-ae5",
+        "samsung-dryer-e3",
+        "samsung-dryer-1-ac",
+        "lg-fridge-co",
+        "kitchenaid-dishwasher-f6e1",
+        "midea-ac-eh0b",
+        "midea-ac-el01",
+        "midea-ac-pc40",
+        "lg-ac-ch05",
+        "lg-ac-e0",
+        "lg-ac-ch53",
+        "lg-ac-ch93",
+        "midea-ac-e1",
+        "bosch-dishwasher-e0110",
+        "daikin-ac-u6",
+        "daikin-ac-u7",
+        "daikin-ac-u9",
+        "daikin-ac-ue",
+        "daikin-ac-uj",
+        "daikin-ac-m8",
+        "haier-fridge-e0",
+        "haier-ac-e7"
+      ]
+    ],
+    [
+      "es fallo de comunicación en sistemas compatibles",
+      [
+        "daikin-ac-u4",
+        "carrier-ac-e1",
+        "samsung-washer-ac",
+        "samsung-washer-ae",
+        "samsung-fridge-pc-er",
+        "samsung-fridge-pc-ch",
+        "samsung-dryer-ac",
+        "samsung-dryer-et",
+        "samsung-dryer-ae",
+        "samsung-dryer-eee",
+        "samsung-dryer-ae4",
+        "samsung-dryer-ae3",
+        "samsung-dryer-ae5",
+        "samsung-dryer-e3",
+        "samsung-dryer-1-ac",
+        "lg-fridge-co",
+        "kitchenaid-dishwasher-f6e1",
+        "midea-ac-eh0b",
+        "midea-ac-el01",
+        "midea-ac-pc40",
+        "lg-ac-ch05",
+        "lg-ac-e0",
+        "lg-ac-ch53",
+        "lg-ac-ch93",
+        "midea-ac-e1",
+        "bosch-dishwasher-e0110",
+        "daikin-ac-u6",
+        "daikin-ac-u7",
+        "daikin-ac-u9",
+        "daikin-ac-ue",
+        "daikin-ac-uj",
+        "daikin-ac-m8",
+        "haier-fridge-e0",
+        "haier-ac-e7"
+      ]
+    ],
+    [
+      "en high-pressure protection",
+      [
+        "daikin-ac-e3",
+        "daikin-ac-f6",
+        "daikin-ac-fa",
+        "haier-ac-f20"
+      ]
+    ],
+    [
+      "fr protection haute pression",
+      [
+        "daikin-ac-e3",
+        "daikin-ac-f6",
+        "daikin-ac-fa",
+        "haier-ac-f20"
+      ]
+    ],
+    [
+      "ar حماية الضغط المرتفع",
+      [
+        "daikin-ac-e3",
+        "daikin-ac-f6",
+        "daikin-ac-fa",
+        "haier-ac-f20"
+      ]
+    ],
+    [
+      "es protección de alta presión",
+      [
+        "daikin-ac-e3",
+        "daikin-ac-f6",
+        "daikin-ac-fa",
+        "haier-ac-f20"
+      ]
+    ],
+    [
+      "en compressor or overload fault",
+      [
+        "daikin-ac-e5",
+        "midea-ac-pc04",
+        "midea-ac-pc42",
+        "samsung-fridge-84c",
+        "lg-dryer-le2",
+        "lg-dryer-ae",
+        "lg-dryer-ce1"
+      ]
+    ],
+    [
+      "fr défaut du compresseur ou surcharge",
+      [
+        "daikin-ac-e5",
+        "midea-ac-pc04",
+        "midea-ac-pc42",
+        "samsung-fridge-84c",
+        "lg-dryer-le2",
+        "lg-dryer-ae",
+        "lg-dryer-ce1"
+      ]
+    ],
+    [
+      "ar خلل الضاغط أو الحمل الزائد",
+      [
+        "daikin-ac-e5",
+        "midea-ac-pc04",
+        "midea-ac-pc42",
+        "samsung-fridge-84c",
+        "lg-dryer-le2",
+        "lg-dryer-ae",
+        "lg-dryer-ce1"
+      ]
+    ],
+    [
+      "es fallo del compresor o sobrecarga",
+      [
+        "daikin-ac-e5",
+        "midea-ac-pc04",
+        "midea-ac-pc42",
+        "samsung-fridge-84c",
+        "lg-dryer-le2",
+        "lg-dryer-ae",
+        "lg-dryer-ce1"
+      ]
+    ],
+    [
+      "en fan system fault",
+      [
+        "daikin-ac-e7",
+        "daikin-ac-a6",
+        "ge-oven-f350",
+        "midea-ac-eh03",
+        "midea-ac-ec07",
+        "lg-dryer-le3",
+        "haier-fridge-e1",
+        "haier-fridge-e2",
+        "haier-fridge-e6",
+        "haier-fridge-e9",
+        "haier-ac-f8"
+      ]
+    ],
+    [
+      "fr défaut de ventilation",
+      [
+        "daikin-ac-e7",
+        "daikin-ac-a6",
+        "ge-oven-f350",
+        "midea-ac-eh03",
+        "midea-ac-ec07",
+        "lg-dryer-le3",
+        "haier-fridge-e1",
+        "haier-fridge-e2",
+        "haier-fridge-e6",
+        "haier-fridge-e9",
+        "haier-ac-f8"
+      ]
+    ],
+    [
+      "ar خلل نظام المروحة",
+      [
+        "daikin-ac-e7",
+        "daikin-ac-a6",
+        "ge-oven-f350",
+        "midea-ac-eh03",
+        "midea-ac-ec07",
+        "lg-dryer-le3",
+        "haier-fridge-e1",
+        "haier-fridge-e2",
+        "haier-fridge-e6",
+        "haier-fridge-e9",
+        "haier-ac-f8"
+      ]
+    ],
+    [
+      "es fallo del ventilador",
+      [
+        "daikin-ac-e7",
+        "daikin-ac-a6",
+        "ge-oven-f350",
+        "midea-ac-eh03",
+        "midea-ac-ec07",
+        "lg-dryer-le3",
+        "haier-fridge-e1",
+        "haier-fridge-e2",
+        "haier-fridge-e6",
+        "haier-fridge-e9",
+        "haier-ac-f8"
+      ]
+    ],
+    [
+      "en electronic control circuit fault",
+      [
+        "daikin-ac-a1",
+        "ge-oven-f5",
+        "ge-oven-f8",
+        "ge-oven-ff",
+        "daikin-ac-e1",
+        "carrier-ac-e7",
+        "samsung-dryer-1-ac7",
+        "midea-ac-eh00",
+        "midea-ac-eh0a",
+        "midea-ac-ec51",
+        "siemens-dishwasher-e01",
+        "siemens-dishwasher-e02",
+        "siemens-dishwasher-e03",
+        "siemens-dishwasher-e04",
+        "siemens-dishwasher-e05",
+        "bosch-dishwasher-e02",
+        "bosch-dishwasher-e03",
+        "bosch-dishwasher-e0103",
+        "bosch-dishwasher-e0107",
+        "daikin-ac-l1",
+        "daikin-ac-uh",
+        "daikin-ac-m1",
+        "indesit-washer-f01",
+        "indesit-washer-f09",
+        "indesit-washer-f12"
+      ]
+    ],
+    [
+      "fr défaut de commande électronique",
+      [
+        "daikin-ac-a1",
+        "ge-oven-f5",
+        "ge-oven-f8",
+        "ge-oven-ff",
+        "daikin-ac-e1",
+        "carrier-ac-e7",
+        "samsung-dryer-1-ac7",
+        "midea-ac-eh00",
+        "midea-ac-eh0a",
+        "midea-ac-ec51",
+        "siemens-dishwasher-e01",
+        "siemens-dishwasher-e02",
+        "siemens-dishwasher-e03",
+        "siemens-dishwasher-e04",
+        "siemens-dishwasher-e05",
+        "bosch-dishwasher-e02",
+        "bosch-dishwasher-e03",
+        "bosch-dishwasher-e0103",
+        "bosch-dishwasher-e0107",
+        "daikin-ac-l1",
+        "daikin-ac-uh",
+        "daikin-ac-m1",
+        "indesit-washer-f01",
+        "indesit-washer-f09",
+        "indesit-washer-f12"
+      ]
+    ],
+    [
+      "ar خلل دائرة التحكم الإلكترونية",
+      [
+        "daikin-ac-a1",
+        "ge-oven-f5",
+        "ge-oven-f8",
+        "ge-oven-ff",
+        "daikin-ac-e1",
+        "carrier-ac-e7",
+        "samsung-dryer-1-ac7",
+        "midea-ac-eh00",
+        "midea-ac-eh0a",
+        "midea-ac-ec51",
+        "siemens-dishwasher-e01",
+        "siemens-dishwasher-e02",
+        "siemens-dishwasher-e03",
+        "siemens-dishwasher-e04",
+        "siemens-dishwasher-e05",
+        "bosch-dishwasher-e02",
+        "bosch-dishwasher-e03",
+        "bosch-dishwasher-e0103",
+        "bosch-dishwasher-e0107",
+        "daikin-ac-l1",
+        "daikin-ac-uh",
+        "daikin-ac-m1",
+        "indesit-washer-f01",
+        "indesit-washer-f09",
+        "indesit-washer-f12"
+      ]
+    ],
+    [
+      "es fallo de control electrónico",
+      [
+        "daikin-ac-a1",
+        "ge-oven-f5",
+        "ge-oven-f8",
+        "ge-oven-ff",
+        "daikin-ac-e1",
+        "carrier-ac-e7",
+        "samsung-dryer-1-ac7",
+        "midea-ac-eh00",
+        "midea-ac-eh0a",
+        "midea-ac-ec51",
+        "siemens-dishwasher-e01",
+        "siemens-dishwasher-e02",
+        "siemens-dishwasher-e03",
+        "siemens-dishwasher-e04",
+        "siemens-dishwasher-e05",
+        "bosch-dishwasher-e02",
+        "bosch-dishwasher-e03",
+        "bosch-dishwasher-e0103",
+        "bosch-dishwasher-e0107",
+        "daikin-ac-l1",
+        "daikin-ac-uh",
+        "daikin-ac-m1",
+        "indesit-washer-f01",
+        "indesit-washer-f09",
+        "indesit-washer-f12"
+      ]
+    ],
+    [
+      "en condensate drain level control fault",
+      [
+        "daikin-ac-a3",
+        "carrier-ac-ee",
+        "lg-ac-ch04",
+        "lg-ac-fl"
+      ]
+    ],
+    [
+      "fr défaut du contrôle de niveau des condensats",
+      [
+        "daikin-ac-a3",
+        "carrier-ac-ee",
+        "lg-ac-ch04",
+        "lg-ac-fl"
+      ]
+    ],
+    [
+      "ar خلل التحكم بمستوى تصريف التكاثف",
+      [
+        "daikin-ac-a3",
+        "carrier-ac-ee",
+        "lg-ac-ch04",
+        "lg-ac-fl"
+      ]
+    ],
+    [
+      "es fallo de control del nivel de condensados",
+      [
+        "daikin-ac-a3",
+        "carrier-ac-ee",
+        "lg-ac-ch04",
+        "lg-ac-fl"
+      ]
+    ],
+    [
+      "en supply voltage fault",
+      [
+        "daikin-ac-u2",
+        "samsung-washer-uc",
+        "daikin-ac-a8",
+        "carrier-ac-ed",
+        "samsung-dryer-9c1",
+        "samsung-dryer-9e",
+        "samsung-dryer-2e",
+        "samsung-dryer-9e1",
+        "samsung-fridge-88-88",
+        "midea-ac-p1",
+        "lg-dryer-ps",
+        "daikin-ac-p1",
+        "haier-ac-f19"
+      ]
+    ],
+    [
+      "fr défaut de tension d’alimentation",
+      [
+        "daikin-ac-u2",
+        "samsung-washer-uc",
+        "daikin-ac-a8",
+        "carrier-ac-ed",
+        "samsung-dryer-9c1",
+        "samsung-dryer-9e",
+        "samsung-dryer-2e",
+        "samsung-dryer-9e1",
+        "samsung-fridge-88-88",
+        "midea-ac-p1",
+        "lg-dryer-ps",
+        "daikin-ac-p1",
+        "haier-ac-f19"
+      ]
+    ],
+    [
+      "ar خلل جهد التغذية",
+      [
+        "daikin-ac-u2",
+        "samsung-washer-uc",
+        "daikin-ac-a8",
+        "carrier-ac-ed",
+        "samsung-dryer-9c1",
+        "samsung-dryer-9e",
+        "samsung-dryer-2e",
+        "samsung-dryer-9e1",
+        "samsung-fridge-88-88",
+        "midea-ac-p1",
+        "lg-dryer-ps",
+        "daikin-ac-p1",
+        "haier-ac-f19"
+      ]
+    ],
+    [
+      "es fallo de tensión de alimentación",
+      [
+        "daikin-ac-u2",
+        "samsung-washer-uc",
+        "daikin-ac-a8",
+        "carrier-ac-ed",
+        "samsung-dryer-9c1",
+        "samsung-dryer-9e",
+        "samsung-dryer-2e",
+        "samsung-dryer-9e1",
+        "samsung-fridge-88-88",
+        "midea-ac-p1",
+        "lg-dryer-ps",
+        "daikin-ac-p1",
+        "haier-ac-f19"
+      ]
+    ],
+    [
+      "en vibration sensing fault",
+      [
+        "samsung-washer-8c",
+        "lg-washer-vs",
+        "lg-washer-us"
+      ]
+    ],
+    [
+      "fr défaut de détection des vibrations",
+      [
+        "samsung-washer-8c",
+        "lg-washer-vs",
+        "lg-washer-us"
+      ]
+    ],
+    [
+      "ar خلل مستشعر الاهتزاز",
+      [
+        "samsung-washer-8c",
+        "lg-washer-vs",
+        "lg-washer-us"
+      ]
+    ],
+    [
+      "es fallo de detección de vibraciones",
+      [
+        "samsung-washer-8c",
+        "lg-washer-vs",
+        "lg-washer-us"
+      ]
+    ],
+    [
+      "en abnormal compressor current detected",
+      [
+        "samsung-fridge-83e",
+        "daikin-ac-e6",
+        "daikin-ac-e8",
+        "midea-ac-pc49",
+        "daikin-ac-l8"
+      ]
+    ],
+    [
+      "fr courant compresseur anormal détecté",
+      [
+        "samsung-fridge-83e",
+        "daikin-ac-e6",
+        "daikin-ac-e8",
+        "midea-ac-pc49",
+        "daikin-ac-l8"
+      ]
+    ],
+    [
+      "ar اكتشاف تيار غير طبيعي للضاغط",
+      [
+        "samsung-fridge-83e",
+        "daikin-ac-e6",
+        "daikin-ac-e8",
+        "midea-ac-pc49",
+        "daikin-ac-l8"
+      ]
+    ],
+    [
+      "es corriente anormal del compresor",
+      [
+        "samsung-fridge-83e",
+        "daikin-ac-e6",
+        "daikin-ac-e8",
+        "midea-ac-pc49",
+        "daikin-ac-l8"
+      ]
+    ],
+    [
+      "en excessive supply voltage detected",
+      [
+        "samsung-fridge-86e",
+        "midea-ac-pc11"
+      ]
+    ],
+    [
+      "fr tension d’alimentation excessive",
+      [
+        "samsung-fridge-86e",
+        "midea-ac-pc11"
+      ]
+    ],
+    [
+      "ar اكتشاف ارتفاع جهد التغذية",
+      [
+        "samsung-fridge-86e",
+        "midea-ac-pc11"
+      ]
+    ],
+    [
+      "es tensión de alimentación excesiva",
+      [
+        "samsung-fridge-86e",
+        "midea-ac-pc11"
+      ]
+    ],
+    [
+      "en drain pump or motor fault",
+      [
+        "lg-washer-e3",
+        "bosch-dishwasher-e23",
+        "siemens-dishwasher-e23",
+        "bosch-dishwasher-e6101",
+        "indesit-washer-f11"
+      ]
+    ],
+    [
+      "fr défaut de pompe ou moteur de vidange",
+      [
+        "lg-washer-e3",
+        "bosch-dishwasher-e23",
+        "siemens-dishwasher-e23",
+        "bosch-dishwasher-e6101",
+        "indesit-washer-f11"
+      ]
+    ],
+    [
+      "ar خلل مضخة أو محرك التصريف",
+      [
+        "lg-washer-e3",
+        "bosch-dishwasher-e23",
+        "siemens-dishwasher-e23",
+        "bosch-dishwasher-e6101",
+        "indesit-washer-f11"
+      ]
+    ],
+    [
+      "es fallo de bomba o motor de desagüe",
+      [
+        "lg-washer-e3",
+        "bosch-dishwasher-e23",
+        "siemens-dishwasher-e23",
+        "bosch-dishwasher-e6101",
+        "indesit-washer-f11"
+      ]
+    ],
+    [
+      "en heating electronics self-test fault",
+      [
+        "bosch-dishwasher-e04",
+        "bosch-dishwasher-e0105"
+      ]
+    ],
+    [
+      "fr défaut d’autotest électronique du chauffage",
+      [
+        "bosch-dishwasher-e04",
+        "bosch-dishwasher-e0105"
+      ]
+    ],
+    [
+      "ar خلل اختبار إلكترونيات التسخين",
+      [
+        "bosch-dishwasher-e04",
+        "bosch-dishwasher-e0105"
+      ]
+    ],
+    [
+      "es fallo de autoprueba electrónica de calentamiento",
+      [
+        "bosch-dishwasher-e04",
+        "bosch-dishwasher-e0105"
+      ]
+    ],
+    [
+      "en wash-arm diverter control circuit fault",
+      [
+        "bosch-dishwasher-e05",
+        "bosch-dishwasher-e0106"
+      ]
+    ],
+    [
+      "fr défaut du circuit de distribution des bras",
+      [
+        "bosch-dishwasher-e05",
+        "bosch-dishwasher-e0106"
+      ]
+    ],
+    [
+      "ar خلل دائرة التحكم بموزع أذرع الغسيل",
+      [
+        "bosch-dishwasher-e05",
+        "bosch-dishwasher-e0106"
+      ]
+    ],
+    [
+      "es fallo del circuito de distribución de brazos",
+      [
+        "bosch-dishwasher-e05",
+        "bosch-dishwasher-e0106"
+      ]
+    ],
+    [
+      "en door sensor circuit fault",
+      [
+        "bosch-dishwasher-e06",
+        "siemens-dishwasher-e06",
+        "bosch-dishwasher-e8000",
+        "whirlpool-washer-f5-e1",
+        "maytag-washer-f5-e1"
+      ]
+    ],
+    [
+      "fr défaut du circuit du capteur de porte",
+      [
+        "bosch-dishwasher-e06",
+        "siemens-dishwasher-e06",
+        "bosch-dishwasher-e8000",
+        "whirlpool-washer-f5-e1",
+        "maytag-washer-f5-e1"
+      ]
+    ],
+    [
+      "ar خلل دائرة مستشعر الباب",
+      [
+        "bosch-dishwasher-e06",
+        "siemens-dishwasher-e06",
+        "bosch-dishwasher-e8000",
+        "whirlpool-washer-f5-e1",
+        "maytag-washer-f5-e1"
+      ]
+    ],
+    [
+      "es fallo del circuito del sensor de puerta",
+      [
+        "bosch-dishwasher-e06",
+        "siemens-dishwasher-e06",
+        "bosch-dishwasher-e8000",
+        "whirlpool-washer-f5-e1",
+        "maytag-washer-f5-e1"
+      ]
+    ],
+    [
+      "en zeolite drying fan motor fault",
+      [
+        "bosch-dishwasher-e07",
+        "bosch-dishwasher-e2130"
+      ]
+    ],
+    [
+      "fr défaut du ventilateur de séchage zéolite",
+      [
+        "bosch-dishwasher-e07",
+        "bosch-dishwasher-e2130"
+      ]
+    ],
+    [
+      "ar خلل محرك مروحة تجفيف الزيوليت",
+      [
+        "bosch-dishwasher-e07",
+        "bosch-dishwasher-e2130"
+      ]
+    ],
+    [
+      "es fallo del ventilador de secado zeolita",
+      [
+        "bosch-dishwasher-e07",
+        "bosch-dishwasher-e2130"
+      ]
+    ],
+    [
+      "en zeolite chamber heating fault",
+      [
+        "bosch-dishwasher-e10",
+        "bosch-dishwasher-e2120"
+      ]
+    ],
+    [
+      "fr défaut du chauffage de la chambre zéolite",
+      [
+        "bosch-dishwasher-e10",
+        "bosch-dishwasher-e2120"
+      ]
+    ],
+    [
+      "ar خلل تسخين حجرة الزيوليت",
+      [
+        "bosch-dishwasher-e10",
+        "bosch-dishwasher-e2120"
+      ]
+    ],
+    [
+      "es fallo de calentamiento de cámara zeolita",
+      [
+        "bosch-dishwasher-e10",
+        "bosch-dishwasher-e2120"
+      ]
+    ],
+    [
+      "en water flow measurement or fill fault",
+      [
+        "bosch-dishwasher-e14",
+        "bosch-dishwasher-e3000"
+      ]
+    ],
+    [
+      "fr défaut de mesure du débit ou remplissage",
+      [
+        "bosch-dishwasher-e14",
+        "bosch-dishwasher-e3000"
+      ]
+    ],
+    [
+      "ar خلل قياس تدفق الماء أو التعبئة",
+      [
+        "bosch-dishwasher-e14",
+        "bosch-dishwasher-e3000"
+      ]
+    ],
+    [
+      "es fallo de medición de flujo o llenado",
+      [
+        "bosch-dishwasher-e14",
+        "bosch-dishwasher-e3000"
+      ]
+    ],
+    [
+      "en detergent dispensing system fault",
+      [
+        "whirlpool-washer-f8-e2",
+        "maytag-washer-f8-e2",
+        "ge-dishwasher-c8",
+        "siemens-dishwasher-e19"
+      ]
+    ],
+    [
+      "fr défaut du système de distribution de lessive",
+      [
+        "whirlpool-washer-f8-e2",
+        "maytag-washer-f8-e2",
+        "ge-dishwasher-c8",
+        "siemens-dishwasher-e19"
+      ]
+    ],
+    [
+      "ar خلل نظام توزيع المنظف",
+      [
+        "whirlpool-washer-f8-e2",
+        "maytag-washer-f8-e2",
+        "ge-dishwasher-c8",
+        "siemens-dishwasher-e19"
+      ]
+    ],
+    [
+      "es fallo del sistema dispensador",
+      [
+        "whirlpool-washer-f8-e2",
+        "maytag-washer-f8-e2",
+        "ge-dishwasher-c8",
+        "siemens-dishwasher-e19"
+      ]
+    ],
+    [
+      "en oven keypad fault",
+      [
+        "ge-oven-f0",
+        "ge-oven-f1",
+        "ge-oven-f6",
+        "ge-oven-f7",
+        "samsung-dryer-be",
+        "samsung-dryer-be2",
+        "samsung-dryer-bc2",
+        "samsung-dryer-6e",
+        "samsung-dryer-6e2",
+        "samsung-dryer-6c2"
+      ]
+    ],
+    [
+      "fr défaut du clavier du four",
+      [
+        "ge-oven-f0",
+        "ge-oven-f1",
+        "ge-oven-f6",
+        "ge-oven-f7",
+        "samsung-dryer-be",
+        "samsung-dryer-be2",
+        "samsung-dryer-bc2",
+        "samsung-dryer-6e",
+        "samsung-dryer-6e2",
+        "samsung-dryer-6c2"
+      ]
+    ],
+    [
+      "ar خلل لوحة مفاتيح الفرن",
+      [
+        "ge-oven-f0",
+        "ge-oven-f1",
+        "ge-oven-f6",
+        "ge-oven-f7",
+        "samsung-dryer-be",
+        "samsung-dryer-be2",
+        "samsung-dryer-bc2",
+        "samsung-dryer-6e",
+        "samsung-dryer-6e2",
+        "samsung-dryer-6c2"
+      ]
+    ],
+    [
+      "es fallo del teclado del horno",
+      [
+        "ge-oven-f0",
+        "ge-oven-f1",
+        "ge-oven-f6",
+        "ge-oven-f7",
+        "samsung-dryer-be",
+        "samsung-dryer-be2",
+        "samsung-dryer-bc2",
+        "samsung-dryer-6e",
+        "samsung-dryer-6e2",
+        "samsung-dryer-6c2"
+      ]
+    ],
+    [
+      "en electronic expansion valve circuit fault",
+      [
+        "daikin-ac-a9",
+        "daikin-ac-e9"
+      ]
+    ],
+    [
+      "fr défaut du détendeur électronique",
+      [
+        "daikin-ac-a9",
+        "daikin-ac-e9"
+      ]
+    ],
+    [
+      "ar خلل دائرة صمام التمدد الإلكتروني",
+      [
+        "daikin-ac-a9",
+        "daikin-ac-e9"
+      ]
+    ],
+    [
+      "es fallo del circuito de válvula de expansión electrónica",
+      [
+        "daikin-ac-a9",
+        "daikin-ac-e9"
+      ]
+    ],
+    [
+      "en pressure protection switch circuit fault",
+      [
+        "daikin-ac-h3",
+        "daikin-ac-h4",
+        "daikin-ac-cf"
+      ]
+    ],
+    [
+      "fr défaut du circuit du pressostat",
+      [
+        "daikin-ac-h3",
+        "daikin-ac-h4",
+        "daikin-ac-cf"
+      ]
+    ],
+    [
+      "ar خلل دائرة مفتاح حماية الضغط",
+      [
+        "daikin-ac-h3",
+        "daikin-ac-h4",
+        "daikin-ac-cf"
+      ]
+    ],
+    [
+      "es fallo del circuito de presostato",
+      [
+        "daikin-ac-h3",
+        "daikin-ac-h4",
+        "daikin-ac-cf"
+      ]
+    ],
+    [
+      "en possible refrigerant shortage indicated",
+      [
+        "daikin-ac-u0",
+        "midea-ac-el0c",
+        "lg-ac-ch38",
+        "midea-ac-ec",
+        "haier-ac-f13"
+      ]
+    ],
+    [
+      "fr manque possible de réfrigérant signalé",
+      [
+        "daikin-ac-u0",
+        "midea-ac-el0c",
+        "lg-ac-ch38",
+        "midea-ac-ec",
+        "haier-ac-f13"
+      ]
+    ],
+    [
+      "ar إشارة إلى نقص محتمل في وسيط التبريد",
+      [
+        "daikin-ac-u0",
+        "midea-ac-el0c",
+        "lg-ac-ch38",
+        "midea-ac-ec",
+        "haier-ac-f13"
+      ]
+    ],
+    [
+      "es posible falta de refrigerante indicada",
+      [
+        "daikin-ac-u0",
+        "midea-ac-el0c",
+        "lg-ac-ch38",
+        "midea-ac-ec",
+        "haier-ac-f13"
+      ]
+    ],
+    [
+      "en indoor unit to controller communication fault",
+      [
+        "daikin-ac-u5",
+        "daikin-ac-u8"
+      ]
+    ],
+    [
+      "fr défaut de communication unité intérieure/commande",
+      [
+        "daikin-ac-u5",
+        "daikin-ac-u8"
+      ]
+    ],
+    [
+      "ar خلل الاتصال بين الوحدة الداخلية والتحكم",
+      [
+        "daikin-ac-u5",
+        "daikin-ac-u8"
+      ]
+    ],
+    [
+      "es fallo de comunicación unidad interior/controlador",
+      [
+        "daikin-ac-u5",
+        "daikin-ac-u8"
+      ]
+    ],
+    [
+      "en room temperature sensor circuit fault",
+      [
+        "carrier-ac-e2",
+        "lg-fridge-rt",
+        "midea-ac-ec53",
+        "midea-ac-eh60",
+        "midea-ac-e4",
+        "daikin-ac-cj",
+        "haier-ac-e1"
+      ]
+    ],
+    [
+      "fr défaut du capteur de température ambiante",
+      [
+        "carrier-ac-e2",
+        "lg-fridge-rt",
+        "midea-ac-ec53",
+        "midea-ac-eh60",
+        "midea-ac-e4",
+        "daikin-ac-cj",
+        "haier-ac-e1"
+      ]
+    ],
+    [
+      "ar خلل دائرة مستشعر حرارة الغرفة",
+      [
+        "carrier-ac-e2",
+        "lg-fridge-rt",
+        "midea-ac-ec53",
+        "midea-ac-eh60",
+        "midea-ac-e4",
+        "daikin-ac-cj",
+        "haier-ac-e1"
+      ]
+    ],
+    [
+      "es fallo del sensor de temperatura ambiente",
+      [
+        "carrier-ac-e2",
+        "lg-fridge-rt",
+        "midea-ac-ec53",
+        "midea-ac-eh60",
+        "midea-ac-e4",
+        "daikin-ac-cj",
+        "haier-ac-e1"
+      ]
+    ],
+    [
+      "en coil temperature sensor circuit fault",
+      [
+        "carrier-ac-e3",
+        "carrier-ac-e4",
+        "midea-ac-ec52",
+        "midea-ac-ec56",
+        "midea-ac-eh61",
+        "midea-ac-e5",
+        "daikin-ac-j6",
+        "haier-ac-e2",
+        "haier-ac-f21"
+      ]
+    ],
+    [
+      "fr défaut du capteur de température de batterie",
+      [
+        "carrier-ac-e3",
+        "carrier-ac-e4",
+        "midea-ac-ec52",
+        "midea-ac-ec56",
+        "midea-ac-eh61",
+        "midea-ac-e5",
+        "daikin-ac-j6",
+        "haier-ac-e2",
+        "haier-ac-f21"
+      ]
+    ],
+    [
+      "ar خلل دائرة مستشعر حرارة الملف",
+      [
+        "carrier-ac-e3",
+        "carrier-ac-e4",
+        "midea-ac-ec52",
+        "midea-ac-ec56",
+        "midea-ac-eh61",
+        "midea-ac-e5",
+        "daikin-ac-j6",
+        "haier-ac-e2",
+        "haier-ac-f21"
+      ]
+    ],
+    [
+      "es fallo del sensor de temperatura de serpentín",
+      [
+        "carrier-ac-e3",
+        "carrier-ac-e4",
+        "midea-ac-ec52",
+        "midea-ac-ec56",
+        "midea-ac-eh61",
+        "midea-ac-e5",
+        "daikin-ac-j6",
+        "haier-ac-e2",
+        "haier-ac-f21"
+      ]
+    ],
+    [
+      "en dryer heating temperature outside expected range",
+      [
+        "samsung-dryer-hc",
+        "samsung-dryer-he",
+        "samsung-dryer-hc4",
+        "samsung-dryer-1-hc"
+      ]
+    ],
+    [
+      "fr température de chauffage du sèche-linge hors plage",
+      [
+        "samsung-dryer-hc",
+        "samsung-dryer-he",
+        "samsung-dryer-hc4",
+        "samsung-dryer-1-hc"
+      ]
+    ],
+    [
+      "ar حرارة تسخين المجفف خارج النطاق",
+      [
+        "samsung-dryer-hc",
+        "samsung-dryer-he",
+        "samsung-dryer-hc4",
+        "samsung-dryer-1-hc"
+      ]
+    ],
+    [
+      "es temperatura de calentamiento de secadora fuera de rango",
+      [
+        "samsung-dryer-hc",
+        "samsung-dryer-he",
+        "samsung-dryer-hc4",
+        "samsung-dryer-1-hc"
+      ]
+    ],
+    [
+      "en invalid supply frequency",
+      [
+        "samsung-dryer-fc",
+        "samsung-dryer-fe",
+        "samsung-dryer-1-fc"
+      ]
+    ],
+    [
+      "fr fréquence d’alimentation incorrecte",
+      [
+        "samsung-dryer-fc",
+        "samsung-dryer-fe",
+        "samsung-dryer-1-fc"
+      ]
+    ],
+    [
+      "ar تردد التغذية غير صحيح",
+      [
+        "samsung-dryer-fc",
+        "samsung-dryer-fe",
+        "samsung-dryer-1-fc"
+      ]
+    ],
+    [
+      "es frecuencia de alimentación incorrecta",
+      [
+        "samsung-dryer-fc",
+        "samsung-dryer-fe",
+        "samsung-dryer-1-fc"
+      ]
+    ],
+    [
+      "en low or missing heater supply",
+      [
+        "lg-dryer-np",
+        "whirlpool-dryer-l2",
+        "maytag-dryer-l2"
+      ]
+    ],
+    [
+      "fr alimentation du chauffage faible ou absente",
+      [
+        "lg-dryer-np",
+        "whirlpool-dryer-l2",
+        "maytag-dryer-l2"
+      ]
+    ],
+    [
+      "ar تغذية السخان ضعيفة أو غائبة",
+      [
+        "lg-dryer-np",
+        "whirlpool-dryer-l2",
+        "maytag-dryer-l2"
+      ]
+    ],
+    [
+      "es alimentación del calefactor baja o ausente",
+      [
+        "lg-dryer-np",
+        "whirlpool-dryer-l2",
+        "maytag-dryer-l2"
+      ]
+    ],
+    [
+      "en ice maker fan fault",
+      [
+        "lg-fridge-if",
+        "samsung-fridge-40e",
+        "samsung-fridge-40c"
+      ]
+    ],
+    [
+      "fr défaut ventilateur de fabrique de glace",
+      [
+        "lg-fridge-if",
+        "samsung-fridge-40e",
+        "samsung-fridge-40c"
+      ]
+    ],
+    [
+      "ar خلل مروحة صانع الثلج",
+      [
+        "lg-fridge-if",
+        "samsung-fridge-40e",
+        "samsung-fridge-40c"
+      ]
+    ],
+    [
+      "es fallo del ventilador de fabricador de hielo",
+      [
+        "lg-fridge-if",
+        "samsung-fridge-40e",
+        "samsung-fridge-40c"
+      ]
+    ],
+    [
+      "en ice maker temperature sensor fault",
+      [
+        "lg-fridge-is",
+        "samsung-fridge-8e",
+        "samsung-fridge-14e"
+      ]
+    ],
+    [
+      "fr défaut capteur de température de glace",
+      [
+        "lg-fridge-is",
+        "samsung-fridge-8e",
+        "samsung-fridge-14e"
+      ]
+    ],
+    [
+      "ar خلل مستشعر حرارة صانع الثلج",
+      [
+        "lg-fridge-is",
+        "samsung-fridge-8e",
+        "samsung-fridge-14e"
+      ]
+    ],
+    [
+      "es fallo del sensor de temperatura de hielo",
+      [
+        "lg-fridge-is",
+        "samsung-fridge-8e",
+        "samsung-fridge-14e"
+      ]
+    ],
+    [
+      "en defrost temperature rise not detected as expected",
+      [
+        "lg-fridge-dh",
+        "lg-fridge-fdh",
+        "lg-fridge-dhf"
+      ]
+    ],
+    [
+      "fr hausse de température de dégivrage insuffisante",
+      [
+        "lg-fridge-dh",
+        "lg-fridge-fdh",
+        "lg-fridge-dhf"
+      ]
+    ],
+    [
+      "ar عدم ارتفاع حرارة إزالة الجليد كما هو متوقع",
+      [
+        "lg-fridge-dh",
+        "lg-fridge-fdh",
+        "lg-fridge-dhf"
+      ]
+    ],
+    [
+      "es aumento de temperatura de desescarche insuficiente",
+      [
+        "lg-fridge-dh",
+        "lg-fridge-fdh",
+        "lg-fridge-dhf"
+      ]
+    ],
+    [
+      "en power interruption reported, not proof of a component fault",
+      [
+        "whirlpool-dryer-pf",
+        "maytag-dryer-pf",
+        "frigidaire-fridge-pf",
+        "ge-dishwasher-pf",
+        "whirlpool-washer-pf",
+        "maytag-washer-pf",
+        "lg-washer-pf",
+        "ge-fridge-pf",
+        "lg-dryer-pf"
+      ]
+    ],
+    [
+      "fr coupure signalée, pas de panne de pièce confirmée",
+      [
+        "whirlpool-dryer-pf",
+        "maytag-dryer-pf",
+        "frigidaire-fridge-pf",
+        "ge-dishwasher-pf",
+        "whirlpool-washer-pf",
+        "maytag-washer-pf",
+        "lg-washer-pf",
+        "ge-fridge-pf",
+        "lg-dryer-pf"
+      ]
+    ],
+    [
+      "ar إشارة لانقطاع الكهرباء لا تثبت تلف قطعة",
+      [
+        "whirlpool-dryer-pf",
+        "maytag-dryer-pf",
+        "frigidaire-fridge-pf",
+        "ge-dishwasher-pf",
+        "whirlpool-washer-pf",
+        "maytag-washer-pf",
+        "lg-washer-pf",
+        "ge-fridge-pf",
+        "lg-dryer-pf"
+      ]
+    ],
+    [
+      "es corte eléctrico indicado, no prueba avería de pieza",
+      [
+        "whirlpool-dryer-pf",
+        "maytag-dryer-pf",
+        "frigidaire-fridge-pf",
+        "ge-dishwasher-pf",
+        "whirlpool-washer-pf",
+        "maytag-washer-pf",
+        "lg-washer-pf",
+        "ge-fridge-pf",
+        "lg-dryer-pf"
+      ]
+    ],
+    [
+      "en high compartment temperature warning",
+      [
+        "frigidaire-fridge-h",
+        "frigidaire-fridge-hi",
+        "ge-fridge-ff"
+      ]
+    ],
+    [
+      "fr alerte température élevée du compartiment",
+      [
+        "frigidaire-fridge-h",
+        "frigidaire-fridge-hi",
+        "ge-fridge-ff"
+      ]
+    ],
+    [
+      "ar تحذير ارتفاع حرارة الحجرة",
+      [
+        "frigidaire-fridge-h",
+        "frigidaire-fridge-hi",
+        "ge-fridge-ff"
+      ]
+    ],
+    [
+      "es aviso de temperatura alta del compartimento",
+      [
+        "frigidaire-fridge-h",
+        "frigidaire-fridge-hi",
+        "ge-fridge-ff"
+      ]
+    ],
+    [
+      "en inverter power module or current protection fault",
+      [
+        "midea-ac-pc00",
+        "daikin-ac-l0"
+      ]
+    ],
+    [
+      "fr défaut module de puissance ou protection courant",
+      [
+        "midea-ac-pc00",
+        "daikin-ac-l0"
+      ]
+    ],
+    [
+      "ar خلل وحدة قدرة العاكس أو حماية التيار",
+      [
+        "midea-ac-pc00",
+        "daikin-ac-l0"
+      ]
+    ],
+    [
+      "es fallo de módulo de potencia o protección de corriente",
+      [
+        "midea-ac-pc00",
+        "daikin-ac-l0"
+      ]
+    ],
+    [
+      "en reverse phase detection or electrical supply issue",
+      [
+        "lg-ac-ch54",
+        "daikin-ac-u1"
+      ]
+    ],
+    [
+      "fr détection d’inversion de phase ou défaut d’alimentation",
+      [
+        "lg-ac-ch54",
+        "daikin-ac-u1"
+      ]
+    ],
+    [
+      "ar اكتشاف انعكاس الطور أو خلل التغذية",
+      [
+        "lg-ac-ch54",
+        "daikin-ac-u1"
+      ]
+    ],
+    [
+      "es detección de fase invertida o problema de suministro",
+      [
+        "lg-ac-ch54",
+        "daikin-ac-u1"
+      ]
+    ],
+    [
+      "en communication or piping connection issue",
+      [
+        "lg-ac-ch66",
+        "daikin-ac-pj",
+        "daikin-ac-ua",
+        "daikin-ac-ma"
+      ]
+    ],
+    [
+      "fr problème de communication ou de raccordement frigorifique",
+      [
+        "lg-ac-ch66",
+        "daikin-ac-pj",
+        "daikin-ac-ua",
+        "daikin-ac-ma"
+      ]
+    ],
+    [
+      "ar خلل الاتصال أو توصيل الأنابيب",
+      [
+        "lg-ac-ch66",
+        "daikin-ac-pj",
+        "daikin-ac-ua",
+        "daikin-ac-ma"
+      ]
+    ],
+    [
+      "es problema de comunicación o conexión de tuberías",
+      [
+        "lg-ac-ch66",
+        "daikin-ac-pj",
+        "daikin-ac-ua",
+        "daikin-ac-ma"
+      ]
+    ],
+    [
+      "en indoor unit fan fault",
+      [
+        "lg-ac-ch10",
+        "lg-ac-e6",
+        "midea-ac-e3",
+        "haier-ac-e14"
+      ]
+    ],
+    [
+      "fr défaut ventilateur unité intérieure",
+      [
+        "lg-ac-ch10",
+        "lg-ac-e6",
+        "midea-ac-e3",
+        "haier-ac-e14"
+      ]
+    ],
+    [
+      "ar خلل مروحة الوحدة الداخلية",
+      [
+        "lg-ac-ch10",
+        "lg-ac-e6",
+        "midea-ac-e3",
+        "haier-ac-e14"
+      ]
+    ],
+    [
+      "es fallo del ventilador de unidad interior",
+      [
+        "lg-ac-ch10",
+        "lg-ac-e6",
+        "midea-ac-e3",
+        "haier-ac-e14"
+      ]
+    ],
+    [
+      "en outdoor unit fan fault",
+      [
+        "lg-ac-ch67",
+        "lg-ac-ef"
+      ]
+    ],
+    [
+      "fr défaut ventilateur unité extérieure",
+      [
+        "lg-ac-ch67",
+        "lg-ac-ef"
+      ]
+    ],
+    [
+      "ar خلل مروحة الوحدة الخارجية",
+      [
+        "lg-ac-ch67",
+        "lg-ac-ef"
+      ]
+    ],
+    [
+      "es fallo del ventilador de unidad exterior",
+      [
+        "lg-ac-ch67",
+        "lg-ac-ef"
+      ]
+    ],
+    [
+      "en protective fault during commissioning or test operation",
+      [
+        "lg-ac-ch90",
+        "lg-ac-ch91",
+        "daikin-ac-u3"
+      ]
+    ],
+    [
+      "fr protection pendant la mise en service ou l’essai",
+      [
+        "lg-ac-ch90",
+        "lg-ac-ch91",
+        "daikin-ac-u3"
+      ]
+    ],
+    [
+      "ar حماية أثناء التشغيل التجريبي",
+      [
+        "lg-ac-ch90",
+        "lg-ac-ch91",
+        "daikin-ac-u3"
+      ]
+    ],
+    [
+      "es protección durante puesta en marcha o prueba",
+      [
+        "lg-ac-ch90",
+        "lg-ac-ch91",
+        "daikin-ac-u3"
+      ]
+    ],
+    [
+      "en wash motor or circulation pump malfunction (i50 family)",
+      [
+        "electrolux-dishwasher-i50",
+        "electrolux-dishwasher-i51",
+        "electrolux-dishwasher-i52",
+        "electrolux-dishwasher-i53",
+        "electrolux-dishwasher-i54",
+        "electrolux-dishwasher-i55",
+        "electrolux-dishwasher-i56",
+        "electrolux-dishwasher-i57",
+        "electrolux-dishwasher-i58",
+        "electrolux-dishwasher-i59",
+        "electrolux-dishwasher-i5a",
+        "electrolux-dishwasher-i5b",
+        "electrolux-dishwasher-i5h",
+        "electrolux-dishwasher-i5c",
+        "electrolux-dishwasher-i5d",
+        "electrolux-dishwasher-i5e",
+        "electrolux-dishwasher-i5f",
+        "siemens-dishwasher-e20",
+        "siemens-dishwasher-e21",
+        "bosch-dishwasher-e21",
+        "bosch-dishwasher-e6002"
+      ]
+    ],
+    [
+      "fr défaut moteur de lavage ou pompe de circulation (famille i50)",
+      [
+        "electrolux-dishwasher-i50",
+        "electrolux-dishwasher-i51",
+        "electrolux-dishwasher-i52",
+        "electrolux-dishwasher-i53",
+        "electrolux-dishwasher-i54",
+        "electrolux-dishwasher-i55",
+        "electrolux-dishwasher-i56",
+        "electrolux-dishwasher-i57",
+        "electrolux-dishwasher-i58",
+        "electrolux-dishwasher-i59",
+        "electrolux-dishwasher-i5a",
+        "electrolux-dishwasher-i5b",
+        "electrolux-dishwasher-i5h",
+        "electrolux-dishwasher-i5c",
+        "electrolux-dishwasher-i5d",
+        "electrolux-dishwasher-i5e",
+        "electrolux-dishwasher-i5f",
+        "siemens-dishwasher-e20",
+        "siemens-dishwasher-e21",
+        "bosch-dishwasher-e21",
+        "bosch-dishwasher-e6002"
+      ]
+    ],
+    [
+      "ar خلل محرك الغسيل أو مضخة الدوران (عائلة i50)",
+      [
+        "electrolux-dishwasher-i50",
+        "electrolux-dishwasher-i51",
+        "electrolux-dishwasher-i52",
+        "electrolux-dishwasher-i53",
+        "electrolux-dishwasher-i54",
+        "electrolux-dishwasher-i55",
+        "electrolux-dishwasher-i56",
+        "electrolux-dishwasher-i57",
+        "electrolux-dishwasher-i58",
+        "electrolux-dishwasher-i59",
+        "electrolux-dishwasher-i5a",
+        "electrolux-dishwasher-i5b",
+        "electrolux-dishwasher-i5h",
+        "electrolux-dishwasher-i5c",
+        "electrolux-dishwasher-i5d",
+        "electrolux-dishwasher-i5e",
+        "electrolux-dishwasher-i5f",
+        "siemens-dishwasher-e20",
+        "siemens-dishwasher-e21",
+        "bosch-dishwasher-e21",
+        "bosch-dishwasher-e6002"
+      ]
+    ],
+    [
+      "es fallo del motor de lavado o bomba de circulación (familia i50)",
+      [
+        "electrolux-dishwasher-i50",
+        "electrolux-dishwasher-i51",
+        "electrolux-dishwasher-i52",
+        "electrolux-dishwasher-i53",
+        "electrolux-dishwasher-i54",
+        "electrolux-dishwasher-i55",
+        "electrolux-dishwasher-i56",
+        "electrolux-dishwasher-i57",
+        "electrolux-dishwasher-i58",
+        "electrolux-dishwasher-i59",
+        "electrolux-dishwasher-i5a",
+        "electrolux-dishwasher-i5b",
+        "electrolux-dishwasher-i5h",
+        "electrolux-dishwasher-i5c",
+        "electrolux-dishwasher-i5d",
+        "electrolux-dishwasher-i5e",
+        "electrolux-dishwasher-i5f",
+        "siemens-dishwasher-e20",
+        "siemens-dishwasher-e21",
+        "bosch-dishwasher-e21",
+        "bosch-dishwasher-e6002"
+      ]
+    ],
+    [
+      "en drying system fault",
+      [
+        "siemens-dishwasher-e07",
+        "siemens-dishwasher-e10",
+        "siemens-dishwasher-e31",
+        "lg-washer-dhe"
+      ]
+    ],
+    [
+      "fr défaut du système de séchage",
+      [
+        "siemens-dishwasher-e07",
+        "siemens-dishwasher-e10",
+        "siemens-dishwasher-e31",
+        "lg-washer-dhe"
+      ]
+    ],
+    [
+      "ar خلل نظام التجفيف",
+      [
+        "siemens-dishwasher-e07",
+        "siemens-dishwasher-e10",
+        "siemens-dishwasher-e31",
+        "lg-washer-dhe"
+      ]
+    ],
+    [
+      "es fallo del sistema de secado",
+      [
+        "siemens-dishwasher-e07",
+        "siemens-dishwasher-e10",
+        "siemens-dishwasher-e31",
+        "lg-washer-dhe"
+      ]
+    ],
+    [
+      "en heating element affected by deposits or scale",
+      [
+        "siemens-dishwasher-e12",
+        "bosch-dishwasher-e12",
+        "bosch-dishwasher-e2060"
+      ]
+    ],
+    [
+      "fr résistance encrassée ou entartrée",
+      [
+        "siemens-dishwasher-e12",
+        "bosch-dishwasher-e12",
+        "bosch-dishwasher-e2060"
+      ]
+    ],
+    [
+      "ar عنصر التسخين متأثر بالرواسب أو التكلس",
+      [
+        "siemens-dishwasher-e12",
+        "bosch-dishwasher-e12",
+        "bosch-dishwasher-e2060"
+      ]
+    ],
+    [
+      "es elemento calefactor afectado por depósitos o cal",
+      [
+        "siemens-dishwasher-e12",
+        "bosch-dishwasher-e12",
+        "bosch-dishwasher-e2060"
+      ]
+    ],
+    [
+      "en turbidity sensor fault",
+      [
+        "siemens-washer-e25",
+        "siemens-washer-f25",
+        "bosch-washer-e25",
+        "bosch-washer-f25"
+      ]
+    ],
+    [
+      "fr défaut du capteur de turbidité",
+      [
+        "siemens-washer-e25",
+        "siemens-washer-f25",
+        "bosch-washer-e25",
+        "bosch-washer-f25"
+      ]
+    ],
+    [
+      "ar خلل مستشعر العكارة",
+      [
+        "siemens-washer-e25",
+        "siemens-washer-f25",
+        "bosch-washer-e25",
+        "bosch-washer-f25"
+      ]
+    ],
+    [
+      "es fallo del sensor de turbidez",
+      [
+        "siemens-washer-e25",
+        "siemens-washer-f25",
+        "bosch-washer-e25",
+        "bosch-washer-f25"
+      ]
+    ],
+    [
+      "en excess detergent foam detected",
+      [
+        "siemens-washer-e33",
+        "whirlpool-washer-sud",
+        "whirlpool-washer-sd",
+        "maytag-washer-sud",
+        "maytag-washer-sd",
+        "lg-washer-sud",
+        "whirlpool-washer-f0-e2",
+        "maytag-washer-f0-e2"
+      ]
+    ],
+    [
+      "fr excès de mousse détecté",
+      [
+        "siemens-washer-e33",
+        "whirlpool-washer-sud",
+        "whirlpool-washer-sd",
+        "maytag-washer-sud",
+        "maytag-washer-sd",
+        "lg-washer-sud",
+        "whirlpool-washer-f0-e2",
+        "maytag-washer-f0-e2"
+      ]
+    ],
+    [
+      "ar اكتشاف رغوة منظف زائدة",
+      [
+        "siemens-washer-e33",
+        "whirlpool-washer-sud",
+        "whirlpool-washer-sd",
+        "maytag-washer-sud",
+        "maytag-washer-sd",
+        "lg-washer-sud",
+        "whirlpool-washer-f0-e2",
+        "maytag-washer-f0-e2"
+      ]
+    ],
+    [
+      "es exceso de espuma detectado",
+      [
+        "siemens-washer-e33",
+        "whirlpool-washer-sud",
+        "whirlpool-washer-sd",
+        "maytag-washer-sud",
+        "maytag-washer-sd",
+        "lg-washer-sud",
+        "whirlpool-washer-f0-e2",
+        "maytag-washer-f0-e2"
+      ]
+    ],
+    [
+      "en heat pump motor circuit fault at control board",
+      [
+        "bosch-dishwasher-e01",
+        "bosch-dishwasher-e0100"
+      ]
+    ],
+    [
+      "fr défaut du circuit moteur de pompe à chaleur sur la carte",
+      [
+        "bosch-dishwasher-e01",
+        "bosch-dishwasher-e0100"
+      ]
+    ],
+    [
+      "ar خلل دائرة محرك المضخة الحرارية على لوحة التحكم",
+      [
+        "bosch-dishwasher-e01",
+        "bosch-dishwasher-e0100"
+      ]
+    ],
+    [
+      "es fallo del circuito del motor de bomba de calor en placa",
+      [
+        "bosch-dishwasher-e01",
+        "bosch-dishwasher-e0100"
+      ]
+    ],
+    [
+      "en ice maker function fault",
+      [
+        "samsung-fridge-39e",
+        "samsung-fridge-39c",
+        "ge-fridge-ci",
+        "haier-fridge-er"
+      ]
+    ],
+    [
+      "fr défaut de fonctionnement de la fabrique de glace",
+      [
+        "samsung-fridge-39e",
+        "samsung-fridge-39c",
+        "ge-fridge-ci",
+        "haier-fridge-er"
+      ]
+    ],
+    [
+      "ar خلل وظيفة صانع الثلج",
+      [
+        "samsung-fridge-39e",
+        "samsung-fridge-39c",
+        "ge-fridge-ci",
+        "haier-fridge-er"
+      ]
+    ],
+    [
+      "es fallo de funcionamiento del fabricador de hielo",
+      [
+        "samsung-fridge-39e",
+        "samsung-fridge-39c",
+        "ge-fridge-ci",
+        "haier-fridge-er"
+      ]
+    ],
+    [
+      "en family hub software warning with flashing blue interior lights",
+      [
+        "samsung-fridge-41",
+        "samsung-fridge-42"
+      ]
+    ],
+    [
+      "fr alerte logicielle family hub avec voyants bleus intérieurs clignotants",
+      [
+        "samsung-fridge-41",
+        "samsung-fridge-42"
+      ]
+    ],
+    [
+      "ar تحذير برمجي family hub مع وميض الأضواء الزرقاء الداخلية",
+      [
+        "samsung-fridge-41",
+        "samsung-fridge-42"
+      ]
+    ],
+    [
+      "es aviso de software family hub con luces azules interiores parpadeantes",
+      [
+        "samsung-fridge-41",
+        "samsung-fridge-42"
+      ]
+    ],
+    [
+      "en electrical current overload protection",
+      [
+        "midea-ac-f0",
+        "daikin-ac-l5",
+        "daikin-ac-l6",
+        "daikin-ac-l7"
+      ]
+    ],
+    [
+      "fr protection contre la surcharge de courant",
+      [
+        "midea-ac-f0",
+        "daikin-ac-l5",
+        "daikin-ac-l6",
+        "daikin-ac-l7"
+      ]
+    ],
+    [
+      "ar حماية من زيادة التيار",
+      [
+        "midea-ac-f0",
+        "daikin-ac-l5",
+        "daikin-ac-l6",
+        "daikin-ac-l7"
+      ]
+    ],
+    [
+      "es protección contra sobrecorriente",
+      [
+        "midea-ac-f0",
+        "daikin-ac-l5",
+        "daikin-ac-l6",
+        "daikin-ac-l7"
+      ]
+    ],
+    [
+      "en outdoor air temperature sensor fault",
+      [
+        "midea-ac-f1",
+        "daikin-ac-h9",
+        "haier-ac-f6"
+      ]
+    ],
+    [
+      "fr défaut du capteur de température extérieure",
+      [
+        "midea-ac-f1",
+        "daikin-ac-h9",
+        "haier-ac-f6"
+      ]
+    ],
+    [
+      "ar خلل مستشعر حرارة الهواء الخارجي",
+      [
+        "midea-ac-f1",
+        "daikin-ac-h9",
+        "haier-ac-f6"
+      ]
+    ],
+    [
+      "es fallo del sensor de temperatura exterior",
+      [
+        "midea-ac-f1",
+        "daikin-ac-h9",
+        "haier-ac-f6"
+      ]
+    ],
+    [
+      "en inverter power module fault",
+      [
+        "midea-ac-p0",
+        "daikin-ac-la"
+      ]
+    ],
+    [
+      "fr défaut du module de puissance de l’onduleur",
+      [
+        "midea-ac-p0",
+        "daikin-ac-la"
+      ]
+    ],
+    [
+      "ar خلل وحدة قدرة العاكس",
+      [
+        "midea-ac-p0",
+        "daikin-ac-la"
+      ]
+    ],
+    [
+      "es fallo del módulo de potencia del inversor",
+      [
+        "midea-ac-p0",
+        "daikin-ac-la"
+      ]
+    ],
+    [
+      "en inverter power module overheating protection",
+      [
+        "midea-ac-p2",
+        "daikin-ac-l4"
+      ]
+    ],
+    [
+      "fr protection thermique du module de puissance",
+      [
+        "midea-ac-p2",
+        "daikin-ac-l4"
+      ]
+    ],
+    [
+      "ar حماية ارتفاع حرارة وحدة قدرة العاكس",
+      [
+        "midea-ac-p2",
+        "daikin-ac-l4"
+      ]
+    ],
+    [
+      "es protección térmica del módulo de potencia",
+      [
+        "midea-ac-p2",
+        "daikin-ac-l4"
+      ]
+    ],
+    [
+      "en compressor position protection",
+      [
+        "midea-ac-p4",
+        "daikin-ac-l9",
+        "haier-ac-f28"
+      ]
+    ],
+    [
+      "fr protection liée à la position du compresseur",
+      [
+        "midea-ac-p4",
+        "daikin-ac-l9",
+        "haier-ac-f28"
+      ]
+    ],
+    [
+      "ar حماية مرتبطة بموضع الضاغط",
+      [
+        "midea-ac-p4",
+        "daikin-ac-l9",
+        "haier-ac-f28"
+      ]
+    ],
+    [
+      "es protección de posición del compresor",
+      [
+        "midea-ac-p4",
+        "daikin-ac-l9",
+        "haier-ac-f28"
+      ]
+    ],
+    [
+      "en protective device activated; exact device depends on system",
+      [
+        "daikin-ac-a0",
+        "daikin-ac-e0",
+        "daikin-ac-ej"
+      ]
+    ],
+    [
+      "fr dispositif de protection activé ; selon système",
+      [
+        "daikin-ac-a0",
+        "daikin-ac-e0",
+        "daikin-ac-ej"
+      ]
+    ],
+    [
+      "ar تفعيل جهاز حماية؛ يعتمد نوعه على النظام",
+      [
+        "daikin-ac-a0",
+        "daikin-ac-e0",
+        "daikin-ac-ej"
+      ]
+    ],
+    [
+      "es dispositivo de protección activado; depende del sistema",
+      [
+        "daikin-ac-a0",
+        "daikin-ac-e0",
+        "daikin-ac-ej"
+      ]
+    ],
+    [
+      "en freeze-protection system fault",
+      [
+        "daikin-ac-a4",
+        "haier-ac-e5"
+      ]
+    ],
+    [
+      "fr défaut du système de protection antigel",
+      [
+        "daikin-ac-a4",
+        "haier-ac-e5"
+      ]
+    ],
+    [
+      "ar خلل نظام الحماية من التجمد",
+      [
+        "daikin-ac-a4",
+        "haier-ac-e5"
+      ]
+    ],
+    [
+      "es fallo del sistema de protección anticongelación",
+      [
+        "daikin-ac-a4",
+        "haier-ac-e5"
+      ]
+    ],
+    [
+      "en sensor system fault, not a specific failed sensor",
+      [
+        "daikin-ac-c0",
+        "daikin-ac-h0",
+        "daikin-ac-h1"
+      ]
+    ],
+    [
+      "fr défaut du système de capteurs, sans capteur précis identifié",
+      [
+        "daikin-ac-c0",
+        "daikin-ac-h0",
+        "daikin-ac-h1"
+      ]
+    ],
+    [
+      "ar خلل نظام المستشعرات دون تحديد مستشعر تالف بعينه",
+      [
+        "daikin-ac-c0",
+        "daikin-ac-h0",
+        "daikin-ac-h1"
+      ]
+    ],
+    [
+      "es fallo del sistema de sensores sin identificar un sensor concreto",
+      [
+        "daikin-ac-c0",
+        "daikin-ac-h0",
+        "daikin-ac-h1"
+      ]
+    ],
+    [
+      "en communication fault between indoor control boards",
+      [
+        "daikin-ac-c1",
+        "daikin-ac-lc"
+      ]
+    ],
+    [
+      "fr défaut de communication entre cartes intérieures",
+      [
+        "daikin-ac-c1",
+        "daikin-ac-lc"
+      ]
+    ],
+    [
+      "ar خلل الاتصال بين لوحات التحكم الداخلية",
+      [
+        "daikin-ac-c1",
+        "daikin-ac-lc"
+      ]
+    ],
+    [
+      "es fallo de comunicación entre placas interiores",
+      [
+        "daikin-ac-c1",
+        "daikin-ac-lc"
+      ]
+    ],
+    [
+      "en condensate level sensor fault",
+      [
+        "daikin-ac-c3",
+        "daikin-ac-ee",
+        "daikin-ac-he"
+      ]
+    ],
+    [
+      "fr défaut du capteur de niveau des condensats",
+      [
+        "daikin-ac-c3",
+        "daikin-ac-ee",
+        "daikin-ac-he"
+      ]
+    ],
+    [
+      "ar خلل مستشعر مستوى التكاثف",
+      [
+        "daikin-ac-c3",
+        "daikin-ac-ee",
+        "daikin-ac-he"
+      ]
+    ],
+    [
+      "es fallo del sensor de nivel de condensados",
+      [
+        "daikin-ac-c3",
+        "daikin-ac-ee",
+        "daikin-ac-he"
+      ]
+    ],
+    [
+      "en fan sensor or fan driver fault",
+      [
+        "daikin-ac-c6",
+        "daikin-ac-h7"
+      ]
+    ],
+    [
+      "fr défaut du capteur ou du variateur du ventilateur",
+      [
+        "daikin-ac-c6",
+        "daikin-ac-h7"
+      ]
+    ],
+    [
+      "ar خلل مستشعر أو دارة تشغيل المروحة",
+      [
+        "daikin-ac-c6",
+        "daikin-ac-h7"
+      ]
+    ],
+    [
+      "es fallo del sensor o controlador del ventilador",
+      [
+        "daikin-ac-c6",
+        "daikin-ac-h7"
+      ]
+    ],
+    [
+      "en ac input current sensing system fault",
+      [
+        "daikin-ac-c8",
+        "daikin-ac-h8",
+        "daikin-ac-j2",
+        "daikin-ac-p5",
+        "daikin-ac-p6",
+        "daikin-ac-p7"
+      ]
+    ],
+    [
+      "fr défaut du système de mesure du courant d’entrée",
+      [
+        "daikin-ac-c8",
+        "daikin-ac-h8",
+        "daikin-ac-j2",
+        "daikin-ac-p5",
+        "daikin-ac-p6",
+        "daikin-ac-p7"
+      ]
+    ],
+    [
+      "ar خلل نظام استشعار تيار الدخول المتردد",
+      [
+        "daikin-ac-c8",
+        "daikin-ac-h8",
+        "daikin-ac-j2",
+        "daikin-ac-p5",
+        "daikin-ac-p6",
+        "daikin-ac-p7"
+      ]
+    ],
+    [
+      "es fallo del sistema de medición de corriente de entrada",
+      [
+        "daikin-ac-c8",
+        "daikin-ac-h8",
+        "daikin-ac-j2",
+        "daikin-ac-p5",
+        "daikin-ac-p6",
+        "daikin-ac-p7"
+      ]
+    ],
+    [
+      "en detergent cartridge not detected on applicable models",
+      [
+        "whirlpool-washer-det",
+        "maytag-washer-det"
+      ]
+    ],
+    [
+      "fr cartouche de lessive non détectée sur modèles concernés",
+      [
+        "whirlpool-washer-det",
+        "maytag-washer-det"
+      ]
+    ],
+    [
+      "ar عدم اكتشاف خرطوشة المنظف في الطرازات المعنية",
+      [
+        "whirlpool-washer-det",
+        "maytag-washer-det"
+      ]
+    ],
+    [
+      "es cartucho de detergente no detectado en modelos aplicables",
+      [
+        "whirlpool-washer-det",
+        "maytag-washer-det"
+      ]
+    ],
+    [
+      "en items detected during the empty-drum cleaning cycle",
+      [
+        "whirlpool-washer-rl",
+        "whirlpool-washer-f34",
+        "whirlpool-washer-f0-e1",
+        "maytag-washer-rl",
+        "maytag-washer-f34",
+        "maytag-washer-f0-e1"
+      ]
+    ],
+    [
+      "fr linge détecté pendant le cycle de nettoyage à vide",
+      [
+        "whirlpool-washer-rl",
+        "whirlpool-washer-f34",
+        "whirlpool-washer-f0-e1",
+        "maytag-washer-rl",
+        "maytag-washer-f34",
+        "maytag-washer-f0-e1"
+      ]
+    ],
+    [
+      "ar اكتشاف حمولة أثناء دورة تنظيف الحلة الفارغة",
+      [
+        "whirlpool-washer-rl",
+        "whirlpool-washer-f34",
+        "whirlpool-washer-f0-e1",
+        "maytag-washer-rl",
+        "maytag-washer-f34",
+        "maytag-washer-f0-e1"
+      ]
+    ],
+    [
+      "es ropa detectada durante el ciclo de limpieza en vacío",
+      [
+        "whirlpool-washer-rl",
+        "whirlpool-washer-f34",
+        "whirlpool-washer-f0-e1",
+        "maytag-washer-rl",
+        "maytag-washer-f34",
+        "maytag-washer-f0-e1"
+      ]
+    ],
+    [
+      "en hot and cold water inlet hoses reversed",
+      [
+        "whirlpool-washer-hc",
+        "maytag-washer-hc"
+      ]
+    ],
+    [
+      "fr tuyaux d’arrivée d’eau chaude et froide inversés",
+      [
+        "whirlpool-washer-hc",
+        "maytag-washer-hc"
+      ]
+    ],
+    [
+      "ar انعكاس خرطومي دخول الماء الساخن والبارد",
+      [
+        "whirlpool-washer-hc",
+        "maytag-washer-hc"
+      ]
+    ],
+    [
+      "es mangueras de entrada de agua caliente y fría invertidas",
+      [
+        "whirlpool-washer-hc",
+        "maytag-washer-hc"
+      ]
+    ],
+    [
+      "en lid cannot lock",
+      [
+        "whirlpool-washer-ldl",
+        "maytag-washer-ldl"
+      ]
+    ],
+    [
+      "fr couvercle ne se verrouille pas",
+      [
+        "whirlpool-washer-ldl",
+        "maytag-washer-ldl"
+      ]
+    ],
+    [
+      "ar تعذر قفل الغطاء",
+      [
+        "whirlpool-washer-ldl",
+        "maytag-washer-ldl"
+      ]
+    ],
+    [
+      "es la tapa no se bloquea",
+      [
+        "whirlpool-washer-ldl",
+        "maytag-washer-ldl"
+      ]
+    ],
+    [
+      "en lid cannot unlock",
+      [
+        "whirlpool-washer-ldu",
+        "maytag-washer-ldu"
+      ]
+    ],
+    [
+      "fr couvercle ne se déverrouille pas",
+      [
+        "whirlpool-washer-ldu",
+        "maytag-washer-ldu"
+      ]
+    ],
+    [
+      "ar تعذر فتح قفل الغطاء",
+      [
+        "whirlpool-washer-ldu",
+        "maytag-washer-ldu"
+      ]
+    ],
+    [
+      "es la tapa no se desbloquea",
+      [
+        "whirlpool-washer-ldu",
+        "maytag-washer-ldu"
+      ]
+    ],
+    [
+      "en lid left open",
+      [
+        "whirlpool-washer-lid",
+        "maytag-washer-lid"
+      ]
+    ],
+    [
+      "fr couvercle laissé ouvert",
+      [
+        "whirlpool-washer-lid",
+        "maytag-washer-lid"
+      ]
+    ],
+    [
+      "ar الغطاء متروك مفتوحاً",
+      [
+        "whirlpool-washer-lid",
+        "maytag-washer-lid"
+      ]
+    ],
+    [
+      "es tapa dejada abierta",
+      [
+        "whirlpool-washer-lid",
+        "maytag-washer-lid"
+      ]
+    ],
+    [
+      "en wash load too large",
+      [
+        "whirlpool-washer-ol",
+        "maytag-washer-ol"
+      ]
+    ],
+    [
+      "fr charge de linge excessive",
+      [
+        "whirlpool-washer-ol",
+        "maytag-washer-ol"
+      ]
+    ],
+    [
+      "ar حمولة غسيل كبيرة جداً",
+      [
+        "whirlpool-washer-ol",
+        "maytag-washer-ol"
+      ]
+    ],
+    [
+      "es carga de lavado excesiva",
+      [
+        "whirlpool-washer-ol",
+        "maytag-washer-ol"
+      ]
+    ],
+    [
+      "en moisture sensing fault",
+      [
+        "bosch-dryer-e56",
+        "lg-dryer-hs"
+      ]
+    ],
+    [
+      "fr défaut de détection d’humidité",
+      [
+        "bosch-dryer-e56",
+        "lg-dryer-hs"
+      ]
+    ],
+    [
+      "ar خلل استشعار الرطوبة",
+      [
+        "bosch-dryer-e56",
+        "lg-dryer-hs"
+      ]
+    ],
+    [
+      "es fallo de detección de humedad",
+      [
+        "bosch-dryer-e56",
+        "lg-dryer-hs"
+      ]
+    ],
+    [
+      "en steam generation system fault on steam-equipped dryers",
+      [
+        "lg-dryer-e1",
+        "lg-dryer-e4"
+      ]
+    ],
+    [
+      "fr défaut de génération de vapeur sur sèche-linge équipés",
+      [
+        "lg-dryer-e1",
+        "lg-dryer-e4"
+      ]
+    ],
+    [
+      "ar خلل نظام توليد البخار في المجففات المجهزة به",
+      [
+        "lg-dryer-e1",
+        "lg-dryer-e4"
+      ]
+    ],
+    [
+      "es fallo de generación de vapor en secadoras equipadas",
+      [
+        "lg-dryer-e1",
+        "lg-dryer-e4"
+      ]
+    ],
+    [
+      "en outlet air temperature sensing fault",
+      [
+        "daikin-ac-ca",
+        "daikin-ac-ha"
+      ]
+    ],
+    [
+      "fr défaut de mesure de température d’air soufflé",
+      [
+        "daikin-ac-ca",
+        "daikin-ac-ha"
+      ]
+    ],
+    [
+      "ar خلل استشعار حرارة هواء الطرد",
+      [
+        "daikin-ac-ca",
+        "daikin-ac-ha"
+      ]
+    ],
+    [
+      "es fallo de medición de temperatura del aire de salida",
+      [
+        "daikin-ac-ca",
+        "daikin-ac-ha"
+      ]
+    ],
+    [
+      "en discharge pipe temperature sensor fault",
+      [
+        "daikin-ac-j3",
+        "haier-ac-f25"
+      ]
+    ],
+    [
+      "fr défaut du capteur de température du tube de refoulement",
+      [
+        "daikin-ac-j3",
+        "haier-ac-f25"
+      ]
+    ],
+    [
+      "ar خلل مستشعر حرارة أنبوب الطرد",
+      [
+        "daikin-ac-j3",
+        "haier-ac-f25"
+      ]
+    ],
+    [
+      "es fallo del sensor de temperatura de la tubería de descarga",
+      [
+        "daikin-ac-j3",
+        "haier-ac-f25"
+      ]
+    ],
+    [
+      "en system address or configuration setting fault",
+      [
+        "daikin-ac-uc",
+        "daikin-ac-uf",
+        "daikin-ac-mc"
+      ]
+    ],
+    [
+      "fr défaut d’adresse ou de configuration du système",
+      [
+        "daikin-ac-uc",
+        "daikin-ac-uf",
+        "daikin-ac-mc"
+      ]
+    ],
+    [
+      "ar خلل عنوان النظام أو إعداداته",
+      [
+        "daikin-ac-uc",
+        "daikin-ac-uf",
+        "daikin-ac-mc"
+      ]
+    ],
+    [
+      "es fallo de dirección o configuración del sistema",
+      [
+        "daikin-ac-uc",
+        "daikin-ac-uf",
+        "daikin-ac-mc"
+      ]
+    ]
+  ],
+  "siblings": [
+    [
+      "en water supply or filling fault",
+      "whirlpool-washer-f20",
+      "maytag-washer-f20"
+    ],
+    [
+      "en water supply or filling fault",
+      "whirlpool-washer-f8-e1",
+      "maytag-washer-f8-e1"
+    ],
+    [
+      "en water supply or filling fault",
+      "whirlpool-washer-lo-fl",
+      "maytag-washer-lo-fl"
+    ],
+    [
+      "en water supply or filling fault",
+      "whirlpool-washer-lf",
+      "maytag-washer-lf"
+    ],
+    [
+      "en water supply or filling fault",
+      "bosch-dishwasher-e18",
+      "siemens-dishwasher-e18"
+    ],
+    [
+      "en water supply or filling fault",
+      "bosch-dishwasher-e16",
+      "siemens-dishwasher-e16"
+    ],
+    [
+      "en water supply or filling fault",
+      "bosch-washer-e17",
+      "siemens-washer-e17"
+    ],
+    [
+      "en water supply or filling fault",
+      "bosch-washer-f17",
+      "siemens-washer-f17"
+    ],
+    [
+      "fr défaut d’arrivée d’eau",
+      "whirlpool-washer-f20",
+      "maytag-washer-f20"
+    ],
+    [
+      "fr défaut d’arrivée d’eau",
+      "whirlpool-washer-f8-e1",
+      "maytag-washer-f8-e1"
+    ],
+    [
+      "fr défaut d’arrivée d’eau",
+      "whirlpool-washer-lo-fl",
+      "maytag-washer-lo-fl"
+    ],
+    [
+      "fr défaut d’arrivée d’eau",
+      "whirlpool-washer-lf",
+      "maytag-washer-lf"
+    ],
+    [
+      "fr défaut d’arrivée d’eau",
+      "bosch-dishwasher-e18",
+      "siemens-dishwasher-e18"
+    ],
+    [
+      "fr défaut d’arrivée d’eau",
+      "bosch-dishwasher-e16",
+      "siemens-dishwasher-e16"
+    ],
+    [
+      "fr défaut d’arrivée d’eau",
+      "bosch-washer-e17",
+      "siemens-washer-e17"
+    ],
+    [
+      "fr défaut d’arrivée d’eau",
+      "bosch-washer-f17",
+      "siemens-washer-f17"
+    ],
+    [
+      "ar خلل في دخول الماء",
+      "whirlpool-washer-f20",
+      "maytag-washer-f20"
+    ],
+    [
+      "ar خلل في دخول الماء",
+      "whirlpool-washer-f8-e1",
+      "maytag-washer-f8-e1"
+    ],
+    [
+      "ar خلل في دخول الماء",
+      "whirlpool-washer-lo-fl",
+      "maytag-washer-lo-fl"
+    ],
+    [
+      "ar خلل في دخول الماء",
+      "whirlpool-washer-lf",
+      "maytag-washer-lf"
+    ],
+    [
+      "ar خلل في دخول الماء",
+      "bosch-dishwasher-e18",
+      "siemens-dishwasher-e18"
+    ],
+    [
+      "ar خلل في دخول الماء",
+      "bosch-dishwasher-e16",
+      "siemens-dishwasher-e16"
+    ],
+    [
+      "ar خلل في دخول الماء",
+      "bosch-washer-e17",
+      "siemens-washer-e17"
+    ],
+    [
+      "ar خلل في دخول الماء",
+      "bosch-washer-f17",
+      "siemens-washer-f17"
+    ],
+    [
+      "es fallo de entrada de agua",
+      "whirlpool-washer-f20",
+      "maytag-washer-f20"
+    ],
+    [
+      "es fallo de entrada de agua",
+      "whirlpool-washer-f8-e1",
+      "maytag-washer-f8-e1"
+    ],
+    [
+      "es fallo de entrada de agua",
+      "whirlpool-washer-lo-fl",
+      "maytag-washer-lo-fl"
+    ],
+    [
+      "es fallo de entrada de agua",
+      "whirlpool-washer-lf",
+      "maytag-washer-lf"
+    ],
+    [
+      "es fallo de entrada de agua",
+      "bosch-dishwasher-e18",
+      "siemens-dishwasher-e18"
+    ],
+    [
+      "es fallo de entrada de agua",
+      "bosch-dishwasher-e16",
+      "siemens-dishwasher-e16"
+    ],
+    [
+      "es fallo de entrada de agua",
+      "bosch-washer-e17",
+      "siemens-washer-e17"
+    ],
+    [
+      "es fallo de entrada de agua",
+      "bosch-washer-f17",
+      "siemens-washer-f17"
+    ],
+    [
+      "en drainage fault",
+      "whirlpool-washer-f21",
+      "maytag-washer-f21"
+    ],
+    [
+      "en drainage fault",
+      "whirlpool-washer-f9-e1",
+      "maytag-washer-f9-e1"
+    ],
+    [
+      "en drainage fault",
+      "whirlpool-washer-drn",
+      "maytag-washer-drn"
+    ],
+    [
+      "en drainage fault",
+      "bosch-dishwasher-e24",
+      "siemens-dishwasher-e24"
+    ],
+    [
+      "en drainage fault",
+      "bosch-dishwasher-e25",
+      "siemens-dishwasher-e25"
+    ],
+    [
+      "fr défaut de vidange",
+      "whirlpool-washer-f21",
+      "maytag-washer-f21"
+    ],
+    [
+      "fr défaut de vidange",
+      "whirlpool-washer-f9-e1",
+      "maytag-washer-f9-e1"
+    ],
+    [
+      "fr défaut de vidange",
+      "whirlpool-washer-drn",
+      "maytag-washer-drn"
+    ],
+    [
+      "fr défaut de vidange",
+      "bosch-dishwasher-e24",
+      "siemens-dishwasher-e24"
+    ],
+    [
+      "fr défaut de vidange",
+      "bosch-dishwasher-e25",
+      "siemens-dishwasher-e25"
+    ],
+    [
+      "ar خلل في تصريف الماء",
+      "whirlpool-washer-f21",
+      "maytag-washer-f21"
+    ],
+    [
+      "ar خلل في تصريف الماء",
+      "whirlpool-washer-f9-e1",
+      "maytag-washer-f9-e1"
+    ],
+    [
+      "ar خلل في تصريف الماء",
+      "whirlpool-washer-drn",
+      "maytag-washer-drn"
+    ],
+    [
+      "ar خلل في تصريف الماء",
+      "bosch-dishwasher-e24",
+      "siemens-dishwasher-e24"
+    ],
+    [
+      "ar خلل في تصريف الماء",
+      "bosch-dishwasher-e25",
+      "siemens-dishwasher-e25"
+    ],
+    [
+      "es fallo de desagüe",
+      "whirlpool-washer-f21",
+      "maytag-washer-f21"
+    ],
+    [
+      "es fallo de desagüe",
+      "whirlpool-washer-f9-e1",
+      "maytag-washer-f9-e1"
+    ],
+    [
+      "es fallo de desagüe",
+      "whirlpool-washer-drn",
+      "maytag-washer-drn"
+    ],
+    [
+      "es fallo de desagüe",
+      "bosch-dishwasher-e24",
+      "siemens-dishwasher-e24"
+    ],
+    [
+      "es fallo de desagüe",
+      "bosch-dishwasher-e25",
+      "siemens-dishwasher-e25"
+    ],
+    [
+      "en load imbalance",
+      "whirlpool-washer-f0-e5",
+      "maytag-washer-f0-e5"
+    ],
+    [
+      "en load imbalance",
+      "whirlpool-washer-ofb",
+      "maytag-washer-ofb"
+    ],
+    [
+      "en load imbalance",
+      "bosch-washer-e32",
+      "siemens-washer-e32"
+    ],
+    [
+      "fr charge déséquilibrée",
+      "whirlpool-washer-f0-e5",
+      "maytag-washer-f0-e5"
+    ],
+    [
+      "fr charge déséquilibrée",
+      "whirlpool-washer-ofb",
+      "maytag-washer-ofb"
+    ],
+    [
+      "fr charge déséquilibrée",
+      "bosch-washer-e32",
+      "siemens-washer-e32"
+    ],
+    [
+      "ar عدم توازن الحمولة",
+      "whirlpool-washer-f0-e5",
+      "maytag-washer-f0-e5"
+    ],
+    [
+      "ar عدم توازن الحمولة",
+      "whirlpool-washer-ofb",
+      "maytag-washer-ofb"
+    ],
+    [
+      "ar عدم توازن الحمولة",
+      "bosch-washer-e32",
+      "siemens-washer-e32"
+    ],
+    [
+      "es carga desequilibrada",
+      "whirlpool-washer-f0-e5",
+      "maytag-washer-f0-e5"
+    ],
+    [
+      "es carga desequilibrada",
+      "whirlpool-washer-ofb",
+      "maytag-washer-ofb"
+    ],
+    [
+      "es carga desequilibrada",
+      "bosch-washer-e32",
+      "siemens-washer-e32"
+    ],
+    [
+      "en door or locking fault",
+      "whirlpool-washer-f5-e2",
+      "maytag-washer-f5-e2"
+    ],
+    [
+      "en door or locking fault",
+      "whirlpool-washer-f5-e3",
+      "maytag-washer-f5-e3"
+    ],
+    [
+      "en door or locking fault",
+      "bosch-washer-e16",
+      "siemens-washer-e16"
+    ],
+    [
+      "en door or locking fault",
+      "bosch-washer-f16",
+      "siemens-washer-f16"
+    ],
+    [
+      "en door or locking fault",
+      "bosch-washer-e34",
+      "siemens-washer-e34"
+    ],
+    [
+      "fr défaut de porte ou verrouillage",
+      "whirlpool-washer-f5-e2",
+      "maytag-washer-f5-e2"
+    ],
+    [
+      "fr défaut de porte ou verrouillage",
+      "whirlpool-washer-f5-e3",
+      "maytag-washer-f5-e3"
+    ],
+    [
+      "fr défaut de porte ou verrouillage",
+      "bosch-washer-e16",
+      "siemens-washer-e16"
+    ],
+    [
+      "fr défaut de porte ou verrouillage",
+      "bosch-washer-f16",
+      "siemens-washer-f16"
+    ],
+    [
+      "fr défaut de porte ou verrouillage",
+      "bosch-washer-e34",
+      "siemens-washer-e34"
+    ],
+    [
+      "ar خلل الباب أو القفل",
+      "whirlpool-washer-f5-e2",
+      "maytag-washer-f5-e2"
+    ],
+    [
+      "ar خلل الباب أو القفل",
+      "whirlpool-washer-f5-e3",
+      "maytag-washer-f5-e3"
+    ],
+    [
+      "ar خلل الباب أو القفل",
+      "bosch-washer-e16",
+      "siemens-washer-e16"
+    ],
+    [
+      "ar خلل الباب أو القفل",
+      "bosch-washer-f16",
+      "siemens-washer-f16"
+    ],
+    [
+      "ar خلل الباب أو القفل",
+      "bosch-washer-e34",
+      "siemens-washer-e34"
+    ],
+    [
+      "es fallo de puerta o bloqueo",
+      "whirlpool-washer-f5-e2",
+      "maytag-washer-f5-e2"
+    ],
+    [
+      "es fallo de puerta o bloqueo",
+      "whirlpool-washer-f5-e3",
+      "maytag-washer-f5-e3"
+    ],
+    [
+      "es fallo de puerta o bloqueo",
+      "bosch-washer-e16",
+      "siemens-washer-e16"
+    ],
+    [
+      "es fallo de puerta o bloqueo",
+      "bosch-washer-f16",
+      "siemens-washer-f16"
+    ],
+    [
+      "es fallo de puerta o bloqueo",
+      "bosch-washer-e34",
+      "siemens-washer-e34"
+    ],
+    [
+      "en water level too high",
+      "whirlpool-washer-f8-e3",
+      "maytag-washer-f8-e3"
+    ],
+    [
+      "fr niveau d’eau trop élevé",
+      "whirlpool-washer-f8-e3",
+      "maytag-washer-f8-e3"
+    ],
+    [
+      "ar ارتفاع مستوى الماء",
+      "whirlpool-washer-f8-e3",
+      "maytag-washer-f8-e3"
+    ],
+    [
+      "es nivel de agua demasiado alto",
+      "whirlpool-washer-f8-e3",
+      "maytag-washer-f8-e3"
+    ],
+    [
+      "en heating system fault",
+      "bosch-washer-e19",
+      "siemens-washer-e19"
+    ],
+    [
+      "en heating system fault",
+      "bosch-washer-f19",
+      "siemens-washer-f19"
+    ],
+    [
+      "fr défaut de chauffage",
+      "bosch-washer-e19",
+      "siemens-washer-e19"
+    ],
+    [
+      "fr défaut de chauffage",
+      "bosch-washer-f19",
+      "siemens-washer-f19"
+    ],
+    [
+      "ar خلل نظام التسخين",
+      "bosch-washer-e19",
+      "siemens-washer-e19"
+    ],
+    [
+      "ar خلل نظام التسخين",
+      "bosch-washer-f19",
+      "siemens-washer-f19"
+    ],
+    [
+      "es fallo del sistema de calentamiento",
+      "bosch-washer-e19",
+      "siemens-washer-e19"
+    ],
+    [
+      "es fallo del sistema de calentamiento",
+      "bosch-washer-f19",
+      "siemens-washer-f19"
+    ],
+    [
+      "en motor or drive fault",
+      "whirlpool-washer-f7-e1",
+      "maytag-washer-f7-e1"
+    ],
+    [
+      "fr défaut moteur ou entraînement",
+      "whirlpool-washer-f7-e1",
+      "maytag-washer-f7-e1"
+    ],
+    [
+      "ar خلل المحرك أو نظام الحركة",
+      "whirlpool-washer-f7-e1",
+      "maytag-washer-f7-e1"
+    ],
+    [
+      "es fallo del motor o accionamiento",
+      "whirlpool-washer-f7-e1",
+      "maytag-washer-f7-e1"
+    ],
+    [
+      "en water-level sensing fault",
+      "bosch-washer-e26",
+      "siemens-washer-e26"
+    ],
+    [
+      "en water-level sensing fault",
+      "bosch-washer-f26",
+      "siemens-washer-f26"
+    ],
+    [
+      "fr défaut de mesure du niveau d’eau",
+      "bosch-washer-e26",
+      "siemens-washer-e26"
+    ],
+    [
+      "fr défaut de mesure du niveau d’eau",
+      "bosch-washer-f26",
+      "siemens-washer-f26"
+    ],
+    [
+      "ar خلل استشعار مستوى الماء",
+      "bosch-washer-e26",
+      "siemens-washer-e26"
+    ],
+    [
+      "ar خلل استشعار مستوى الماء",
+      "bosch-washer-f26",
+      "siemens-washer-f26"
+    ],
+    [
+      "es fallo del sensor de nivel de agua",
+      "bosch-washer-e26",
+      "siemens-washer-e26"
+    ],
+    [
+      "es fallo del sensor de nivel de agua",
+      "bosch-washer-f26",
+      "siemens-washer-f26"
+    ],
+    [
+      "en restricted exhaust airflow",
+      "whirlpool-dryer-af",
+      "maytag-dryer-af"
+    ],
+    [
+      "en restricted exhaust airflow",
+      "whirlpool-dryer-f4-e3",
+      "maytag-dryer-f4-e3"
+    ],
+    [
+      "fr débit d’évacuation réduit",
+      "whirlpool-dryer-af",
+      "maytag-dryer-af"
+    ],
+    [
+      "fr débit d’évacuation réduit",
+      "whirlpool-dryer-f4-e3",
+      "maytag-dryer-f4-e3"
+    ],
+    [
+      "ar ضعف تدفق هواء العادم",
+      "whirlpool-dryer-af",
+      "maytag-dryer-af"
+    ],
+    [
+      "ar ضعف تدفق هواء العادم",
+      "whirlpool-dryer-f4-e3",
+      "maytag-dryer-f4-e3"
+    ],
+    [
+      "es flujo de escape restringido",
+      "whirlpool-dryer-af",
+      "maytag-dryer-af"
+    ],
+    [
+      "es flujo de escape restringido",
+      "whirlpool-dryer-f4-e3",
+      "maytag-dryer-f4-e3"
+    ],
+    [
+      "en possible leak or flood protection",
+      "bosch-dishwasher-e15",
+      "siemens-dishwasher-e15"
+    ],
+    [
+      "en possible leak or flood protection",
+      "bosch-washer-e23",
+      "siemens-washer-e23"
+    ],
+    [
+      "fr fuite possible ou protection antifuite",
+      "bosch-dishwasher-e15",
+      "siemens-dishwasher-e15"
+    ],
+    [
+      "fr fuite possible ou protection antifuite",
+      "bosch-washer-e23",
+      "siemens-washer-e23"
+    ],
+    [
+      "ar تسرب محتمل أو حماية من الفيضان",
+      "bosch-dishwasher-e15",
+      "siemens-dishwasher-e15"
+    ],
+    [
+      "ar تسرب محتمل أو حماية من الفيضان",
+      "bosch-washer-e23",
+      "siemens-washer-e23"
+    ],
+    [
+      "es posible fuga o protección antifugas",
+      "bosch-dishwasher-e15",
+      "siemens-dishwasher-e15"
+    ],
+    [
+      "es posible fuga o protección antifugas",
+      "bosch-washer-e23",
+      "siemens-washer-e23"
+    ],
+    [
+      "en filter or water circulation restriction",
+      "bosch-dishwasher-e22",
+      "siemens-dishwasher-e22"
+    ],
+    [
+      "fr filtre ou circulation d’eau obstruée",
+      "bosch-dishwasher-e22",
+      "siemens-dishwasher-e22"
+    ],
+    [
+      "ar انسداد المرشح أو دوران الماء",
+      "bosch-dishwasher-e22",
+      "siemens-dishwasher-e22"
+    ],
+    [
+      "es restricción del filtro o circulación de agua",
+      "bosch-dishwasher-e22",
+      "siemens-dishwasher-e22"
+    ],
+    [
+      "en low supply voltage detected",
+      "bosch-dishwasher-e27",
+      "siemens-dishwasher-e27"
+    ],
+    [
+      "fr tension d’alimentation insuffisante",
+      "bosch-dishwasher-e27",
+      "siemens-dishwasher-e27"
+    ],
+    [
+      "ar اكتشاف انخفاض جهد التغذية",
+      "bosch-dishwasher-e27",
+      "siemens-dishwasher-e27"
+    ],
+    [
+      "es tensión de alimentación baja",
+      "bosch-dishwasher-e27",
+      "siemens-dishwasher-e27"
+    ],
+    [
+      "en abnormal high temperature",
+      "bosch-washer-e20",
+      "siemens-washer-e20"
+    ],
+    [
+      "en abnormal high temperature",
+      "bosch-washer-f20",
+      "siemens-washer-f20"
+    ],
+    [
+      "fr température anormalement élevée",
+      "bosch-washer-e20",
+      "siemens-washer-e20"
+    ],
+    [
+      "fr température anormalement élevée",
+      "bosch-washer-f20",
+      "siemens-washer-f20"
+    ],
+    [
+      "ar ارتفاع غير طبيعي في الحرارة",
+      "bosch-washer-e20",
+      "siemens-washer-e20"
+    ],
+    [
+      "ar ارتفاع غير طبيعي في الحرارة",
+      "bosch-washer-f20",
+      "siemens-washer-f20"
+    ],
+    [
+      "es temperatura anormalmente alta",
+      "bosch-washer-e20",
+      "siemens-washer-e20"
+    ],
+    [
+      "es temperatura anormalmente alta",
+      "bosch-washer-f20",
+      "siemens-washer-f20"
+    ],
+    [
+      "en electronic control circuit fault",
+      "bosch-dishwasher-e02",
+      "siemens-dishwasher-e02"
+    ],
+    [
+      "en electronic control circuit fault",
+      "bosch-dishwasher-e03",
+      "siemens-dishwasher-e03"
+    ],
+    [
+      "fr défaut de commande électronique",
+      "bosch-dishwasher-e02",
+      "siemens-dishwasher-e02"
+    ],
+    [
+      "fr défaut de commande électronique",
+      "bosch-dishwasher-e03",
+      "siemens-dishwasher-e03"
+    ],
+    [
+      "ar خلل دائرة التحكم الإلكترونية",
+      "bosch-dishwasher-e02",
+      "siemens-dishwasher-e02"
+    ],
+    [
+      "ar خلل دائرة التحكم الإلكترونية",
+      "bosch-dishwasher-e03",
+      "siemens-dishwasher-e03"
+    ],
+    [
+      "es fallo de control electrónico",
+      "bosch-dishwasher-e02",
+      "siemens-dishwasher-e02"
+    ],
+    [
+      "es fallo de control electrónico",
+      "bosch-dishwasher-e03",
+      "siemens-dishwasher-e03"
+    ],
+    [
+      "en drain pump or motor fault",
+      "bosch-dishwasher-e23",
+      "siemens-dishwasher-e23"
+    ],
+    [
+      "fr défaut de pompe ou moteur de vidange",
+      "bosch-dishwasher-e23",
+      "siemens-dishwasher-e23"
+    ],
+    [
+      "ar خلل مضخة أو محرك التصريف",
+      "bosch-dishwasher-e23",
+      "siemens-dishwasher-e23"
+    ],
+    [
+      "es fallo de bomba o motor de desagüe",
+      "bosch-dishwasher-e23",
+      "siemens-dishwasher-e23"
+    ],
+    [
+      "en door sensor circuit fault",
+      "whirlpool-washer-f5-e1",
+      "maytag-washer-f5-e1"
+    ],
+    [
+      "en door sensor circuit fault",
+      "bosch-dishwasher-e06",
+      "siemens-dishwasher-e06"
+    ],
+    [
+      "fr défaut du circuit du capteur de porte",
+      "whirlpool-washer-f5-e1",
+      "maytag-washer-f5-e1"
+    ],
+    [
+      "fr défaut du circuit du capteur de porte",
+      "bosch-dishwasher-e06",
+      "siemens-dishwasher-e06"
+    ],
+    [
+      "ar خلل دائرة مستشعر الباب",
+      "whirlpool-washer-f5-e1",
+      "maytag-washer-f5-e1"
+    ],
+    [
+      "ar خلل دائرة مستشعر الباب",
+      "bosch-dishwasher-e06",
+      "siemens-dishwasher-e06"
+    ],
+    [
+      "es fallo del circuito del sensor de puerta",
+      "whirlpool-washer-f5-e1",
+      "maytag-washer-f5-e1"
+    ],
+    [
+      "es fallo del circuito del sensor de puerta",
+      "bosch-dishwasher-e06",
+      "siemens-dishwasher-e06"
+    ],
+    [
+      "en detergent dispensing system fault",
+      "whirlpool-washer-f8-e2",
+      "maytag-washer-f8-e2"
+    ],
+    [
+      "fr défaut du système de distribution de lessive",
+      "whirlpool-washer-f8-e2",
+      "maytag-washer-f8-e2"
+    ],
+    [
+      "ar خلل نظام توزيع المنظف",
+      "whirlpool-washer-f8-e2",
+      "maytag-washer-f8-e2"
+    ],
+    [
+      "es fallo del sistema dispensador",
+      "whirlpool-washer-f8-e2",
+      "maytag-washer-f8-e2"
+    ],
+    [
+      "en low or missing heater supply",
+      "whirlpool-dryer-l2",
+      "maytag-dryer-l2"
+    ],
+    [
+      "fr alimentation du chauffage faible ou absente",
+      "whirlpool-dryer-l2",
+      "maytag-dryer-l2"
+    ],
+    [
+      "ar تغذية السخان ضعيفة أو غائبة",
+      "whirlpool-dryer-l2",
+      "maytag-dryer-l2"
+    ],
+    [
+      "es alimentación del calefactor baja o ausente",
+      "whirlpool-dryer-l2",
+      "maytag-dryer-l2"
+    ],
+    [
+      "en power interruption reported, not proof of a component fault",
+      "whirlpool-dryer-pf",
+      "maytag-dryer-pf"
+    ],
+    [
+      "en power interruption reported, not proof of a component fault",
+      "whirlpool-washer-pf",
+      "maytag-washer-pf"
+    ],
+    [
+      "fr coupure signalée, pas de panne de pièce confirmée",
+      "whirlpool-dryer-pf",
+      "maytag-dryer-pf"
+    ],
+    [
+      "fr coupure signalée, pas de panne de pièce confirmée",
+      "whirlpool-washer-pf",
+      "maytag-washer-pf"
+    ],
+    [
+      "ar إشارة لانقطاع الكهرباء لا تثبت تلف قطعة",
+      "whirlpool-dryer-pf",
+      "maytag-dryer-pf"
+    ],
+    [
+      "ar إشارة لانقطاع الكهرباء لا تثبت تلف قطعة",
+      "whirlpool-washer-pf",
+      "maytag-washer-pf"
+    ],
+    [
+      "es corte eléctrico indicado, no prueba avería de pieza",
+      "whirlpool-dryer-pf",
+      "maytag-dryer-pf"
+    ],
+    [
+      "es corte eléctrico indicado, no prueba avería de pieza",
+      "whirlpool-washer-pf",
+      "maytag-washer-pf"
+    ],
+    [
+      "en wash motor or circulation pump malfunction (i50 family)",
+      "bosch-dishwasher-e21",
+      "siemens-dishwasher-e21"
+    ],
+    [
+      "fr défaut moteur de lavage ou pompe de circulation (famille i50)",
+      "bosch-dishwasher-e21",
+      "siemens-dishwasher-e21"
+    ],
+    [
+      "ar خلل محرك الغسيل أو مضخة الدوران (عائلة i50)",
+      "bosch-dishwasher-e21",
+      "siemens-dishwasher-e21"
+    ],
+    [
+      "es fallo del motor de lavado o bomba de circulación (familia i50)",
+      "bosch-dishwasher-e21",
+      "siemens-dishwasher-e21"
+    ],
+    [
+      "en heating element affected by deposits or scale",
+      "bosch-dishwasher-e12",
+      "siemens-dishwasher-e12"
+    ],
+    [
+      "fr résistance encrassée ou entartrée",
+      "bosch-dishwasher-e12",
+      "siemens-dishwasher-e12"
+    ],
+    [
+      "ar عنصر التسخين متأثر بالرواسب أو التكلس",
+      "bosch-dishwasher-e12",
+      "siemens-dishwasher-e12"
+    ],
+    [
+      "es elemento calefactor afectado por depósitos o cal",
+      "bosch-dishwasher-e12",
+      "siemens-dishwasher-e12"
+    ],
+    [
+      "en turbidity sensor fault",
+      "bosch-washer-e25",
+      "siemens-washer-e25"
+    ],
+    [
+      "en turbidity sensor fault",
+      "bosch-washer-f25",
+      "siemens-washer-f25"
+    ],
+    [
+      "fr défaut du capteur de turbidité",
+      "bosch-washer-e25",
+      "siemens-washer-e25"
+    ],
+    [
+      "fr défaut du capteur de turbidité",
+      "bosch-washer-f25",
+      "siemens-washer-f25"
+    ],
+    [
+      "ar خلل مستشعر العكارة",
+      "bosch-washer-e25",
+      "siemens-washer-e25"
+    ],
+    [
+      "ar خلل مستشعر العكارة",
+      "bosch-washer-f25",
+      "siemens-washer-f25"
+    ],
+    [
+      "es fallo del sensor de turbidez",
+      "bosch-washer-e25",
+      "siemens-washer-e25"
+    ],
+    [
+      "es fallo del sensor de turbidez",
+      "bosch-washer-f25",
+      "siemens-washer-f25"
+    ],
+    [
+      "en excess detergent foam detected",
+      "whirlpool-washer-sud",
+      "maytag-washer-sud"
+    ],
+    [
+      "en excess detergent foam detected",
+      "whirlpool-washer-sd",
+      "maytag-washer-sd"
+    ],
+    [
+      "en excess detergent foam detected",
+      "whirlpool-washer-f0-e2",
+      "maytag-washer-f0-e2"
+    ],
+    [
+      "fr excès de mousse détecté",
+      "whirlpool-washer-sud",
+      "maytag-washer-sud"
+    ],
+    [
+      "fr excès de mousse détecté",
+      "whirlpool-washer-sd",
+      "maytag-washer-sd"
+    ],
+    [
+      "fr excès de mousse détecté",
+      "whirlpool-washer-f0-e2",
+      "maytag-washer-f0-e2"
+    ],
+    [
+      "ar اكتشاف رغوة منظف زائدة",
+      "whirlpool-washer-sud",
+      "maytag-washer-sud"
+    ],
+    [
+      "ar اكتشاف رغوة منظف زائدة",
+      "whirlpool-washer-sd",
+      "maytag-washer-sd"
+    ],
+    [
+      "ar اكتشاف رغوة منظف زائدة",
+      "whirlpool-washer-f0-e2",
+      "maytag-washer-f0-e2"
+    ],
+    [
+      "es exceso de espuma detectado",
+      "whirlpool-washer-sud",
+      "maytag-washer-sud"
+    ],
+    [
+      "es exceso de espuma detectado",
+      "whirlpool-washer-sd",
+      "maytag-washer-sd"
+    ],
+    [
+      "es exceso de espuma detectado",
+      "whirlpool-washer-f0-e2",
+      "maytag-washer-f0-e2"
+    ],
+    [
+      "en detergent cartridge not detected on applicable models",
+      "whirlpool-washer-det",
+      "maytag-washer-det"
+    ],
+    [
+      "fr cartouche de lessive non détectée sur modèles concernés",
+      "whirlpool-washer-det",
+      "maytag-washer-det"
+    ],
+    [
+      "ar عدم اكتشاف خرطوشة المنظف في الطرازات المعنية",
+      "whirlpool-washer-det",
+      "maytag-washer-det"
+    ],
+    [
+      "es cartucho de detergente no detectado en modelos aplicables",
+      "whirlpool-washer-det",
+      "maytag-washer-det"
+    ],
+    [
+      "en items detected during the empty-drum cleaning cycle",
+      "whirlpool-washer-rl",
+      "maytag-washer-rl"
+    ],
+    [
+      "en items detected during the empty-drum cleaning cycle",
+      "whirlpool-washer-f34",
+      "maytag-washer-f34"
+    ],
+    [
+      "en items detected during the empty-drum cleaning cycle",
+      "whirlpool-washer-f0-e1",
+      "maytag-washer-f0-e1"
+    ],
+    [
+      "fr linge détecté pendant le cycle de nettoyage à vide",
+      "whirlpool-washer-rl",
+      "maytag-washer-rl"
+    ],
+    [
+      "fr linge détecté pendant le cycle de nettoyage à vide",
+      "whirlpool-washer-f34",
+      "maytag-washer-f34"
+    ],
+    [
+      "fr linge détecté pendant le cycle de nettoyage à vide",
+      "whirlpool-washer-f0-e1",
+      "maytag-washer-f0-e1"
+    ],
+    [
+      "ar اكتشاف حمولة أثناء دورة تنظيف الحلة الفارغة",
+      "whirlpool-washer-rl",
+      "maytag-washer-rl"
+    ],
+    [
+      "ar اكتشاف حمولة أثناء دورة تنظيف الحلة الفارغة",
+      "whirlpool-washer-f34",
+      "maytag-washer-f34"
+    ],
+    [
+      "ar اكتشاف حمولة أثناء دورة تنظيف الحلة الفارغة",
+      "whirlpool-washer-f0-e1",
+      "maytag-washer-f0-e1"
+    ],
+    [
+      "es ropa detectada durante el ciclo de limpieza en vacío",
+      "whirlpool-washer-rl",
+      "maytag-washer-rl"
+    ],
+    [
+      "es ropa detectada durante el ciclo de limpieza en vacío",
+      "whirlpool-washer-f34",
+      "maytag-washer-f34"
+    ],
+    [
+      "es ropa detectada durante el ciclo de limpieza en vacío",
+      "whirlpool-washer-f0-e1",
+      "maytag-washer-f0-e1"
+    ],
+    [
+      "en hot and cold water inlet hoses reversed",
+      "whirlpool-washer-hc",
+      "maytag-washer-hc"
+    ],
+    [
+      "fr tuyaux d’arrivée d’eau chaude et froide inversés",
+      "whirlpool-washer-hc",
+      "maytag-washer-hc"
+    ],
+    [
+      "ar انعكاس خرطومي دخول الماء الساخن والبارد",
+      "whirlpool-washer-hc",
+      "maytag-washer-hc"
+    ],
+    [
+      "es mangueras de entrada de agua caliente y fría invertidas",
+      "whirlpool-washer-hc",
+      "maytag-washer-hc"
+    ],
+    [
+      "en lid cannot lock",
+      "whirlpool-washer-ldl",
+      "maytag-washer-ldl"
+    ],
+    [
+      "fr couvercle ne se verrouille pas",
+      "whirlpool-washer-ldl",
+      "maytag-washer-ldl"
+    ],
+    [
+      "ar تعذر قفل الغطاء",
+      "whirlpool-washer-ldl",
+      "maytag-washer-ldl"
+    ],
+    [
+      "es la tapa no se bloquea",
+      "whirlpool-washer-ldl",
+      "maytag-washer-ldl"
+    ],
+    [
+      "en lid cannot unlock",
+      "whirlpool-washer-ldu",
+      "maytag-washer-ldu"
+    ],
+    [
+      "fr couvercle ne se déverrouille pas",
+      "whirlpool-washer-ldu",
+      "maytag-washer-ldu"
+    ],
+    [
+      "ar تعذر فتح قفل الغطاء",
+      "whirlpool-washer-ldu",
+      "maytag-washer-ldu"
+    ],
+    [
+      "es la tapa no se desbloquea",
+      "whirlpool-washer-ldu",
+      "maytag-washer-ldu"
+    ],
+    [
+      "en lid left open",
+      "whirlpool-washer-lid",
+      "maytag-washer-lid"
+    ],
+    [
+      "fr couvercle laissé ouvert",
+      "whirlpool-washer-lid",
+      "maytag-washer-lid"
+    ],
+    [
+      "ar الغطاء متروك مفتوحاً",
+      "whirlpool-washer-lid",
+      "maytag-washer-lid"
+    ],
+    [
+      "es tapa dejada abierta",
+      "whirlpool-washer-lid",
+      "maytag-washer-lid"
+    ],
+    [
+      "en wash load too large",
+      "whirlpool-washer-ol",
+      "maytag-washer-ol"
+    ],
+    [
+      "fr charge de linge excessive",
+      "whirlpool-washer-ol",
+      "maytag-washer-ol"
+    ],
+    [
+      "ar حمولة غسيل كبيرة جداً",
+      "whirlpool-washer-ol",
+      "maytag-washer-ol"
+    ],
+    [
+      "es carga de lavado excesiva",
+      "whirlpool-washer-ol",
+      "maytag-washer-ol"
+    ]
+  ]
+}
