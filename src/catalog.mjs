@@ -1,4 +1,5 @@
-export const records=[
+import {gateRecord} from './reference-gate.mjs';
+const sourceRecords=[
   {
     "brand": "Samsung",
     "category": "washer",
@@ -9808,3 +9809,5 @@ export const records=[
 {"brand":"Hisense","category":"washer","code":"F01","issue":"fill","source":"https://dtc-aus-api.hisense.com/medias/manual-HWFY1014-UM.pdf?context=bWFzdGVyfG1hbnVhbHwyODg0MzM0fGFwcGxpY2F0aW9uL3BkZnxhRGxpTDJoa1lTODROems1TVRjMk1qazBORE13TDBoWFJsa3hNREUwTFZWTkxuQmtaZ3xmOGE0Y2U1MmExMDc5N2FhMjJhZDUyZGUzMjZhNDAxMjg3NjI5ZGZkOGJmZmQxMzUxZmMwOTAxZjZiYzZkODAz#page=2","scope":["Hisense HWFY7514/8514/9514/1014 series, quick manual p.2; confirm exact model and regional manual.","Hisense — documentation citée ; confirmer le modèle exact et la notice régionale.","Hisense — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.","Hisense — documentación citada; confirma el modelo exacto y el manual regional."],"status":"reference-listed","reviewed":"2026-12-10","slug":"hisense-washer-f01"},
 {"brand":"Hisense","category":"washer","code":"F03","issue":"drain","source":"https://dtc-aus-api.hisense.com/medias/manual-HWFY1014-UM.pdf?context=bWFzdGVyfG1hbnVhbHwyODg0MzM0fGFwcGxpY2F0aW9uL3BkZnxhRGxpTDJoa1lTODROems1TVRjMk1qazBORE13TDBoWFJsa3hNREUwTFZWTkxuQmtaZ3xmOGE0Y2U1MmExMDc5N2FhMjJhZDUyZGUzMjZhNDAxMjg3NjI5ZGZkOGJmZmQxMzUxZmMwOTAxZjZiYzZkODAz#page=2","scope":["Hisense HWFY7514/8514/9514/1014 series, quick manual p.2; confirm exact model and regional manual.","Hisense — documentation citée ; confirmer le modèle exact et la notice régionale.","Hisense — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.","Hisense — documentación citada; confirma el modelo exacto y el manual regional."],"status":"reference-listed","reviewed":"2026-12-10","slug":"hisense-washer-f03"}
 ];
+
+export const records=sourceRecords.map(gateRecord);
