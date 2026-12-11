@@ -2404,7 +2404,7 @@ export const records=[
     "category": "dryer",
     "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
     "code": "bE",
-    "issue": "keypanel",
+    "issue": "dryerStuckButton",
     "scope": [
       "Samsung manufacturer support guide; only models covered by the linked article.",
       "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
@@ -2412,15 +2412,20 @@ export const records=[
       "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "samsung-dryer-be"
+    "reviewed": "2026-12-11",
+    "slug": "samsung-dryer-be",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Jammed button errors",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Samsung",
     "category": "dryer",
     "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
     "code": "bE2",
-    "issue": "keypanel",
+    "issue": "dryerStuckButton",
     "scope": [
       "Samsung manufacturer support guide; only models covered by the linked article.",
       "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
@@ -2428,15 +2433,20 @@ export const records=[
       "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "samsung-dryer-be2"
+    "reviewed": "2026-12-11",
+    "slug": "samsung-dryer-be2",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Jammed button errors",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Samsung",
     "category": "dryer",
     "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
     "code": "bC2",
-    "issue": "keypanel",
+    "issue": "dryerStuckButton",
     "scope": [
       "Samsung manufacturer support guide; only models covered by the linked article.",
       "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
@@ -2444,15 +2454,20 @@ export const records=[
       "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "samsung-dryer-bc2"
+    "reviewed": "2026-12-11",
+    "slug": "samsung-dryer-bc2",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Jammed button errors",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Samsung",
     "category": "dryer",
     "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
     "code": "6E",
-    "issue": "keypanel",
+    "issue": "dryerStuckButton",
     "scope": [
       "Samsung manufacturer support guide; only models covered by the linked article.",
       "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
@@ -2460,15 +2475,20 @@ export const records=[
       "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "samsung-dryer-6e"
+    "reviewed": "2026-12-11",
+    "slug": "samsung-dryer-6e",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Jammed button errors",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Samsung",
     "category": "dryer",
     "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
     "code": "6E2",
-    "issue": "keypanel",
+    "issue": "dryerStuckButton",
     "scope": [
       "Samsung manufacturer support guide; only models covered by the linked article.",
       "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
@@ -2476,15 +2496,20 @@ export const records=[
       "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "samsung-dryer-6e2"
+    "reviewed": "2026-12-11",
+    "slug": "samsung-dryer-6e2",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Jammed button errors",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Samsung",
     "category": "dryer",
     "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
     "code": "6C2",
-    "issue": "keypanel",
+    "issue": "dryerStuckButton",
     "scope": [
       "Samsung manufacturer support guide; only models covered by the linked article.",
       "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
@@ -2492,8 +2517,13 @@ export const records=[
       "Guía del fabricante Samsung; solo modelos incluidos en el artículo."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "samsung-dryer-6c2"
+    "reviewed": "2026-12-11",
+    "slug": "samsung-dryer-6c2",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Jammed button errors",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Samsung",
@@ -4540,8 +4570,13 @@ export const records=[
       "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "electrolux-dishwasher-i50"
+    "reviewed": "2026-12-11",
+    "slug": "electrolux-dishwasher-i50",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Applies to / Resolution",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Electrolux",
@@ -4556,8 +4591,13 @@ export const records=[
       "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "electrolux-dishwasher-i51"
+    "reviewed": "2026-12-11",
+    "slug": "electrolux-dishwasher-i51",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Applies to / Resolution",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Electrolux",
@@ -4572,8 +4612,13 @@ export const records=[
       "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "electrolux-dishwasher-i52"
+    "reviewed": "2026-12-11",
+    "slug": "electrolux-dishwasher-i52",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Applies to / Resolution",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Electrolux",
@@ -4588,8 +4633,13 @@ export const records=[
       "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "electrolux-dishwasher-i53"
+    "reviewed": "2026-12-11",
+    "slug": "electrolux-dishwasher-i53",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Applies to / Resolution",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Electrolux",
@@ -4604,8 +4654,13 @@ export const records=[
       "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "electrolux-dishwasher-i54"
+    "reviewed": "2026-12-11",
+    "slug": "electrolux-dishwasher-i54",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Applies to / Resolution",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Electrolux",
@@ -4620,8 +4675,13 @@ export const records=[
       "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "electrolux-dishwasher-i55"
+    "reviewed": "2026-12-11",
+    "slug": "electrolux-dishwasher-i55",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Applies to / Resolution",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Electrolux",
@@ -4636,8 +4696,13 @@ export const records=[
       "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "electrolux-dishwasher-i56"
+    "reviewed": "2026-12-11",
+    "slug": "electrolux-dishwasher-i56",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Applies to / Resolution",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Electrolux",
@@ -4652,8 +4717,13 @@ export const records=[
       "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "electrolux-dishwasher-i57"
+    "reviewed": "2026-12-11",
+    "slug": "electrolux-dishwasher-i57",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Applies to / Resolution",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Electrolux",
@@ -4668,8 +4738,13 @@ export const records=[
       "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "electrolux-dishwasher-i58"
+    "reviewed": "2026-12-11",
+    "slug": "electrolux-dishwasher-i58",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Applies to / Resolution",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Electrolux",
@@ -4684,8 +4759,13 @@ export const records=[
       "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "electrolux-dishwasher-i59"
+    "reviewed": "2026-12-11",
+    "slug": "electrolux-dishwasher-i59",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Applies to / Resolution",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Electrolux",
@@ -4700,8 +4780,13 @@ export const records=[
       "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "electrolux-dishwasher-i5a"
+    "reviewed": "2026-12-11",
+    "slug": "electrolux-dishwasher-i5a",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Applies to / Resolution",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Electrolux",
@@ -4716,8 +4801,13 @@ export const records=[
       "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "electrolux-dishwasher-i5b"
+    "reviewed": "2026-12-11",
+    "slug": "electrolux-dishwasher-i5b",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Applies to / Resolution",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Electrolux",
@@ -4732,8 +4822,13 @@ export const records=[
       "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "electrolux-dishwasher-i5h"
+    "reviewed": "2026-12-11",
+    "slug": "electrolux-dishwasher-i5h",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Applies to / Resolution",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Electrolux",
@@ -4748,8 +4843,13 @@ export const records=[
       "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "electrolux-dishwasher-i5c"
+    "reviewed": "2026-12-11",
+    "slug": "electrolux-dishwasher-i5c",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Applies to / Resolution",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Electrolux",
@@ -4764,8 +4864,13 @@ export const records=[
       "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "electrolux-dishwasher-i5d"
+    "reviewed": "2026-12-11",
+    "slug": "electrolux-dishwasher-i5d",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Applies to / Resolution",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Electrolux",
@@ -4780,8 +4885,13 @@ export const records=[
       "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "electrolux-dishwasher-i5e"
+    "reviewed": "2026-12-11",
+    "slug": "electrolux-dishwasher-i5e",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Applies to / Resolution",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Electrolux",
@@ -4796,8 +4906,13 @@ export const records=[
       "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "electrolux-dishwasher-i5f"
+    "reviewed": "2026-12-11",
+    "slug": "electrolux-dishwasher-i5f",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Applies to / Resolution",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Siemens",
@@ -5075,8 +5190,8 @@ export const records=[
     "brand": "Siemens",
     "category": "dishwasher",
     "code": "E20",
-    "issue": "washMotor",
-    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "issue": "siemensCirculation",
+    "source": "https://www.siemens-home.bsh-group.com/fr/nos-services/aide-en-ligne/aide-en-ligne/lave-vaisselle/codes-erreur",
     "scope": [
       "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
       "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
@@ -5084,15 +5199,20 @@ export const records=[
       "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "siemens-dishwasher-e20"
+    "reviewed": "2026-12-11",
+    "slug": "siemens-dishwasher-e20",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "E20 ou E21",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Siemens",
     "category": "dishwasher",
     "code": "E21",
-    "issue": "washMotor",
-    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "issue": "siemensCirculation",
+    "source": "https://www.siemens-home.bsh-group.com/fr/nos-services/aide-en-ligne/aide-en-ligne/lave-vaisselle/codes-erreur",
     "scope": [
       "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
       "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
@@ -5100,8 +5220,13 @@ export const records=[
       "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "siemens-dishwasher-e21"
+    "reviewed": "2026-12-11",
+    "slug": "siemens-dishwasher-e21",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "E20 ou E21",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Siemens",
@@ -7603,8 +7728,8 @@ export const records=[
     "brand": "Bosch",
     "category": "dishwasher",
     "code": "E21",
-    "issue": "washMotor",
-    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "issue": "boschHeatPumpBlocked",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
     "scope": [
       "Bosch US dishwasher error guide; exact display and model required.",
       "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
@@ -7612,8 +7737,13 @@ export const records=[
       "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "bosch-dishwasher-e21"
+    "reviewed": "2026-12-11",
+    "slug": "bosch-dishwasher-e21",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Error Code E21 / Error Code E6002",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Bosch",
@@ -7875,8 +8005,8 @@ export const records=[
     "brand": "Bosch",
     "category": "dishwasher",
     "code": "E6002",
-    "issue": "washMotor",
-    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "issue": "boschHeatPumpBlocked",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
     "scope": [
       "Bosch US dishwasher error guide; exact display and model required.",
       "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
@@ -7884,8 +8014,13 @@ export const records=[
       "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
     ],
     "status": "reference-listed",
-    "reviewed": "2026-12-10",
-    "slug": "bosch-dishwasher-e6002"
+    "reviewed": "2026-12-11",
+    "slug": "bosch-dishwasher-e6002",
+    "evidence_review": {
+      "date": "2026-12-11",
+      "section": "Error Code E21 / Error Code E6002",
+      "scope": "manufacturer-listed display; exact model applicability must be checked"
+    }
   },
   {
     "brand": "Bosch",
