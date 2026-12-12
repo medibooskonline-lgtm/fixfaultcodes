@@ -16,3 +16,7 @@ directory = "./dist"
 binding = "ASSETS"
 run_worker_first = true
 not_found_handling = "404-page"
+
+# Branch previews must remain noindex even when production is public.
+[previews.vars]
+PUBLIC_RELEASE = "0"
