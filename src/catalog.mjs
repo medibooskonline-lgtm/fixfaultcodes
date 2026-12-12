@@ -1,4 +1,6 @@
-export const records=[
+import { retiredCodeTargets } from './legacy-redirects.mjs';
+
+const sourceRecords=[
   {
     "brand": "Samsung",
     "category": "washer",
@@ -4534,12 +4536,12 @@ export const records=[
     "issue": "washMotor",
     "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
     "scope": [
-      "Electrolux UK integrated and freestanding dishwasher support; the specific component requires diagnosis.",
-      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes ; composant à diagnostiquer.",
-      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة؛ يلزم تشخيص القطعة.",
-      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes; componente por diagnosticar."
+      "Electrolux groups codes i50–i5F, including i5H, under a wash motor or circulation pump malfunction on integrated and freestanding dishwashers. This does not identify the exact failed component.",
+      "Electrolux associe les codes i50 à i5F, dont i5H, à un dysfonctionnement du moteur de lavage ou de la pompe de circulation sur les lave-vaisselle encastrables et en pose libre. Le code ne désigne pas la pièce exacte.",
+      "تربط إلكترولوكس الرموز من i50 إلى i5F، بما فيها i5H، بخلل في محرك الغسل أو مضخة التدوير في غسالات الصحون المدمجة والمستقلة. لا يحدد الرمز القطعة المعطلة بدقة.",
+      "Electrolux agrupa los códigos i50 a i5F, incluido i5H, como un fallo del motor de lavado o de la bomba de circulación en lavavajillas integrados y de libre instalación. El código no identifica la pieza exacta."
     ],
-    "verification":"needs verification", "status": "reference-listed",
+    "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dishwasher-i50"
   },
@@ -9673,3 +9675,7 @@ export const records=[
 {"brand":"Hisense","category":"washer","code":"F01","issue":"fill","source":"https://dtc-aus-api.hisense.com/medias/manual-HWFY1014-UM.pdf?context=bWFzdGVyfG1hbnVhbHwyODg0MzM0fGFwcGxpY2F0aW9uL3BkZnxhRGxpTDJoa1lTODROems1TVRjMk1qazBORE13TDBoWFJsa3hNREUwTFZWTkxuQmtaZ3xmOGE0Y2U1MmExMDc5N2FhMjJhZDUyZGUzMjZhNDAxMjg3NjI5ZGZkOGJmZmQxMzUxZmMwOTAxZjZiYzZkODAz#page=2","scope":["Hisense HWFY7514/8514/9514/1014 series, quick manual p.2; confirm exact model and regional manual.","Hisense — documentation citée ; confirmer le modèle exact et la notice régionale.","Hisense — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.","Hisense — documentación citada; confirma el modelo exacto y el manual regional."],"status":"reference-listed","reviewed":"2026-12-10","slug":"hisense-washer-f01"},
 {"brand":"Hisense","category":"washer","code":"F03","issue":"drain","source":"https://dtc-aus-api.hisense.com/medias/manual-HWFY1014-UM.pdf?context=bWFzdGVyfG1hbnVhbHwyODg0MzM0fGFwcGxpY2F0aW9uL3BkZnxhRGxpTDJoa1lTODROems1TVRjMk1qazBORE13TDBoWFJsa3hNREUwTFZWTkxuQmtaZ3xmOGE0Y2U1MmExMDc5N2FhMjJhZDUyZGUzMjZhNDAxMjg3NjI5ZGZkOGJmZmQxMzUxZmMwOTAxZjZiYzZkODAz#page=2","scope":["Hisense HWFY7514/8514/9514/1014 series, quick manual p.2; confirm exact model and regional manual.","Hisense — documentation citée ; confirmer le modèle exact et la notice régionale.","Hisense — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.","Hisense — documentación citada; confirma el modelo exacto y el manual regional."],"status":"reference-listed","reviewed":"2026-12-10","slug":"hisense-washer-f03"}
 ];
+
+// Retain source records for editorial review without emitting pages or links.
+export const retiredRecords = sourceRecords.filter(r => Object.hasOwn(retiredCodeTargets, r.slug));
+export const records = sourceRecords.filter(r => !Object.hasOwn(retiredCodeTargets, r.slug));

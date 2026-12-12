@@ -22,7 +22,7 @@ test('Worker adapter uses asset binding and preserves preview protection',async(
 
 test('localized master tables include every record and crawlable link',async()=>{for(const l of langs){const prefix=l==='en'?'':l+'/';for(const [key,values] of [['brands',[...new Set(records.map(r=>r.brand))]],['appliances',[...new Set(records.map(r=>r.category))]]])for(const v of values){const h=await readFile(new URL(prefix+key+'/'+v.toLowerCase()+'/index.html',root),'utf8');assert.match(h,/id="hub-search"/);assert.equal((h.match(/data-hub-row /g)||[]).length,records.filter(r=>r[key==='brands'?'brand':'category']===v).length);}}});
 
-test('Phase 6 verified batch inventory',()=>{assert.equal(records.length,672);assert.equal(publication.length,2820);});
+test('Public catalog inventory after code consolidation',()=>{assert.equal(records.length,654);assert.equal(publication.length,2748);});
 
 import {relatedFor} from '../src/related.mjs';
 test('related links: same category, unique, same locale, no self link',async()=>{for(const r of records.filter(x=>x.status==='reference-listed')){const siblings=relatedFor(r,records);assert.ok(siblings.length>=4&&siblings.length<=6,r.slug);assert.equal(new Set(siblings.map(x=>x.slug)).size,siblings.length);for(const x of siblings){assert.equal(x.category,r.category);assert.notEqual(x.slug,r.slug);}for(const l of langs){const prefix=l==='en'?'':l+'/';const h=await readFile(new URL(prefix+'codes/'+r.slug+'/index.html',root),'utf8');const section=h.match(/<section class="related-codes">([\s\S]*?)<\/section>/)[1];assert.equal((section.match(/<a href=/g)||[]).length,siblings.length);for(const x of siblings)assert.ok(section.includes('href="/'+prefix+'codes/'+x.slug+'/"'));}}});

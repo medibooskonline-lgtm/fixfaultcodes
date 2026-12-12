@@ -1,4 +1,5 @@
-import { records } from '../src/catalog.mjs';
+import { records, retiredRecords } from '../src/catalog.mjs';
+import { retiredCodeTargets } from '../src/legacy-redirects.mjs';
 import { issues } from '../src/locales.mjs';
 import { categories } from '../src/ui.mjs';
 import { editorialFor } from '../src/editorial.mjs';
@@ -19,7 +20,7 @@ const lines = [
   '# Fault code audit',
   '',
   records.length +
-    ' records. Structural and text audit across EN, FR, AR and ES. A reference listing does not establish a model-specific diagnosis. This is not a fresh manual review of every record.',
+    ' public records. Structural and text audit across EN, FR, AR and ES. A reference listing does not establish a model-specific diagnosis. This is not a fresh manual review of every record.',
   '',
   '## Coverage',
   '',
@@ -32,8 +33,8 @@ const lines = [
   '## Findings and decisions',
   '',
   '- Samsung dryer bE, bE2, bC2, 6E, 6E2 and 6C2 used the oven keypad mapping. The Samsung guide identifies jammed buttons. GE ovens retain their keypad mapping.',
-  '- Siemens E20 and E21 now describe the rinse circuit. Removed the internal family suffix from all four translations. Bosch E21 and E6002 need model verification.',
-  '- Electrolux groups i50 through i5F plus i5H under one wash motor/pump explanation. The exact subcode diagnosis needs verification. Shared wording is intentional.',
+  '- Siemens E20 and E21 now describe the rinse circuit. Removed the internal family suffix from all four translations. Bosch E21 and E6002 are withheld pending model verification.',
+  '- Electrolux groups i50 through i5F plus i5H under one wash motor/pump explanation. Publish i50 as the group reference; redirect the other display codes to i50 rather than claiming model-specific meanings.',
   '- Expanded generic drainage and control labels without assigning a failed part. Sibling matches below are review candidates, not evidence of identical hardware. Retain shared facts and display model scope and source separately.',
   '',
   '## Sibling copy',
@@ -70,11 +71,16 @@ for (const [a, b] of pairs) {
   lines.push('');
 }
 const flagged = records.filter((r) => r.verification);
+assert.equal(records.filter(r => r.status === 'reference-listed' && r.verification).length, 0, 'A published guide still needs verification');
+assert.deepEqual(retiredRecords.map(r => r.slug).sort(), Object.keys(retiredCodeTargets).sort());
+lines.push('## Withheld code URLs', '', ...retiredRecords.map(r =>
+  '- ' + r.slug + ' → ' + retiredCodeTargets[r.slug] + ' (301; source record retained in the source catalog, not emitted as a public guide).'
+), '');
 lines.push(
   '## Record ledger',
   '',
   flagged.length +
-    ' records marked **needs verification**. A dash means no targeted flag. Reuse counts include the current record.',
+    ' public records marked **needs verification**. A dash means no targeted flag. Reuse counts include the current record.',
   '',
   '| Record and source | EN meaning | Shared EN count | Review date | Flag |',
   '|---|---|---:|---|---|',
@@ -107,8 +113,6 @@ for (const r of records) {
     /^(b|6)(E2?|C2)$/.test(r.code)
   )
     assert.equal(r.issue, 'dryerButton');
-  if (r.issue === 'washMotor')
-    assert.equal(r.verification, 'needs verification');
   const reuse = records.filter((x) => issues[x.issue][0] === labels[0]).length;
   lines.push(
     '| [' +
@@ -134,5 +138,5 @@ if (process.argv.includes('--check'))
   );
 else writeFileSync(report, result);
 console.log(
-  records.length + ' checked, ' + flagged.length + ' need verification',
+  records.length + ' public records checked, ' + flagged.length + ' need verification; ' + retiredRecords.length + ' redirected records excluded',
 );

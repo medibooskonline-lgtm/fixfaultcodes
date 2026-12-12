@@ -1,20 +1,20 @@
 # Fault code audit
 
-672 records. Structural and text audit across EN, FR, AR and ES. A reference listing does not establish a model-specific diagnosis. This is not a fresh manual review of every record.
+654 public records. Structural and text audit across EN, FR, AR and ES. A reference listing does not establish a model-specific diagnosis. This is not a fresh manual review of every record.
 
 ## Coverage
 
-AEG 28, Beko 2, Bosch 72, Carrier 7, Daikin 109, Electrolux 30, Frigidaire 5, GE 34, Haier 31, Hisense 2, Indesit 11, KitchenAid 5, LG 92, Maytag 33, Midea 39, Samsung 93, Siemens 47, Whirlpool 32
+AEG 28, Beko 2, Bosch 70, Carrier 7, Daikin 109, Electrolux 14, Frigidaire 5, GE 34, Haier 31, Hisense 2, Indesit 11, KitchenAid 5, LG 92, Maytag 33, Midea 39, Samsung 93, Siemens 47, Whirlpool 32
 
-ac 190, dishwasher 140, dryer 86, fridge 57, oven 15, washer 184
+ac 190, dishwasher 122, dryer 86, fridge 57, oven 15, washer 184
 
 Coverage is particularly thin for Hisense, Beko, KitchenAid, Frigidaire and ovens. Counts include aliases. No codes added to inflate coverage.
 
 ## Findings and decisions
 
 - Samsung dryer bE, bE2, bC2, 6E, 6E2 and 6C2 used the oven keypad mapping. The Samsung guide identifies jammed buttons. GE ovens retain their keypad mapping.
-- Siemens E20 and E21 now describe the rinse circuit. Removed the internal family suffix from all four translations. Bosch E21 and E6002 need model verification.
-- Electrolux groups i50 through i5F plus i5H under one wash motor/pump explanation. The exact subcode diagnosis needs verification. Shared wording is intentional.
+- Siemens E20 and E21 now describe the rinse circuit. Removed the internal family suffix from all four translations. Bosch E21 and E6002 are withheld pending model verification.
+- Electrolux groups i50 through i5F plus i5H under one wash motor/pump explanation. Publish i50 as the group reference; redirect the other display codes to i50 rather than claiming model-specific meanings.
 - Expanded generic drainage and control labels without assigning a failed part. Sibling matches below are review candidates, not evidence of identical hardware. Retain shared facts and display model scope and source separately.
 
 ## Sibling copy
@@ -98,7 +98,6 @@ Matches compare same-appliance English meanings plus editorial observation and c
 - bosch-dishwasher-e02 → siemens-dishwasher-e01 (100%), siemens-dishwasher-e02 (100%), siemens-dishwasher-e03 (100%), siemens-dishwasher-e04 (100%), siemens-dishwasher-e05 (100%)
 - bosch-dishwasher-e03 → siemens-dishwasher-e01 (100%), siemens-dishwasher-e02 (100%), siemens-dishwasher-e03 (100%), siemens-dishwasher-e04 (100%), siemens-dishwasher-e05 (100%)
 - bosch-dishwasher-e12 → siemens-dishwasher-e07 (84%), siemens-dishwasher-e09 (86%), siemens-dishwasher-e11 (86%), siemens-dishwasher-e10 (84%), siemens-dishwasher-e12 (100%), siemens-dishwasher-e31 (84%)
-- bosch-dishwasher-e21 → siemens-dishwasher-e20 (84%), siemens-dishwasher-e21 (84%)
 - bosch-dishwasher-e0103 → siemens-dishwasher-e01 (100%), siemens-dishwasher-e02 (100%), siemens-dishwasher-e03 (100%), siemens-dishwasher-e04 (100%), siemens-dishwasher-e05 (100%)
 - bosch-dishwasher-e0105 → siemens-dishwasher-e07 (90%), siemens-dishwasher-e09 (93%), siemens-dishwasher-e11 (93%), siemens-dishwasher-e10 (90%), siemens-dishwasher-e12 (84%), siemens-dishwasher-e31 (90%)
 - bosch-dishwasher-e0106 → siemens-dishwasher-e19 (87%)
@@ -113,7 +112,6 @@ Matches compare same-appliance English meanings plus editorial observation and c
 - bosch-dishwasher-e3300 → siemens-dishwasher-e08 (88%), siemens-dishwasher-e14 (100%), siemens-dishwasher-e16 (100%), siemens-dishwasher-e18 (100%), siemens-dishwasher-e26 (94%)
 - bosch-dishwasher-e3400 → siemens-dishwasher-e08 (88%), siemens-dishwasher-e14 (100%), siemens-dishwasher-e16 (100%), siemens-dishwasher-e18 (100%), siemens-dishwasher-e26 (94%)
 - bosch-dishwasher-e6001 → siemens-dishwasher-e07 (90%), siemens-dishwasher-e09 (93%), siemens-dishwasher-e11 (93%), siemens-dishwasher-e10 (90%), siemens-dishwasher-e12 (84%), siemens-dishwasher-e31 (90%)
-- bosch-dishwasher-e6002 → siemens-dishwasher-e20 (84%), siemens-dishwasher-e21 (84%)
 - bosch-dishwasher-e6101 → siemens-dishwasher-e23 (100%), siemens-dishwasher-e24 (80%), siemens-dishwasher-e25 (80%)
 - bosch-dishwasher-e6102 → siemens-dishwasher-e23 (80%), siemens-dishwasher-e24 (100%), siemens-dishwasher-e25 (100%)
 - bosch-dishwasher-e6103 → siemens-dishwasher-e23 (80%), siemens-dishwasher-e24 (100%), siemens-dishwasher-e25 (100%)
@@ -123,9 +121,30 @@ Matches compare same-appliance English meanings plus editorial observation and c
 - bosch-dishwasher-e9001 → siemens-dishwasher-e27 (100%)
 - bosch-dishwasher-e9240 → siemens-dishwasher-e22 (100%)
 
+## Withheld code URLs
+
+- electrolux-dishwasher-i51 → /codes/electrolux-dishwasher-i50/ (301; source record retained in the source catalog, not emitted as a public guide).
+- electrolux-dishwasher-i52 → /codes/electrolux-dishwasher-i50/ (301; source record retained in the source catalog, not emitted as a public guide).
+- electrolux-dishwasher-i53 → /codes/electrolux-dishwasher-i50/ (301; source record retained in the source catalog, not emitted as a public guide).
+- electrolux-dishwasher-i54 → /codes/electrolux-dishwasher-i50/ (301; source record retained in the source catalog, not emitted as a public guide).
+- electrolux-dishwasher-i55 → /codes/electrolux-dishwasher-i50/ (301; source record retained in the source catalog, not emitted as a public guide).
+- electrolux-dishwasher-i56 → /codes/electrolux-dishwasher-i50/ (301; source record retained in the source catalog, not emitted as a public guide).
+- electrolux-dishwasher-i57 → /codes/electrolux-dishwasher-i50/ (301; source record retained in the source catalog, not emitted as a public guide).
+- electrolux-dishwasher-i58 → /codes/electrolux-dishwasher-i50/ (301; source record retained in the source catalog, not emitted as a public guide).
+- electrolux-dishwasher-i59 → /codes/electrolux-dishwasher-i50/ (301; source record retained in the source catalog, not emitted as a public guide).
+- electrolux-dishwasher-i5a → /codes/electrolux-dishwasher-i50/ (301; source record retained in the source catalog, not emitted as a public guide).
+- electrolux-dishwasher-i5b → /codes/electrolux-dishwasher-i50/ (301; source record retained in the source catalog, not emitted as a public guide).
+- electrolux-dishwasher-i5h → /codes/electrolux-dishwasher-i50/ (301; source record retained in the source catalog, not emitted as a public guide).
+- electrolux-dishwasher-i5c → /codes/electrolux-dishwasher-i50/ (301; source record retained in the source catalog, not emitted as a public guide).
+- electrolux-dishwasher-i5d → /codes/electrolux-dishwasher-i50/ (301; source record retained in the source catalog, not emitted as a public guide).
+- electrolux-dishwasher-i5e → /codes/electrolux-dishwasher-i50/ (301; source record retained in the source catalog, not emitted as a public guide).
+- electrolux-dishwasher-i5f → /codes/electrolux-dishwasher-i50/ (301; source record retained in the source catalog, not emitted as a public guide).
+- bosch-dishwasher-e21 → /brands/bosch/ (301; source record retained in the source catalog, not emitted as a public guide).
+- bosch-dishwasher-e6002 → /brands/bosch/ (301; source record retained in the source catalog, not emitted as a public guide).
+
 ## Record ledger
 
-19 records marked **needs verification**. A dash means no targeted flag. Reuse counts include the current record.
+0 public records marked **needs verification**. A dash means no targeted flag. Reuse counts include the current record.
 
 | Record and source | EN meaning | Shared EN count | Review date | Flag |
 |---|---|---:|---|---|
@@ -412,23 +431,7 @@ Matches compare same-appliance English meanings plus editorial observation and c
 | [ge-dishwasher-prs](https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673) | Water-level sensing fault | 19 | 2026-12-10 | — |
 | [ge-washer-h2o-supply](https://products.geappliances.com/appliance/gea-support-search-content?contentId=35949) | Water supply or filling fault | 46 | 2026-12-10 | — |
 | [ge-washer-ie](https://products.geappliances.com/appliance/gea-support-search-content?contentId=35949) | Water supply or filling fault | 46 | 2026-12-10 | — |
-| [electrolux-dishwasher-i50](https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
-| [electrolux-dishwasher-i51](https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
-| [electrolux-dishwasher-i52](https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
-| [electrolux-dishwasher-i53](https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
-| [electrolux-dishwasher-i54](https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
-| [electrolux-dishwasher-i55](https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
-| [electrolux-dishwasher-i56](https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
-| [electrolux-dishwasher-i57](https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
-| [electrolux-dishwasher-i58](https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
-| [electrolux-dishwasher-i59](https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
-| [electrolux-dishwasher-i5a](https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
-| [electrolux-dishwasher-i5b](https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
-| [electrolux-dishwasher-i5h](https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
-| [electrolux-dishwasher-i5c](https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
-| [electrolux-dishwasher-i5d](https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
-| [electrolux-dishwasher-i5e](https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
-| [electrolux-dishwasher-i5f](https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
+| [electrolux-dishwasher-i50](https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50) | The dishwasher reports a wash motor or circulation pump fault | 1 | 2026-12-10 | — |
 | [siemens-dishwasher-e01](https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes) | The electronic control circuit reports a fault. Confirm the model before attributing it to a specific board | 25 | 2026-12-10 | — |
 | [siemens-dishwasher-e02](https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes) | The electronic control circuit reports a fault. Confirm the model before attributing it to a specific board | 25 | 2026-12-10 | — |
 | [siemens-dishwasher-e03](https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes) | The electronic control circuit reports a fault. Confirm the model before attributing it to a specific board | 25 | 2026-12-10 | — |
@@ -604,7 +607,6 @@ Matches compare same-appliance English meanings plus editorial observation and c
 | [ge-fridge-pf](https://products.geappliances.com/appliance/gea-support-search-content?contentId=16912) | Power interruption reported, not proof of a component fault | 9 | 2026-12-10 | — |
 | [ge-fridge-ci](https://products.geappliances.com/appliance/gea-support-search-content?contentId=16912) | Ice maker function fault | 4 | 2026-12-10 | — |
 | [bosch-dishwasher-e12](https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/) | Heating element affected by deposits or scale | 3 | 2026-12-10 | — |
-| [bosch-dishwasher-e21](https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
 | [bosch-dishwasher-e0100](https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/) | Heat pump motor circuit fault at control board | 2 | 2026-12-10 | — |
 | [bosch-dishwasher-e0103](https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/) | The electronic control circuit reports a fault. Confirm the model before attributing it to a specific board | 25 | 2026-12-10 | — |
 | [bosch-dishwasher-e0105](https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/) | Heating electronics self-test fault | 2 | 2026-12-10 | — |
@@ -621,7 +623,6 @@ Matches compare same-appliance English meanings plus editorial observation and c
 | [bosch-dishwasher-e3300](https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/) | Water supply or filling fault | 46 | 2026-12-10 | — |
 | [bosch-dishwasher-e3400](https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/) | Water supply or filling fault | 46 | 2026-12-10 | — |
 | [bosch-dishwasher-e6001](https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/) | Heat-pump heating circuit fault | 4 | 2026-12-10 | — |
-| [bosch-dishwasher-e6002](https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/) | The dishwasher reports a wash motor or circulation pump fault | 19 | 2026-12-10 | needs verification |
 | [bosch-dishwasher-e6101](https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/) | Drain pump or motor fault | 5 | 2026-12-10 | — |
 | [bosch-dishwasher-e6102](https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/) | Water is not draining as expected. The code alone cannot identify a blockage or pump failure | 43 | 2026-12-10 | — |
 | [bosch-dishwasher-e6103](https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/) | Water is not draining as expected. The code alone cannot identify a blockage or pump failure | 43 | 2026-12-10 | — |

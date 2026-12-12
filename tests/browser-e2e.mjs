@@ -34,7 +34,7 @@ try {
     await page.goto(base + '/');
     await page.waitForSelector('#results tbody tr');
     assert.equal(await page.locator('#results tbody tr').count(), 8);
-    assert.equal(await page.locator('#count').innerText(), 'Showing 8 of 672');
+    assert.equal(await page.locator('#count').innerText(), 'Showing 8 of 654');
     await page.locator('#search').fill('Samsung 5E');
     assert.equal(await page.locator('#results tbody tr').count(), 2);
     for (const type of ['washing machine', 'refrigerator'])
@@ -220,7 +220,7 @@ try {
         ),
       );
       await page.goto(base + '/' + prefix + 'sitemap/');
-      assert.equal(await page.locator('.sitemap-codes a').count(), 672);
+      assert.equal(await page.locator('.sitemap-codes a').count(), 654);
       await page.goto(base + '/' + prefix + 'brands/aeg/');
       assert.ok(await page.locator('.led-reference').isVisible());
     }

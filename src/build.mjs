@@ -2,6 +2,7 @@ import {home,header,isolate} from './blueprint.mjs';
 import {blueprint,appliance} from './ui.mjs';
 import {mkdir,writeFile,cp,rm} from 'node:fs/promises';
 import {records} from './catalog.mjs';
+import {legacyRedirects} from './legacy-redirects.mjs';
 import {issues,checks} from './locales.mjs';
 import {editorialFor} from './editorial.mjs';
 import {relatedFor,relatedHeading,relatedNote} from './related.mjs';
@@ -86,6 +87,7 @@ await writeFile(new URL('assets/hub.js',out),"(()=>{const q=document.querySelect
 await writeFile(new URL('assets/guide-actions.js',out),"(()=>{const summary=document.querySelector('.technician-sheet'),copy=document.querySelector('#copy-summary'),print=document.querySelector('#print-guide'),status=document.querySelector('#guide-status');if(!summary)return;copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(summary.innerText+'\\n'+location.origin+location.pathname);status.textContent=copy.dataset.ok;}catch{status.textContent=copy.dataset.fail;}});print.addEventListener('click',()=>window.print());})();");
 await writeFile(new URL('assets/phase9.css',out),".matrix-controls,.guide-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-block:12px}.matrix-controls label{flex:1 1 180px}.matrix-controls select,.guide-actions button{display:block;max-width:100%;font:inherit;padding:9px;border:1px solid #bccada;border-radius:8px;background:white;color:#173b60}.technician-sheet{overflow-wrap:anywhere}.technician-sheet dt{font-weight:700}.technician-sheet dd{margin:0 0 8px}.ad-reserved{min-height:280px}.ad-reserved[hidden]{display:none!important}@media print{@page{margin:12mm}body{background:white;color:black;font-size:10pt;line-height:1.35}header,footer,main>.guide-actions,main:has(.technician-sheet)>:not(.technician-sheet){display:none!important}main.wrap{width:100%;padding:0}.technician-sheet{border:0!important;padding:0!important;margin:0!important;break-inside:avoid}.technician-sheet h2{font-size:15pt}.ad-reserved{display:none!important}}");
 if(rawClient)await writeFile(new URL('ads.txt',out),'google.com, '+rawClient.slice(3)+', DIRECT, f08c47fec0942fa0\n');
+await writeFile(new URL('_redirects',out),[...legacyRedirects].map(([from,to])=>from+' '+to+' 301').join('\n')+'\n');
 await writeFile(new URL('sitemap.xml',out),'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+all.map(url=>'<url><loc>'+url+'</loc></url>').join('')+'</urlset>');
 await writeFile(new URL('robots.txt',out),'User-agent: *\nAllow: /\nSitemap: '+origin+'/sitemap.xml\n');
 
