@@ -2404,7 +2404,7 @@ export const records=[
     "category": "dryer",
     "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
     "code": "bE",
-    "issue": "keypanel",
+    "issue": "dryerButton",
     "scope": [
       "Samsung manufacturer support guide; only models covered by the linked article.",
       "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
@@ -2420,7 +2420,7 @@ export const records=[
     "category": "dryer",
     "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
     "code": "bE2",
-    "issue": "keypanel",
+    "issue": "dryerButton",
     "scope": [
       "Samsung manufacturer support guide; only models covered by the linked article.",
       "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
@@ -2436,7 +2436,7 @@ export const records=[
     "category": "dryer",
     "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
     "code": "bC2",
-    "issue": "keypanel",
+    "issue": "dryerButton",
     "scope": [
       "Samsung manufacturer support guide; only models covered by the linked article.",
       "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
@@ -2452,7 +2452,7 @@ export const records=[
     "category": "dryer",
     "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
     "code": "6E",
-    "issue": "keypanel",
+    "issue": "dryerButton",
     "scope": [
       "Samsung manufacturer support guide; only models covered by the linked article.",
       "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
@@ -2468,7 +2468,7 @@ export const records=[
     "category": "dryer",
     "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
     "code": "6E2",
-    "issue": "keypanel",
+    "issue": "dryerButton",
     "scope": [
       "Samsung manufacturer support guide; only models covered by the linked article.",
       "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
@@ -2484,7 +2484,7 @@ export const records=[
     "category": "dryer",
     "source": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/",
     "code": "6C2",
-    "issue": "keypanel",
+    "issue": "dryerButton",
     "scope": [
       "Samsung manufacturer support guide; only models covered by the linked article.",
       "Guide fabricant Samsung ; uniquement les modèles couverts par l’article.",
@@ -4534,12 +4534,12 @@ export const records=[
     "issue": "washMotor",
     "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
     "scope": [
-      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
-      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
-      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
-      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+      "Electrolux UK integrated and freestanding dishwasher support; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes; componente por diagnosticar."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dishwasher-i50"
   },
@@ -4550,12 +4550,12 @@ export const records=[
     "issue": "washMotor",
     "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
     "scope": [
-      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
-      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
-      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
-      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+      "Electrolux UK integrated and freestanding dishwasher support; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes; componente por diagnosticar."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dishwasher-i51"
   },
@@ -4566,12 +4566,12 @@ export const records=[
     "issue": "washMotor",
     "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
     "scope": [
-      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
-      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
-      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
-      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+      "Electrolux UK integrated and freestanding dishwasher support; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes; componente por diagnosticar."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dishwasher-i52"
   },
@@ -4582,12 +4582,12 @@ export const records=[
     "issue": "washMotor",
     "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
     "scope": [
-      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
-      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
-      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
-      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+      "Electrolux UK integrated and freestanding dishwasher support; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes; componente por diagnosticar."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dishwasher-i53"
   },
@@ -4598,12 +4598,12 @@ export const records=[
     "issue": "washMotor",
     "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
     "scope": [
-      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
-      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
-      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
-      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+      "Electrolux UK integrated and freestanding dishwasher support; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes; componente por diagnosticar."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dishwasher-i54"
   },
@@ -4614,12 +4614,12 @@ export const records=[
     "issue": "washMotor",
     "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
     "scope": [
-      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
-      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
-      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
-      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+      "Electrolux UK integrated and freestanding dishwasher support; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes; componente por diagnosticar."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dishwasher-i55"
   },
@@ -4630,12 +4630,12 @@ export const records=[
     "issue": "washMotor",
     "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
     "scope": [
-      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
-      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
-      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
-      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+      "Electrolux UK integrated and freestanding dishwasher support; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes; componente por diagnosticar."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dishwasher-i56"
   },
@@ -4646,12 +4646,12 @@ export const records=[
     "issue": "washMotor",
     "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
     "scope": [
-      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
-      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
-      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
-      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+      "Electrolux UK integrated and freestanding dishwasher support; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes; componente por diagnosticar."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dishwasher-i57"
   },
@@ -4662,12 +4662,12 @@ export const records=[
     "issue": "washMotor",
     "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
     "scope": [
-      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
-      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
-      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
-      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+      "Electrolux UK integrated and freestanding dishwasher support; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes; componente por diagnosticar."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dishwasher-i58"
   },
@@ -4678,12 +4678,12 @@ export const records=[
     "issue": "washMotor",
     "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
     "scope": [
-      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
-      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
-      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
-      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+      "Electrolux UK integrated and freestanding dishwasher support; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes; componente por diagnosticar."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dishwasher-i59"
   },
@@ -4694,12 +4694,12 @@ export const records=[
     "issue": "washMotor",
     "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
     "scope": [
-      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
-      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
-      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
-      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+      "Electrolux UK integrated and freestanding dishwasher support; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes; componente por diagnosticar."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dishwasher-i5a"
   },
@@ -4710,12 +4710,12 @@ export const records=[
     "issue": "washMotor",
     "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
     "scope": [
-      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
-      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
-      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
-      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+      "Electrolux UK integrated and freestanding dishwasher support; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes; componente por diagnosticar."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dishwasher-i5b"
   },
@@ -4726,12 +4726,12 @@ export const records=[
     "issue": "washMotor",
     "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
     "scope": [
-      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
-      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
-      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
-      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+      "Electrolux UK integrated and freestanding dishwasher support; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes; componente por diagnosticar."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dishwasher-i5h"
   },
@@ -4742,12 +4742,12 @@ export const records=[
     "issue": "washMotor",
     "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
     "scope": [
-      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
-      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
-      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
-      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+      "Electrolux UK integrated and freestanding dishwasher support; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes; componente por diagnosticar."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dishwasher-i5c"
   },
@@ -4758,12 +4758,12 @@ export const records=[
     "issue": "washMotor",
     "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
     "scope": [
-      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
-      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
-      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
-      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+      "Electrolux UK integrated and freestanding dishwasher support; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes; componente por diagnosticar."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dishwasher-i5d"
   },
@@ -4774,12 +4774,12 @@ export const records=[
     "issue": "washMotor",
     "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
     "scope": [
-      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
-      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
-      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
-      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+      "Electrolux UK integrated and freestanding dishwasher support; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes; componente por diagnosticar."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dishwasher-i5e"
   },
@@ -4790,12 +4790,12 @@ export const records=[
     "issue": "washMotor",
     "source": "https://support.electrolux.co.uk/support-articles/article/dishwasher-displays-error-code-i50",
     "scope": [
-      "Electrolux UK integrated and freestanding dishwasher support, i50 family; the specific component requires diagnosis.",
-      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes, famille i50 ; composant à diagnostiquer.",
-      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة، عائلة i50؛ يلزم تشخيص القطعة.",
-      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes, familia i50; componente por diagnosticar."
+      "Electrolux UK integrated and freestanding dishwasher support; the specific component requires diagnosis.",
+      "Assistance Electrolux Royaume-Uni lave-vaisselle intégrés et autonomes ; composant à diagnostiquer.",
+      "دعم إلكترولوكس البريطاني لغسالات الصحون المدمجة والمستقلة؛ يلزم تشخيص القطعة.",
+      "Soporte Electrolux Reino Unido de lavavajillas integrados e independientes; componente por diagnosticar."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "electrolux-dishwasher-i5f"
   },
@@ -5075,7 +5075,7 @@ export const records=[
     "brand": "Siemens",
     "category": "dishwasher",
     "code": "E20",
-    "issue": "washMotor",
+    "issue": "rinseCircuit",
     "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
     "scope": [
       "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
@@ -5091,7 +5091,7 @@ export const records=[
     "brand": "Siemens",
     "category": "dishwasher",
     "code": "E21",
-    "issue": "washMotor",
+    "issue": "rinseCircuit",
     "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
     "scope": [
       "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
@@ -7611,7 +7611,7 @@ export const records=[
       "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
       "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "bosch-dishwasher-e21"
   },
@@ -7883,7 +7883,7 @@ export const records=[
       "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
       "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
     ],
-    "status": "reference-listed",
+    "verification":"needs verification", "status": "reference-listed",
     "reviewed": "2026-12-10",
     "slug": "bosch-dishwasher-e6002"
   },

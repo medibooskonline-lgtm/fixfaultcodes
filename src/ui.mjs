@@ -49,3 +49,34 @@ export const legal=[
 ['For corrections, include the brand, model, code, country and official documentation link. Do not send personal data or attempt dangerous repairs while waiting for a reply.','Pour signaler une correction, indiquez marque, modèle, code, pays et lien officiel. N’envoyez pas de données personnelles et ne tentez pas de réparation dangereuse en attendant.','للتصحيح أرسل العلامة والطراز والرمز والبلد ورابط الدليل الرسمي. لا ترسل بيانات شخصية ولا تحاول إصلاحاً خطيراً أثناء انتظار الرد.','Para correcciones, indica marca, modelo, código, país y enlace oficial. No envíes datos personales ni intentes reparaciones peligrosas mientras esperas.'],
 ['Appliance faults can involve electric shock, fire, hot water, gas and pressurized refrigerant. This site is not a repair certification or substitute for professional diagnosis. Never bypass a safety device. Stop use when a hazardous fault is suspected.','Les pannes peuvent entraîner électrocution, incendie, eau chaude, gaz et réfrigérant sous pression. Ce site ne remplace ni une qualification ni un diagnostic professionnel. Ne contournez jamais une protection. Arrêtez l’appareil en cas de danger.','قد تتضمن الأعطال صعقاً كهربائياً أو حريقاً أو ماء ساخناً أو غازاً أو وسيط تبريد مضغوطاً. لا يحل الموقع محل التأهيل أو التشخيص الفني. لا تتجاوز أجهزة الحماية. أوقف الاستخدام عند الاشتباه بالخطر.','Las averías pueden implicar descarga eléctrica, incendio, agua caliente, gas y refrigerante a presión. Este sitio no sustituye una certificación ni diagnóstico profesional. Nunca anules protecciones. Detén el uso si sospechas peligro.']
 ];
+
+export const appliance = {
+ washer:['washing machine','lave-linge','غسالة ملابس','lavadora'],
+ dryer:['dryer','sèche-linge','مجفف ملابس','secadora'],
+ dishwasher:['dishwasher','lave-vaisselle','غسالة صحون','lavavajillas'],
+ fridge:['refrigerator','réfrigérateur','ثلاجة','frigorífico'],
+ ac:['air conditioner','climatiseur','مكيف هواء','aire acondicionado'],
+ oven:['oven','four','فرن','horno']
+};
+export const blueprint = {
+ warning:['Gas, electricity and refrigerant are hazardous. Never open panels or lines. Call a qualified technician.','Gaz, électricité et fluide frigorigène sont dangereux. N’ouvrez aucun panneau ni circuit. Faites appel à un professionnel qualifié.','احذر مخاطر الغاز والكهرباء وغاز التبريد. لا تفتح الأغطية أو الأنابيب واستعن بفني مؤهل.','Peligro por gas, electricidad y refrigerante. No abras paneles ni conductos. Llama a un técnico cualificado.'],
+ language:['Language','Langue','اللغة','Idioma'],
+ theme:['Dark mode','Mode sombre','الوضع الداكن','Modo oscuro'],
+ sheet:['Sheet','Planche','لوحة','Lámina'],
+ reference:['Appliance reference','Guide des appareils','دليل الأجهزة المنزلية','Guía de electrodomésticos'],
+ lookup:['Code finder','Recherche de code','البحث عن رمز','Buscador de códigos'],
+ brand:['Brand','Marque','العلامة التجارية','Marca'],
+ type:['Appliance','Appareil','نوع الجهاز','Aparato'],
+ search:['Code or symptom','Code ou symptôme','الرمز أو العَرَض','Código o síntoma'],
+ example:['e.g. 5E or water','Ex. 5E ou eau','مثال 5E أو ماء','Ej. 5E o agua'],
+ showing:['Showing # of %','Affichage de # sur %','عرض # من أصل %','Se muestran # de %'],
+ code:['Code','Code','الرمز','Código'],
+ notes:['General notes','Conseils pratiques','إرشادات الاستخدام','Notas generales'],
+ how:['Match the brand and appliance, then enter the full display code. Compare the result with the manual for your model.','Sélectionnez la marque et l’appareil, puis saisissez le code complet. Comparez le résultat à la notice de votre modèle.','اختر العلامة التجارية ونوع الجهاز، ثم أدخل الرمز كاملًا وقارن النتيجة بدليل طرازك.','Elige la marca y el aparato e introduce el código completo. Compara el resultado con el manual de tu modelo.'],
+ decide:['Compare the repair estimate with the cost of a replacement and the age of the appliance.','Comparez le devis de réparation au prix du neuf en tenant compte de l’âge de l’appareil.','قارن تكلفة الإصلاح بسعر جهاز جديد وخذ عمر الجهاز في الحسبان.','Compara el presupuesto de reparación con el precio de un aparato nuevo y ten en cuenta su antigüedad.'],
+ sources:['Sources and last review','Sources et dernière révision','المصادر وآخر مراجعة','Fuentes y última revisión'],
+ policy:['Editorial policy','Politique éditoriale','سياسة التحرير','Política editorial'],
+ method:['We list manufacturer references and the date recorded for each entry. A shared code may cover several faults. Confirm the exact model and region with the manufacturer. Report corrections with the model and manual page.','Chaque fiche indique sa source fabricant et la date de révision enregistrée. Un code peut couvrir plusieurs pannes. Vérifiez le modèle et la région auprès du fabricant. Pour une correction, précisez le modèle et la page de la notice.','نذكر مرجع الشركة المصنّعة وتاريخ المراجعة المسجّل لكل رمز. قد يشير الرمز الواحد إلى أعطال مختلفة. تأكد من الطراز والمنطقة لدى الشركة، وأرفق رقم الطراز وصفحة الدليل عند إرسال تصحيح.','Cada ficha incluye la fuente del fabricante y la fecha de revisión registrada. Un código puede abarcar varios fallos. Confirma el modelo y la región con el fabricante. Para solicitar correcciones, indica el modelo y la página del manual.'],
+ verify:['Needs verification for this model','À vérifier pour ce modèle','يلزم التحقق من المعنى لهذا الطراز','Requiere verificación para este modelo'],
+ lost:['Page not found','Page introuvable','الصفحة غير موجودة','Página no encontrada']
+};

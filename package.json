@@ -8,7 +8,8 @@
   "scripts": {
     "build": "node src/build.mjs",
     "test": "node --test tests/*.test.mjs",
-    "test:e2e": "node tests/browser-e2e.mjs"
+    "test:e2e": "node tests/browser-e2e.mjs",
+    "audit:catalog": "node scripts/audit.mjs"
   },
   "devDependencies": {
     "playwright": "1.56.1"
