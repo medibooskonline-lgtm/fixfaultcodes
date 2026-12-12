@@ -21,3 +21,11 @@ byIssue.set('frozenWater',byIssue.get('fillDrain')||byIssue.get('fill'));byIssue
 for(const [key,base] of Object.entries({"sprayPosition":"diverter","steamFault":"heat","gasSupply":"control","lowWater":"fill","humidifierFault":"control","capacitySetting":"control","dischargeAirSensor":"sensor","humiditySensor":"sensor","reversingValve":"refrigerant","wetAlarm":"refrigerant","sensorWiring":"sensor","addressSetting":"control"})){if(!byIssue.has(base))throw Error('Missing profile '+base);byIssue.set(key,byIssue.get(base));}
 
 byIssue.set('dischargePipeSensor',byIssue.get('sensor'));
+byIssue.set('dryerButton',byIssue.get('keypanel'));
+
+const circulation = [
+ ['Note the cycle stage when the code appeared and whether washing or rinsing stopped. Do not restart to reproduce it.','Notez à quelle étape le code est apparu et si le lavage ou le rinçage s’est interrompu. Ne relancez pas le programme pour reproduire le défaut.','دوّن مرحلة ظهور الرمز وما إذا كان الغسل أو الشطف قد توقف. لا تعاود التشغيل لتكرار العطل.','Anota la fase en que apareció el código y si se interrumpió el lavado o el aclarado. No reinicies el programa para reproducir el fallo.'],
+ ['The code concerns water circulation during the cycle. The exact cause depends on the model','Le code concerne la circulation de l’eau pendant le cycle. La cause exacte dépend du modèle','يتعلق الرمز بدوران الماء أثناء الدورة ويختلف السبب الدقيق حسب الطراز','El código se refiere a la circulación de agua durante el ciclo. La causa exacta depende del modelo'],
+ ['Ask a technician to identify the affected part of the circulation system before requesting a quote','Demandez à un professionnel de localiser la panne du circuit de circulation avant de solliciter un devis','اطلب من الفني تحديد موضع الخلل في دورة الماء قبل طلب تقدير التكلفة','Pide a un técnico que localice el fallo en el circuito de agua antes de solicitar un presupuesto']
+];
+for(const key of ['washMotor','rinseCircuit'])byIssue.set(key,circulation);

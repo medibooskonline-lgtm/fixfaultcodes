@@ -1,1 +1,68 @@
-(()=>{const brand=document.querySelector('#finder-brand'),category=document.querySelector('#finder-category'),code=document.querySelector('#finder-code');if(!brand||!category||!code)return;const cards=[...document.querySelectorAll('.code-card[data-published="1"]')].map(c=>({brand:c.dataset.brand,category:c.dataset.category,code:c.dataset.code,meaning:c.dataset.meaning,href:c.querySelector('h2 a').getAttribute('href')}));const options=[...category.options].filter(o=>o.value).map(o=>({value:o.value,text:o.text}));function clear(select,text){select.replaceChildren(new Option(text,''));select.disabled=true;}function updateBrand(){clear(category,brand.value?category.dataset.choice:category.dataset.empty);clear(code,code.dataset.empty);if(!brand.value)return;const available=new Set(cards.filter(c=>c.brand===brand.value).map(c=>c.category));for(const o of options)if(available.has(o.value))category.add(new Option(o.text,o.value));category.disabled=!available.size;}function updateCategory(){clear(code,category.value?code.dataset.choice:code.dataset.empty);if(!category.value)return;for(const c of cards.filter(c=>c.brand===brand.value&&c.category===category.value).sort((a,b)=>a.code.localeCompare(b.code,undefined,{numeric:true})))code.add(new Option(c.code+' — '+c.meaning,c.href));code.disabled=code.options.length===1;}brand.addEventListener('change',updateBrand);category.addEventListener('change',updateCategory);code.addEventListener('change',()=>{if(cards.some(c=>c.href===code.value&&c.brand===brand.value&&c.category===category.value))location.assign(code.value);});updateBrand();})();
+(() => {
+  const brand = document.querySelector('#finder-brand'),
+    type = document.querySelector('#finder-category'),
+    query = document.querySelector('#search');
+  const table = document.querySelector('#results'),
+    count = document.querySelector('#count');
+  const norm = (value) =>
+    value
+      .normalize('NFKD')
+      .toLowerCase()
+      .replace(/[\p{M}\s:.-]/gu, '');
+  const rows = window.faultIndex.map((r) => ({
+    ...r,
+    terms: norm([r.label, r.meaning, r.category, r.group, r.symptom].join(' ')),
+  }));
+  function add(parent, tag, text) {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    parent.append(node);
+    return node;
+  }
+  function render() {
+    const q = norm(query.value);
+    const scope = rows.filter(
+      (r) =>
+        (!brand.value || brand.value === r.brand) &&
+        (!type.value || type.value === r.category),
+    );
+    const exact = scope.filter((r) =>
+      [r.code, r.brand + r.code].some((v) => norm(v) === q),
+    );
+    const parts = query.value.trim().split(/\s+/).map(norm);
+    const matches = exact.length
+      ? exact
+      : scope.filter(
+          (r) =>
+            parts.every((part) => r.terms.includes(part)) ||
+            norm(r.brand + r.code).includes(q),
+        );
+    const list = table.tBodies[0];
+    list.replaceChildren();
+    for (const r of matches.slice(0, 8)) {
+      const tr = add(list, 'tr'),
+        cell = add(tr, 'th'),
+        a = add(cell, 'a');
+      cell.scope = 'row';
+      a.href = r.href;
+      add(a, 'bdi', r.code).dir = 'ltr';
+      add(a, 'span', r.identity);
+      add(tr, 'td', r.meaning);
+    }
+    count.replaceChildren();
+    for (const part of count.dataset.format.split(/([#%])/)) {
+      if (part === '#' || part === '%')
+        add(
+          count,
+          'bdi',
+          String(part === '#' ? list.rows.length : matches.length),
+        ).dir = 'ltr';
+      else count.append(part);
+    }
+    table.hidden = !matches.length;
+    document.querySelector('#empty').hidden = !!matches.length;
+  }
+  for (const input of [brand, type, query])
+    input.addEventListener('input', render);
+  render();
+})();
