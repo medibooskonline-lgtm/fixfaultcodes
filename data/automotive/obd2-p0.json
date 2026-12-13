@@ -1,0 +1,117 @@
+[
+  {
+    "brand": "OBD-II",
+    "category": "engine",
+    "code": "P0300",
+    "slug": "obd-ii-engine-p0300",
+    "issue": "wave1-obd-ii-engine-p0300",
+    "meaning": [
+      "Random or multiple cylinder misfire",
+      "Ratés de combustion aléatoires ou multiples",
+      "اختلال احتراق عشوائي أو متعدد الأسطوانات",
+      "Fallos de combustión aleatorios o múltiples"
+    ],
+    "scope": [
+      "Generic powertrain DTC; confirm engine configuration and manufacturer diagnostic information.",
+      "DTC générique moteur ; confirmer la configuration et la documentation constructeur.",
+      "رمز عام للمحرك؛ تحقق من تكوين المحرك ودليل الشركة.",
+      "DTC genérico del motor; confirma configuración y documentación del fabricante."
+    ],
+    "source": "https://www.nhtsa.gov/",
+    "status": "review-pending",
+    "reviewed": "2026-12-13",
+    "wave1": true
+  },
+  {
+    "brand": "OBD-II",
+    "category": "engine",
+    "code": "P0301",
+    "slug": "obd-ii-engine-p0301",
+    "issue": "wave1-obd-ii-engine-p0301",
+    "meaning": [
+      "Cylinder 1 misfire",
+      "Ratés de combustion du cylindre 1",
+      "اختلال احتراق الأسطوانة 1",
+      "Fallo de combustión del cilindro 1"
+    ],
+    "scope": [
+      "Generic powertrain DTC; confirm engine configuration and manufacturer diagnostic information.",
+      "DTC générique moteur ; confirmer la configuration et la documentation constructeur.",
+      "رمز عام للمحرك؛ تحقق من تكوين المحرك ودليل الشركة.",
+      "DTC genérico del motor; confirma configuración y documentación del fabricante."
+    ],
+    "source": "https://www.nhtsa.gov/",
+    "status": "review-pending",
+    "reviewed": "2026-12-13",
+    "wave1": true
+  },
+  {
+    "brand": "OBD-II",
+    "category": "engine",
+    "code": "P0302",
+    "slug": "obd-ii-engine-p0302",
+    "issue": "wave1-obd-ii-engine-p0302",
+    "meaning": [
+      "Cylinder 2 misfire",
+      "Ratés de combustion du cylindre 2",
+      "اختلال احتراق الأسطوانة 2",
+      "Fallo de combustión del cilindro 2"
+    ],
+    "scope": [
+      "Generic powertrain DTC; confirm engine configuration and manufacturer diagnostic information.",
+      "DTC générique moteur ; confirmer la configuration et la documentation constructeur.",
+      "رمز عام للمحرك؛ تحقق من تكوين المحرك ودليل الشركة.",
+      "DTC genérico del motor; confirma configuración y documentación del fabricante."
+    ],
+    "source": "https://www.nhtsa.gov/",
+    "status": "review-pending",
+    "reviewed": "2026-12-13",
+    "wave1": true
+  },
+  {
+    "brand": "OBD-II",
+    "category": "engine",
+    "code": "P0303",
+    "slug": "obd-ii-engine-p0303",
+    "issue": "wave1-obd-ii-engine-p0303",
+    "meaning": [
+      "Cylinder 3 misfire",
+      "Ratés de combustion du cylindre 3",
+      "اختلال احتراق الأسطوانة 3",
+      "Fallo de combustión del cilindro 3"
+    ],
+    "scope": [
+      "Generic powertrain DTC; confirm engine configuration and manufacturer diagnostic information.",
+      "DTC générique moteur ; confirmer la configuration et la documentation constructeur.",
+      "رمز عام للمحرك؛ تحقق من تكوين المحرك ودليل الشركة.",
+      "DTC genérico del motor; confirma configuración y documentación del fabricante."
+    ],
+    "source": "https://www.nhtsa.gov/",
+    "status": "review-pending",
+    "reviewed": "2026-12-13",
+    "wave1": true
+  },
+  {
+    "brand": "OBD-II",
+    "category": "engine",
+    "code": "P0304",
+    "slug": "obd-ii-engine-p0304",
+    "issue": "wave1-obd-ii-engine-p0304",
+    "meaning": [
+      "Cylinder 4 misfire",
+      "Ratés de combustion du cylindre 4",
+      "اختلال احتراق الأسطوانة 4",
+      "Fallo de combustión del cilindro 4"
+    ],
+    "scope": [
+      "Generic powertrain DTC; confirm engine configuration and manufacturer diagnostic information.",
+      "DTC générique moteur ; confirmer la configuration et la documentation constructeur.",
+      "رمز عام للمحرك؛ تحقق من تكوين المحرك ودليل الشركة.",
+      "DTC genérico del motor; confirma configuración y documentación del fabricante."
+    ],
+    "source": "https://www.nhtsa.gov/",
+    "status": "review-pending",
+    "reviewed": "2026-12-13",
+    "wave1": true
+  }
+]
