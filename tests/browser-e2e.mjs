@@ -34,9 +34,9 @@ try {
     await page.goto(base + '/');
     await page.waitForSelector('#results tbody tr');
     assert.equal(await page.locator('#results tbody tr').count(), 8);
-    assert.equal(await page.locator('#count').innerText(), 'Showing 8 of 654');
+    assert.equal(await page.locator('#count').innerText(), 'Showing 8 of 669');
     await page.locator('#search').fill('Samsung 5E');
-    assert.equal(await page.locator('#results tbody tr').count(), 2);
+    assert.equal(await page.locator('#results tbody tr').count(), 3);
     for (const type of ['washing machine', 'refrigerator'])
       assert.ok(
         await page.getByText('Samsung ' + type, { exact: true }).isVisible(),
@@ -220,9 +220,32 @@ try {
         ),
       );
       await page.goto(base + '/' + prefix + 'sitemap/');
-      assert.equal(await page.locator('.sitemap-codes a').count(), 654);
+      assert.equal(await page.locator('.sitemap-codes a').count(), 669);
       await page.goto(base + '/' + prefix + 'brands/aeg/');
       assert.ok(await page.locator('.led-reference').isVisible());
+    }
+    for (const prefix of ['', 'fr/', 'ar/', 'es/']) {
+      await page.goto(base + '/' + prefix);
+      await page.locator('#finder-brand').selectOption('Samsung');
+      await page.locator('#finder-category').selectOption('washer');
+      for (const code of ['5E','SE','5C','SC','nd','1 5C','١-٥C','۵E']) {
+        await page.locator('#search').fill(code);
+        assert.ok(await page.locator('#results a[href$="/codes/samsung-washer-5e/"]').isVisible(), code);
+      }
+      await page.goto(base + '/' + prefix + 'codes/samsung-washer-5e/');
+      assert.equal(await page.locator('.alias-pills bdi[dir=ltr]').count(),5);
+      await page.locator('[name=fix-feedback][value=yes]').check();
+      assert.ok(await page.locator('[data-feedback-status]').textContent());
+      for (const slug of ['gree-ac-f1','vaillant-boiler-f22','obd-ii-engine-p0300']) {
+        await page.goto(base + '/' + prefix + 'codes/' + slug + '/');
+        assert.ok(await page.locator('.related-codes a').count() >= 3);
+        await page.locator('[name=diag-1][value=yes]').check();
+        const result=page.locator('[data-diagnostic-result]');
+        assert.equal(await result.textContent(),await result.getAttribute('data-stop'));
+        await page.evaluate(()=>{window.print=()=>{window.printed=true;};});
+        await page.locator('[data-print-summary]').click();
+        assert.ok(await page.evaluate(()=>window.printed));
+      }
     }
     await page.close();
     console.log(width + 'px passed');
