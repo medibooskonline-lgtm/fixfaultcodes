@@ -9,10 +9,11 @@
       .normalize('NFKD')
       .toLowerCase()
       .replace(/[\p{M}\s:.-]/gu, '');
-  const rows = window.faultIndex.map((r) => ({
+  const prepare = data => data.map((r) => ({
     ...r,
-    terms: norm([r.label, r.meaning, r.category, r.group, r.symptom].join(' ')),
+    terms: norm([r.label, r.meaning, r.category, r.group, r.symptom, r.sector, r.sectorLabel, r.brand].join(' ')),
   }));
+  let rows=prepare(window.faultIndex||[]);
   function add(parent, tag, text) {
     const node = document.createElement(tag);
     if (text) node.textContent = text;
@@ -65,4 +66,5 @@
   for (const input of [brand, type, query])
     input.addEventListener('input', render);
   render();
+  fetch('/search-index.json',{credentials:'same-origin'}).then(r=>{if(!r.ok)throw Error('index');return r.json();}).then(data=>{if(!Array.isArray(data))throw Error('index');rows=prepare(data.filter(r=>r.lang===document.documentElement.lang));render();}).catch(()=>{/* retain embedded localized fallback */});
 })();
