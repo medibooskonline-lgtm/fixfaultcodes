@@ -8,10 +8,11 @@
     value
       .normalize('NFKD')
       .toLowerCase()
-      .replace(/[\p{M}\s:.-]/gu, '');
+      .replace(/[٠-٩۰-۹]/g, d => String(d.charCodeAt(0) - (d.charCodeAt(0) >= 0x6f0 ? 0x6f0 : 0x660)))
+      .replace(/[\p{M}\s:./_\-]/gu, '');
   const rows = window.faultIndex.map((r) => ({
     ...r,
-    terms: norm([r.label, r.meaning, r.category, r.group, r.symptom].join(' ')),
+    terms: norm([r.label, r.meaning, r.category, r.group, r.symptom, ...(r.aliases || [])].join(' ')),
   }));
   function add(parent, tag, text) {
     const node = document.createElement(tag);
@@ -27,9 +28,10 @@
         (!type.value || type.value === r.category),
     );
     const exact = scope.filter((r) =>
-      [r.code, r.brand + r.code].some((v) => norm(v) === q),
+      [r.code, ...(r.aliases || [])].flatMap(v => [v, r.brand + v]).some((v) => norm(v) === q),
     );
     const parts = query.value.trim().split(/\s+/).map(norm);
+    exact.sort((a,b)=>Number(norm(b.code)===q || norm(b.brand+b.code)===q)-Number(norm(a.code)===q || norm(a.brand+a.code)===q));
     const matches = exact.length
       ? exact
       : scope.filter(
@@ -47,6 +49,7 @@
       a.href = r.href;
       add(a, 'bdi', r.code).dir = 'ltr';
       add(a, 'span', r.identity);
+      if (q && norm(r.code)!==q) { const alias=(r.aliases||[]).find(v=>[norm(v),norm(r.brand+v)].includes(q)); if(alias) add(a,'bdi',alias).dir='ltr'; }
       add(tr, 'td', r.meaning);
     }
     count.replaceChildren();
