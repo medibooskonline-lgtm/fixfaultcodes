@@ -37,10 +37,9 @@ try {
     assert.equal(await page.locator('#count').innerText(), 'Showing 8 of 669');
     await page.locator('#search').fill('Samsung 5E');
     assert.equal(await page.locator('#results tbody tr').count(), 3);
-    for (const type of ['washing machine', 'refrigerator'])
-      assert.ok(
-        await page.getByText('Samsung ' + type, { exact: true }).isVisible(),
-      );
+    for (const slug of ['samsung-washer-5e','samsung-washer-5c'])
+      assert.ok(await page.locator('#results a[href="/codes/'+slug+'/"]').isVisible(),slug);
+    assert.ok(await page.locator('#results tbody tr').filter({has:page.getByText('Samsung refrigerator',{exact:true})}).isVisible());
     await page.locator('#search').fill('Samsung 4E');
     assert.equal(await page.locator('#results tbody tr').count(), 1);
     await page.locator('#search').fill('LG OE');
