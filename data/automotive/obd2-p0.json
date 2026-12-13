@@ -17,10 +17,24 @@
       "رمز عام للمحرك؛ تحقق من تكوين المحرك ودليل الشركة.",
       "DTC genérico del motor; confirma configuración y documentación del fabricante."
     ],
-    "source": "https://www.nhtsa.gov/",
-    "status": "review-pending",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf",
+    "status": "reference-listed",
     "reviewed": "2026-12-13",
-    "wave1": true
+    "wave1": true,
+    "references": [
+      {
+        "title": "SAE J2012 diagnostic trouble code definitions",
+        "url": "https://saemobilus.sae.org/standards/j2012_202509-diagnostic-trouble-code-definitions"
+      },
+      {
+        "title": "ISO 15031-6:2015",
+        "url": "https://www.iso.org/standard/66369.html"
+      },
+      {
+        "title": "GM bulletin 16-NA-383 (model-specific example, hosted by NHTSA)",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf"
+      }
+    ]
   },
   {
     "brand": "OBD-II",
@@ -40,10 +54,24 @@
       "رمز عام للمحرك؛ تحقق من تكوين المحرك ودليل الشركة.",
       "DTC genérico del motor; confirma configuración y documentación del fabricante."
     ],
-    "source": "https://www.nhtsa.gov/",
-    "status": "review-pending",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf",
+    "status": "reference-listed",
     "reviewed": "2026-12-13",
-    "wave1": true
+    "wave1": true,
+    "references": [
+      {
+        "title": "SAE J2012 diagnostic trouble code definitions",
+        "url": "https://saemobilus.sae.org/standards/j2012_202509-diagnostic-trouble-code-definitions"
+      },
+      {
+        "title": "ISO 15031-6:2015",
+        "url": "https://www.iso.org/standard/66369.html"
+      },
+      {
+        "title": "GM bulletin 16-NA-383 (model-specific example, hosted by NHTSA)",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf"
+      }
+    ]
   },
   {
     "brand": "OBD-II",
@@ -63,10 +91,24 @@
       "رمز عام للمحرك؛ تحقق من تكوين المحرك ودليل الشركة.",
       "DTC genérico del motor; confirma configuración y documentación del fabricante."
     ],
-    "source": "https://www.nhtsa.gov/",
-    "status": "review-pending",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf",
+    "status": "reference-listed",
     "reviewed": "2026-12-13",
-    "wave1": true
+    "wave1": true,
+    "references": [
+      {
+        "title": "SAE J2012 diagnostic trouble code definitions",
+        "url": "https://saemobilus.sae.org/standards/j2012_202509-diagnostic-trouble-code-definitions"
+      },
+      {
+        "title": "ISO 15031-6:2015",
+        "url": "https://www.iso.org/standard/66369.html"
+      },
+      {
+        "title": "GM bulletin 16-NA-383 (model-specific example, hosted by NHTSA)",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf"
+      }
+    ]
   },
   {
     "brand": "OBD-II",
@@ -86,10 +128,24 @@
       "رمز عام للمحرك؛ تحقق من تكوين المحرك ودليل الشركة.",
       "DTC genérico del motor; confirma configuración y documentación del fabricante."
     ],
-    "source": "https://www.nhtsa.gov/",
-    "status": "review-pending",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf",
+    "status": "reference-listed",
     "reviewed": "2026-12-13",
-    "wave1": true
+    "wave1": true,
+    "references": [
+      {
+        "title": "SAE J2012 diagnostic trouble code definitions",
+        "url": "https://saemobilus.sae.org/standards/j2012_202509-diagnostic-trouble-code-definitions"
+      },
+      {
+        "title": "ISO 15031-6:2015",
+        "url": "https://www.iso.org/standard/66369.html"
+      },
+      {
+        "title": "GM bulletin 16-NA-383 (model-specific example, hosted by NHTSA)",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf"
+      }
+    ]
   },
   {
     "brand": "OBD-II",
@@ -109,9 +165,23 @@
       "رمز عام للمحرك؛ تحقق من تكوين المحرك ودليل الشركة.",
       "DTC genérico del motor; confirma configuración y documentación del fabricante."
     ],
-    "source": "https://www.nhtsa.gov/",
-    "status": "review-pending",
+    "source": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf",
+    "status": "reference-listed",
     "reviewed": "2026-12-13",
-    "wave1": true
+    "wave1": true,
+    "references": [
+      {
+        "title": "SAE J2012 diagnostic trouble code definitions",
+        "url": "https://saemobilus.sae.org/standards/j2012_202509-diagnostic-trouble-code-definitions"
+      },
+      {
+        "title": "ISO 15031-6:2015",
+        "url": "https://www.iso.org/standard/66369.html"
+      },
+      {
+        "title": "GM bulletin 16-NA-383 (model-specific example, hosted by NHTSA)",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf"
+      }
+    ]
   }
 ]
