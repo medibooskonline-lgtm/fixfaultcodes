@@ -1,0 +1,626 @@
+[
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EH00",
+    "issue": "control",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-eh00"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EH0A",
+    "issue": "control",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-eh0a"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EH02",
+    "issue": "zeroCross",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-eh02"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EH03",
+    "issue": "fan",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-eh03"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EC51",
+    "issue": "control",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-ec51"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EC52",
+    "issue": "coilThermistor",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-ec52"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EC53",
+    "issue": "roomThermistor",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-ec53"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EC54",
+    "issue": "sensor",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-ec54"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EC56",
+    "issue": "coilThermistor",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-ec56"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EH60",
+    "issue": "roomThermistor",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-eh60"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EH61",
+    "issue": "coilThermistor",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-eh61"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EC07",
+    "issue": "fan",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-ec07"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EH0b",
+    "issue": "communication",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-eh0b"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EL01",
+    "issue": "communication",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-el01"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "EL0C",
+    "issue": "refrigerant",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-el0c"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "PC00",
+    "issue": "inverterFault",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-pc00"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "PC40",
+    "issue": "communication",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-pc40"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "PC04",
+    "issue": "compressor",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-pc04"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "PC10",
+    "issue": "voltageLow",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-pc10"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "PC11",
+    "issue": "voltageHigh",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-pc11"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "PC42",
+    "issue": "compressor",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-pc42"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "source": "https://www.midea.com/content/dam/midea-aem/th/air-conditioners/residential-air-conditioner/inverter-ac/msepb-09crfn8-qd3w/SM_EP%28GA%29_R32_3D%20INV_SG_NA_H_200429_7.pdf#page=132",
+    "code": "PC49",
+    "issue": "compressorCurrent",
+    "scope": [
+      "Midea R32 inverter service manual SM_EP(GA), troubleshooting tables; match indoor and outdoor model and table before applying.",
+      "Notice Midea R32 SM_EP(GA), tableaux de dépannage ; vérifier modèles intérieur/extérieur et tableau.",
+      "دليل خدمة ميديا R32 SM_EP(GA)، جداول الأعطال؛ طابق طراز الوحدتين والجدول.",
+      "Manual Midea R32 SM_EP(GA), tablas de fallos; verifica modelos interior/exterior y tabla."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-pc49"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "E0",
+    "issue": "indoorMemory",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-e0"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "E1",
+    "issue": "communication",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-e1"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "E3",
+    "issue": "indoorFan",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-e3"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "E4",
+    "issue": "roomThermistor",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-e4"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "E5",
+    "issue": "coilThermistor",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-e5"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "EC",
+    "issue": "refrigerant",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-ec"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "F0",
+    "issue": "currentProtection",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-f0"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "F1",
+    "issue": "outdoorTempSensor",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-f1"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "F2",
+    "issue": "condenserTempSensor",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-f2"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "F3",
+    "issue": "exhaustTempSensor",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-f3"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "F4",
+    "issue": "outdoorMemory",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-f4"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "P0",
+    "issue": "inverterModule",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-p0"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "P1",
+    "issue": "voltage",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-p1"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "P2",
+    "issue": "inverterHot",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-p2"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "P3",
+    "issue": "outdoorCold",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-p3"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "P4",
+    "issue": "compressorPosition",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-p4"
+  },
+  {
+    "brand": "Midea",
+    "category": "ac",
+    "code": "P7",
+    "issue": "igbtSensor",
+    "source": "https://www.midea.com/content/dam/midea-aem/ph/product-manuals/air-conditioners/window-type/window-type-inverter/Midea_RAC_Window_Type_Inverter.pdf#page=7",
+    "scope": [
+      "Midea Philippines window-type inverter owner manual, Failure Indicator Display, PDF page 7; not a split-system code table",
+      "Notice Midea Philippines, climatiseur de fenêtre inverter, tableau des défauts p. 7 du PDF ; ne pas appliquer aux splits.",
+      "دليل ميديا الفلبين لمكيف النافذة العاكس، جدول الأعطال صفحة 7 من PDF؛ لا ينطبق تلقائياً على السبليت.",
+      "Manual Midea Filipinas de ventana inverter, tabla de fallos pág. 7 del PDF; no aplicar a equipos split."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "midea-ac-p7"
+  }
+]

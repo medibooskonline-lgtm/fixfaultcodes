@@ -1,0 +1,210 @@
+[
+  {
+    "brand": "Haier",
+    "category": "ac",
+    "code": "E7",
+    "issue": "communication",
+    "source": "https://www.haier.com/in/service-support/self-service/20160120_102612.shtml",
+    "scope": [
+      "Haier India indoor-display AC series; qualified service only; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-ac-e7"
+  },
+  {
+    "brand": "Haier",
+    "category": "ac",
+    "code": "E1",
+    "issue": "roomThermistor",
+    "source": "https://www.haier.com/in/service-support/self-service/20160120_102612.shtml",
+    "scope": [
+      "Haier India indoor-display AC series; qualified service only; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-ac-e1"
+  },
+  {
+    "brand": "Haier",
+    "category": "ac",
+    "code": "E2",
+    "issue": "coilThermistor",
+    "source": "https://www.haier.com/in/service-support/self-service/20160120_102612.shtml",
+    "scope": [
+      "Haier India indoor-display AC series; qualified service only; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-ac-e2"
+  },
+  {
+    "brand": "Haier",
+    "category": "ac",
+    "code": "E5",
+    "issue": "freezeProtection",
+    "source": "https://www.haier.com/in/service-support/self-service/20160120_102612.shtml",
+    "scope": [
+      "Haier India indoor-display AC series; qualified service only; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-ac-e5"
+  },
+  {
+    "brand": "Haier",
+    "category": "ac",
+    "code": "E14",
+    "issue": "indoorFan",
+    "source": "https://www.haier.com/in/service-support/self-service/20160120_102612.shtml",
+    "scope": [
+      "Haier India indoor-display AC series; qualified service only; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-ac-e14"
+  },
+  {
+    "brand": "Haier",
+    "category": "ac",
+    "code": "F6",
+    "issue": "outdoorTempSensor",
+    "source": "https://www.haier.com/in/service-support/self-service/20160120_102612.shtml",
+    "scope": [
+      "Haier India indoor-display AC series; qualified service only; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-ac-f6"
+  },
+  {
+    "brand": "Haier",
+    "category": "ac",
+    "code": "F8",
+    "issue": "fan",
+    "source": "https://www.haier.com/in/service-support/self-service/20160120_102612.shtml",
+    "scope": [
+      "Haier India indoor-display AC series; qualified service only; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-ac-f8"
+  },
+  {
+    "brand": "Haier",
+    "category": "ac",
+    "code": "F13",
+    "issue": "refrigerant",
+    "source": "https://www.haier.com/in/service-support/self-service/20160120_102612.shtml",
+    "scope": [
+      "Haier India indoor-display AC series; qualified service only; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-ac-f13"
+  },
+  {
+    "brand": "Haier",
+    "category": "ac",
+    "code": "F19",
+    "issue": "voltage",
+    "source": "https://www.haier.com/in/service-support/self-service/20160120_102612.shtml",
+    "scope": [
+      "Haier India indoor-display AC series; qualified service only; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-ac-f19"
+  },
+  {
+    "brand": "Haier",
+    "category": "ac",
+    "code": "F20",
+    "issue": "pressureHigh",
+    "source": "https://www.haier.com/in/service-support/self-service/20160120_102612.shtml",
+    "scope": [
+      "Haier India indoor-display AC series; qualified service only; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-ac-f20"
+  },
+  {
+    "brand": "Haier",
+    "category": "ac",
+    "code": "F21",
+    "issue": "coilThermistor",
+    "source": "https://www.haier.com/in/service-support/self-service/20160120_102612.shtml",
+    "scope": [
+      "Haier India indoor-display AC series; qualified service only; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-ac-f21"
+  },
+  {
+    "brand": "Haier",
+    "category": "ac",
+    "code": "F25",
+    "issue": "dischargePipeSensor",
+    "source": "https://www.haier.com/in/service-support/self-service/20160120_102612.shtml",
+    "scope": [
+      "Haier India indoor-display AC series; qualified service only; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-ac-f25"
+  },
+  {
+    "brand": "Haier",
+    "category": "ac",
+    "code": "F28",
+    "issue": "compressorPosition",
+    "source": "https://www.haier.com/in/service-support/self-service/20160120_102612.shtml",
+    "scope": [
+      "Haier India indoor-display AC series; qualified service only; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-ac-f28"
+  }
+]

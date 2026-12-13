@@ -1,0 +1,514 @@
+[
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F21",
+    "issue": "drain",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F21_-_Front_Load_Washer",
+    "scope": [
+      "Whirlpool front-load washer family; verify model manual.",
+      "Famille Whirlpool à chargement frontal ; vérifier la notice.",
+      "غسالات ويرلبول ذات التحميل الأمامي؛ راجع الدليل.",
+      "Familia Whirlpool de carga frontal; consulta el manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f21"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F20",
+    "issue": "fill",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F20_-_Front_Load_Washer",
+    "scope": [
+      "Whirlpool front-load washer family; verify model manual.",
+      "Famille Whirlpool à chargement frontal ; vérifier la notice.",
+      "غسالات ويرلبول ذات التحميل الأمامي؛ راجع الدليل.",
+      "Familia Whirlpool de carga frontal; consulta el manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f20"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F5 E2",
+    "issue": "door",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Whirlpool front-load washer family; verify model manual.",
+      "Famille Whirlpool à chargement frontal ; vérifier la notice.",
+      "غسالات ويرلبول ذات التحميل الأمامي؛ راجع الدليل.",
+      "Familia Whirlpool de carga frontal; consulta el manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f5-e2"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F8 E1",
+    "issue": "fill",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Whirlpool front-load washer family; verify model manual.",
+      "Famille Whirlpool à chargement frontal ; vérifier la notice.",
+      "غسالات ويرلبول ذات التحميل الأمامي؛ راجع الدليل.",
+      "Familia Whirlpool de carga frontal; consulta el manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f8-e1"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F9 E1",
+    "issue": "drain",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Whirlpool front-load washer family; verify model manual.",
+      "Famille Whirlpool à chargement frontal ; vérifier la notice.",
+      "غسالات ويرلبول ذات التحميل الأمامي؛ راجع الدليل.",
+      "Familia Whirlpool de carga frontal; consulta el manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f9-e1"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F0 E5",
+    "issue": "balance",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%2522F%2522_Error_Codes/F0_E5_-_Front_Load_Washer",
+    "scope": [
+      "Whirlpool front-load washer family; verify model manual.",
+      "Famille Whirlpool à chargement frontal ; vérifier la notice.",
+      "غسالات ويرلبول ذات التحميل الأمامي؛ راجع الدليل.",
+      "Familia Whirlpool de carga frontal; consulta el manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f0-e5"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F7 E1",
+    "issue": "motor",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Whirlpool front-load washer family; verify model manual.",
+      "Famille Whirlpool à chargement frontal ; vérifier la notice.",
+      "غسالات ويرلبول ذات التحميل الأمامي؛ راجع الدليل.",
+      "Familia Whirlpool de carga frontal; consulta el manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f7-e1"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F8 E2",
+    "issue": "dispenser",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Whirlpool front-load washer family; verify model manual.",
+      "Famille Whirlpool à chargement frontal ; vérifier la notice.",
+      "غسالات ويرلبول ذات التحميل الأمامي؛ راجع الدليل.",
+      "Familia Whirlpool de carga frontal; consulta el manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f8-e2"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "dryer",
+    "source": "https://producthelp.whirlpool.com/Laundry/Dryers/Product_Info/Dryer_Product_Assistance/Error_Codes_in_Dryers",
+    "code": "AF",
+    "issue": "airflow",
+    "scope": [
+      "Whirlpool manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Whirlpool ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Whirlpool؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Whirlpool; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-dryer-af"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "dryer",
+    "source": "https://producthelp.whirlpool.com/Laundry/Dryers/Product_Info/Dryer_Product_Assistance/Error_Codes_in_Dryers",
+    "code": "F4 E3",
+    "issue": "airflow",
+    "scope": [
+      "Whirlpool manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Whirlpool ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Whirlpool؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Whirlpool; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-dryer-f4-e3"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "dryer",
+    "source": "https://producthelp.whirlpool.com/Laundry/Dryers/Product_Info/Dryer_Product_Assistance/Error_Codes_in_Dryers",
+    "code": "L2",
+    "issue": "heaterSupply",
+    "scope": [
+      "Whirlpool manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Whirlpool ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Whirlpool؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Whirlpool; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-dryer-l2"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "dryer",
+    "source": "https://producthelp.whirlpool.com/Laundry/Dryers/Product_Info/Dryer_Product_Assistance/Error_Codes_in_Dryers",
+    "code": "PF",
+    "issue": "powerInterrupted",
+    "scope": [
+      "Whirlpool manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Whirlpool ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Whirlpool؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Whirlpool; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-dryer-pf"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "LO FL",
+    "issue": "fill",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Whirlpool support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Whirlpool ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Whirlpool؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Whirlpool; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-lo-fl"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "Sud",
+    "issue": "suds",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Whirlpool support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Whirlpool ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Whirlpool؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Whirlpool; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-sud"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "Sd",
+    "issue": "suds",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Whirlpool support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Whirlpool ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Whirlpool؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Whirlpool; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-sd"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F5 E3",
+    "issue": "door",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%2522F%2522_Error_Codes/F5_E3_-_Front_Load_Washer",
+    "scope": [
+      "Whirlpool support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Whirlpool ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Whirlpool؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Whirlpool; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f5-e3"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "dET",
+    "issue": "cartridgeMissing",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Whirlpool front-load washer support",
+      "Assistance Whirlpool, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-det"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "rL",
+    "issue": "cleanLoad",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Whirlpool front-load washer support",
+      "Assistance Whirlpool, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-rl"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F34",
+    "issue": "cleanLoad",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Whirlpool front-load washer support",
+      "Assistance Whirlpool, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f34"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F0 E1",
+    "issue": "cleanLoad",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F0_E1_or_rL_-_Front_Load_Washer",
+    "scope": [
+      "Whirlpool front-load washer Clean Washer cycle",
+      "Assistance Whirlpool, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f0-e1"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "drn",
+    "issue": "drain",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Whirlpool top-load HE washer support",
+      "Assistance Whirlpool, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-drn"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "HC",
+    "issue": "reversedHoses",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Whirlpool top-load HE washer support",
+      "Assistance Whirlpool, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-hc"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "LdL",
+    "issue": "lidLock",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Whirlpool top-load HE washer support",
+      "Assistance Whirlpool, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-ldl"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "LdU",
+    "issue": "lidUnlock",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Whirlpool top-load HE washer support",
+      "Assistance Whirlpool, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-ldu"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "LF",
+    "issue": "fill",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Whirlpool top-load HE washer support",
+      "Assistance Whirlpool, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-lf"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "lid",
+    "issue": "lidOpen",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Whirlpool top-load HE washer support",
+      "Assistance Whirlpool, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-lid"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "Ofb",
+    "issue": "balance",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Whirlpool top-load HE washer support",
+      "Assistance Whirlpool, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-ofb"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "OL",
+    "issue": "overload",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Whirlpool top-load HE washer support",
+      "Assistance Whirlpool, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-ol"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "PF",
+    "issue": "powerInterrupted",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Whirlpool top-load HE washer support",
+      "Assistance Whirlpool, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Whirlpool، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Whirlpool, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-pf"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F0 E2",
+    "issue": "suds",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F0_E2_-_Front_Load_Washer",
+    "scope": [
+      "Whirlpool front-load washer support; confirm exact model.",
+      "Assistance Whirlpool, lave-linge frontal ; vérifier le modèle.",
+      "دعم Whirlpool لغسالات التحميل الأمامي؛ تحقق من الطراز.",
+      "Soporte Whirlpool lavadora frontal; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f0-e2"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F5 E1",
+    "issue": "doorSensor",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F5_E1_-_Front_Load_Washer",
+    "scope": [
+      "Whirlpool front-load washer support; confirm exact model.",
+      "Assistance Whirlpool, lave-linge frontal ; vérifier le modèle.",
+      "دعم Whirlpool لغسالات التحميل الأمامي؛ تحقق من الطراز.",
+      "Soporte Whirlpool lavadora frontal; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f5-e1"
+  },
+  {
+    "brand": "Whirlpool",
+    "category": "washer",
+    "code": "F8 E3",
+    "issue": "overflow",
+    "source": "https://producthelp.whirlpool.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F8_E3_-_Front_Load_Washer",
+    "scope": [
+      "Whirlpool front-load washer support; confirm exact model.",
+      "Assistance Whirlpool, lave-linge frontal ; vérifier le modèle.",
+      "دعم Whirlpool لغسالات التحميل الأمامي؛ تحقق من الطراز.",
+      "Soporte Whirlpool lavadora frontal; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "whirlpool-washer-f8-e3"
+  }
+]

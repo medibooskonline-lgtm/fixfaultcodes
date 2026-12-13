@@ -1,0 +1,290 @@
+[
+  {
+    "brand": "Haier",
+    "category": "washer",
+    "code": "E2",
+    "issue": "door",
+    "source": "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml",
+    "scope": [
+      "Haier UAE washer support; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-washer-e2"
+  },
+  {
+    "brand": "Haier",
+    "category": "washer",
+    "code": "E4",
+    "issue": "fillDrain",
+    "source": "https://www.haier.com/ae/service-support/self-service/20150215_83241.shtml",
+    "scope": [
+      "Haier UAE washer support; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-washer-e4"
+  },
+  {
+    "brand": "Haier",
+    "category": "washer",
+    "code": "E1",
+    "issue": "drain",
+    "source": "https://www.haier.com/in/service-support/self-service/20180511_102696.shtml",
+    "scope": [
+      "Haier India drum washer support; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-washer-e1"
+  },
+  {
+    "brand": "Haier",
+    "category": "fridge",
+    "code": "F1",
+    "issue": "sensor",
+    "source": "https://www.haier.com/in/service-support/self-service/20230118_205350.shtml",
+    "scope": [
+      "Haier India refrigerator series; manufacturer requires service; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-fridge-f1"
+  },
+  {
+    "brand": "Haier",
+    "category": "fridge",
+    "code": "F2",
+    "issue": "sensor",
+    "source": "https://www.haier.com/in/service-support/self-service/20230118_205350.shtml",
+    "scope": [
+      "Haier India refrigerator series; manufacturer requires service; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-fridge-f2"
+  },
+  {
+    "brand": "Haier",
+    "category": "fridge",
+    "code": "F3",
+    "issue": "sensor",
+    "source": "https://www.haier.com/in/service-support/self-service/20230118_205350.shtml",
+    "scope": [
+      "Haier India refrigerator series; manufacturer requires service; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-fridge-f3"
+  },
+  {
+    "brand": "Haier",
+    "category": "fridge",
+    "code": "F4",
+    "issue": "sensor",
+    "source": "https://www.haier.com/in/service-support/self-service/20230118_205350.shtml",
+    "scope": [
+      "Haier India refrigerator series; manufacturer requires service; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-fridge-f4"
+  },
+  {
+    "brand": "Haier",
+    "category": "fridge",
+    "code": "F5",
+    "issue": "sensor",
+    "source": "https://www.haier.com/in/service-support/self-service/20230118_205350.shtml",
+    "scope": [
+      "Haier India refrigerator series; manufacturer requires service; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-fridge-f5"
+  },
+  {
+    "brand": "Haier",
+    "category": "fridge",
+    "code": "F6",
+    "issue": "sensor",
+    "source": "https://www.haier.com/in/service-support/self-service/20230118_205350.shtml",
+    "scope": [
+      "Haier India refrigerator series; manufacturer requires service; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-fridge-f6"
+  },
+  {
+    "brand": "Haier",
+    "category": "fridge",
+    "code": "F7",
+    "issue": "sensor",
+    "source": "https://www.haier.com/in/service-support/self-service/20230118_205350.shtml",
+    "scope": [
+      "Haier India refrigerator series; manufacturer requires service; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-fridge-f7"
+  },
+  {
+    "brand": "Haier",
+    "category": "fridge",
+    "code": "F8",
+    "issue": "sensor",
+    "source": "https://www.haier.com/in/service-support/self-service/20230118_205350.shtml",
+    "scope": [
+      "Haier India refrigerator series; manufacturer requires service; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-fridge-f8"
+  },
+  {
+    "brand": "Haier",
+    "category": "fridge",
+    "code": "F9",
+    "issue": "sensor",
+    "source": "https://www.haier.com/in/service-support/self-service/20230118_205350.shtml",
+    "scope": [
+      "Haier India refrigerator series; manufacturer requires service; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-fridge-f9"
+  },
+  {
+    "brand": "Haier",
+    "category": "fridge",
+    "code": "E0",
+    "issue": "communication",
+    "source": "https://www.haier.com/in/service-support/self-service/20230118_205350.shtml",
+    "scope": [
+      "Haier India refrigerator series; manufacturer requires service; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-fridge-e0"
+  },
+  {
+    "brand": "Haier",
+    "category": "fridge",
+    "code": "E1",
+    "issue": "fan",
+    "source": "https://www.haier.com/in/service-support/self-service/20230118_205350.shtml",
+    "scope": [
+      "Haier India refrigerator series; manufacturer requires service; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-fridge-e1"
+  },
+  {
+    "brand": "Haier",
+    "category": "fridge",
+    "code": "E2",
+    "issue": "fan",
+    "source": "https://www.haier.com/in/service-support/self-service/20230118_205350.shtml",
+    "scope": [
+      "Haier India refrigerator series; manufacturer requires service; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-fridge-e2"
+  },
+  {
+    "brand": "Haier",
+    "category": "fridge",
+    "code": "E6",
+    "issue": "fan",
+    "source": "https://www.haier.com/in/service-support/self-service/20230118_205350.shtml",
+    "scope": [
+      "Haier India refrigerator series; manufacturer requires service; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-fridge-e6"
+  },
+  {
+    "brand": "Haier",
+    "category": "fridge",
+    "code": "E9",
+    "issue": "fan",
+    "source": "https://www.haier.com/in/service-support/self-service/20230118_205350.shtml",
+    "scope": [
+      "Haier India refrigerator series; manufacturer requires service; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-fridge-e9"
+  },
+  {
+    "brand": "Haier",
+    "category": "fridge",
+    "code": "Er",
+    "issue": "iceFunction",
+    "source": "https://www.haier.com/in/service-support/self-service/20230118_205350.shtml",
+    "scope": [
+      "Haier India refrigerator series; manufacturer requires service; confirm exact model and regional manual.",
+      "Haier — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Haier — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Haier — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "haier-fridge-er"
+  }
+]

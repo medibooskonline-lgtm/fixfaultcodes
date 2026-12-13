@@ -1,0 +1,178 @@
+[
+  {
+    "brand": "Indesit",
+    "category": "washer",
+    "code": "F01",
+    "issue": "control",
+    "source": "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+    "scope": [
+      "Indesit UK washer support; confirm exact model and regional manual.",
+      "Indesit — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Indesit — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Indesit — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "indesit-washer-f01"
+  },
+  {
+    "brand": "Indesit",
+    "category": "washer",
+    "code": "F05",
+    "issue": "drain",
+    "source": "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+    "scope": [
+      "Indesit UK washer support; confirm exact model and regional manual.",
+      "Indesit — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Indesit — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Indesit — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "indesit-washer-f05"
+  },
+  {
+    "brand": "Indesit",
+    "category": "washer",
+    "code": "F06",
+    "issue": "door",
+    "source": "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+    "scope": [
+      "Indesit UK washer support; confirm exact model and regional manual.",
+      "Indesit — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Indesit — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Indesit — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "indesit-washer-f06"
+  },
+  {
+    "brand": "Indesit",
+    "category": "washer",
+    "code": "F07",
+    "issue": "heat",
+    "source": "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+    "scope": [
+      "Indesit UK washer support; confirm exact model and regional manual.",
+      "Indesit — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Indesit — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Indesit — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "indesit-washer-f07"
+  },
+  {
+    "brand": "Indesit",
+    "category": "washer",
+    "code": "F08",
+    "issue": "heat",
+    "source": "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+    "scope": [
+      "Indesit UK washer support; confirm exact model and regional manual.",
+      "Indesit — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Indesit — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Indesit — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "indesit-washer-f08"
+  },
+  {
+    "brand": "Indesit",
+    "category": "washer",
+    "code": "F09",
+    "issue": "control",
+    "source": "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+    "scope": [
+      "Indesit UK washer support; confirm exact model and regional manual.",
+      "Indesit — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Indesit — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Indesit — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "indesit-washer-f09"
+  },
+  {
+    "brand": "Indesit",
+    "category": "washer",
+    "code": "F11",
+    "issue": "drainMotor",
+    "source": "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+    "scope": [
+      "Indesit UK washer support; confirm exact model and regional manual.",
+      "Indesit — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Indesit — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Indesit — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "indesit-washer-f11"
+  },
+  {
+    "brand": "Indesit",
+    "category": "washer",
+    "code": "F12",
+    "issue": "control",
+    "source": "https://indesitservice.co.uk/washing-machine-repair/error-codes",
+    "scope": [
+      "Indesit UK washer support; confirm exact model and regional manual.",
+      "Indesit — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Indesit — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Indesit — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "indesit-washer-f12"
+  },
+  {
+    "brand": "Indesit",
+    "category": "dishwasher",
+    "code": "F01",
+    "issue": "leak",
+    "source": "https://indesitservice.co.uk/search",
+    "scope": [
+      "Indesit UK dishwasher support; confirm exact model and regional manual.",
+      "Indesit — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Indesit — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Indesit — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "indesit-dishwasher-f01"
+  },
+  {
+    "brand": "Indesit",
+    "category": "dishwasher",
+    "code": "F02",
+    "issue": "fill",
+    "source": "https://indesitservice.co.uk/search",
+    "scope": [
+      "Indesit UK dishwasher support; confirm exact model and regional manual.",
+      "Indesit — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Indesit — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Indesit — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "indesit-dishwasher-f02"
+  },
+  {
+    "brand": "Indesit",
+    "category": "dishwasher",
+    "code": "F03",
+    "issue": "drain",
+    "source": "https://indesitservice.co.uk/search",
+    "scope": [
+      "Indesit UK dishwasher support; confirm exact model and regional manual.",
+      "Indesit — documentation citée ; confirmer le modèle exact et la notice régionale.",
+      "Indesit — المرجع المرفق؛ تحقق من الطراز الدقيق والدليل الإقليمي.",
+      "Indesit — documentación citada; confirma el modelo exacto y el manual regional."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "indesit-dishwasher-f03"
+  }
+]

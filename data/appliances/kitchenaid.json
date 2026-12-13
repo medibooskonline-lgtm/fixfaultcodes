@@ -1,0 +1,82 @@
+[
+  {
+    "brand": "KitchenAid",
+    "category": "dishwasher",
+    "source": "https://producthelp.kitchenaid.com/Dishwashers/Product_Info/Dishwasher_Product_Assistance/Dishwasher_Error_Codes_-_Reading",
+    "code": "F8E4",
+    "issue": "leak",
+    "scope": [
+      "KitchenAid manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant KitchenAid ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة KitchenAid؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante KitchenAid; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "kitchenaid-dishwasher-f8e4"
+  },
+  {
+    "brand": "KitchenAid",
+    "category": "dishwasher",
+    "source": "https://producthelp.kitchenaid.com/Dishwashers/Product_Info/Dishwasher_Product_Assistance/Dishwasher_Error_Codes_-_Reading",
+    "code": "F7E2",
+    "issue": "motor",
+    "scope": [
+      "KitchenAid manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant KitchenAid ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة KitchenAid؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante KitchenAid; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "kitchenaid-dishwasher-f7e2"
+  },
+  {
+    "brand": "KitchenAid",
+    "category": "dishwasher",
+    "source": "https://producthelp.kitchenaid.com/Dishwashers/Product_Info/Dishwasher_Product_Assistance/Dishwasher_Error_Codes_-_Reading",
+    "code": "F9E1",
+    "issue": "drain",
+    "scope": [
+      "KitchenAid manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant KitchenAid ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة KitchenAid؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante KitchenAid; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "kitchenaid-dishwasher-f9e1"
+  },
+  {
+    "brand": "KitchenAid",
+    "category": "dishwasher",
+    "source": "https://producthelp.kitchenaid.com/Dishwashers/Product_Info/Dishwasher_Product_Assistance/Dishwasher_Error_Codes_-_Reading",
+    "code": "F6E1",
+    "issue": "communication",
+    "scope": [
+      "KitchenAid manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant KitchenAid ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة KitchenAid؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante KitchenAid; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "kitchenaid-dishwasher-f6e1"
+  },
+  {
+    "brand": "KitchenAid",
+    "category": "dishwasher",
+    "source": "https://producthelp.kitchenaid.com/Dishwashers/Product_Info/Dishwasher_Product_Assistance/Dishwasher_Error_Codes_-_Reading",
+    "code": "H20",
+    "issue": "fill",
+    "scope": [
+      "KitchenAid manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant KitchenAid ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة KitchenAid؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante KitchenAid; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "kitchenaid-dishwasher-h20"
+  }
+]

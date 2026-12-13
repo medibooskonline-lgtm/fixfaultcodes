@@ -1,0 +1,82 @@
+[
+  {
+    "brand": "Frigidaire",
+    "category": "dishwasher",
+    "source": "https://owner.frigidaire.com/support-articles/article/1830367-dishwasher-error-code-i20-unit-did-not-drain-properly",
+    "code": "i20",
+    "issue": "drain",
+    "scope": [
+      "Frigidaire manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Frigidaire ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Frigidaire؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Frigidaire; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "frigidaire-dishwasher-i20"
+  },
+  {
+    "brand": "Frigidaire",
+    "category": "dishwasher",
+    "source": "https://owner.frigidaire.com/support-articles/article/1831281-dishwasher-error-code-i40-clogged-filter-or-sump",
+    "code": "i40",
+    "issue": "filter",
+    "scope": [
+      "Frigidaire manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Frigidaire ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Frigidaire؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Frigidaire; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "frigidaire-dishwasher-i40"
+  },
+  {
+    "brand": "Frigidaire",
+    "category": "fridge",
+    "source": "https://owner.frigidaire.com/support-articles/article/1917064-refrigerator-error-code-h-or-hi-high-temperature",
+    "code": "H",
+    "issue": "fridgeWarm",
+    "scope": [
+      "Frigidaire manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Frigidaire ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Frigidaire؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Frigidaire; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "frigidaire-fridge-h"
+  },
+  {
+    "brand": "Frigidaire",
+    "category": "fridge",
+    "source": "https://owner.frigidaire.com/support-articles/article/1917064-refrigerator-error-code-h-or-hi-high-temperature",
+    "code": "HI",
+    "issue": "fridgeWarm",
+    "scope": [
+      "Frigidaire manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Frigidaire ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Frigidaire؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Frigidaire; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "frigidaire-fridge-hi"
+  },
+  {
+    "brand": "Frigidaire",
+    "category": "fridge",
+    "source": "https://owner.frigidaire.com/support-articles/article/refrigerators-pf-or-power-failure-light-error-code-power-outage",
+    "code": "PF",
+    "issue": "powerInterrupted",
+    "scope": [
+      "Frigidaire manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Frigidaire ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Frigidaire؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Frigidaire; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "frigidaire-fridge-pf"
+  }
+]

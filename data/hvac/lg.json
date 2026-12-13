@@ -1,0 +1,354 @@
+[
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH04",
+    "issue": "drainLevel",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch04"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "FL",
+    "issue": "drainLevel",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-fl"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH05",
+    "issue": "communication",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch05"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "E0",
+    "issue": "communication",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-e0"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH53",
+    "issue": "communication",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch53"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH07",
+    "issue": "modeConflict",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch07"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH38",
+    "issue": "refrigerant",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch38"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH54",
+    "issue": "phaseDetection",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch54"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH61",
+    "issue": "overheat",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch61"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH34",
+    "issue": "overheat",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch34"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "P4",
+    "issue": "overheat",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-p4"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "P6",
+    "issue": "overheat",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-p6"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "P7",
+    "issue": "overheat",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-p7"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "P8",
+    "issue": "overheat",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-p8"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH66",
+    "issue": "installationConnection",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch66"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH10",
+    "issue": "indoorFan",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch10"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "E6",
+    "issue": "indoorFan",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-e6"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH67",
+    "issue": "outdoorFan",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch67"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "EF",
+    "issue": "outdoorFan",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ef"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH90",
+    "issue": "testRun",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch90"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH91",
+    "issue": "testRun",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch91"
+  },
+  {
+    "brand": "LG",
+    "category": "ac",
+    "code": "CH93",
+    "issue": "communication",
+    "source": "https://www.lg.com/us/support/help-library/lg-air-conditioner-guide-to-error-codes--20155047719306",
+    "scope": [
+      "LG air conditioner support guide; model and software variants differ, particularly display aliases.",
+      "Guide LG climatiseurs ; variantes selon modèle et logiciel, notamment les alias.",
+      "دليل دعم مكيفات LG؛ تختلف الطرازات والبرمجيات خصوصاً الرموز البديلة.",
+      "Guía LG de climatización; variantes según modelo y software, especialmente alias."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "lg-ac-ch93"
+  }
+]
