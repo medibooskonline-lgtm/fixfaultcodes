@@ -43,7 +43,7 @@ const lines = [
   '',
 ];
 const words = (r) => {
-  const m = issues[r.issue][0],
+  const m = (r.meaning||issues[r.issue])[0],
     e = editorialFor(r, 0, m, categories[r.category][0]);
   return new Set(
     [m, e.observation, e.cause]
@@ -92,7 +92,7 @@ for (const r of records) {
   seen.add(id);
   assert.equal(new URL(r.source).protocol, 'https:');
   assert.match(r.reviewed, /^\d{4}-\d\d-\d\d$/);
-  const labels = issues[r.issue];
+  const labels = r.meaning||issues[r.issue];
   for (const field of [labels, r.scope, categories[r.category]]) {
     assert.equal(field.length, 4);
     for (const value of field)
@@ -113,7 +113,7 @@ for (const r of records) {
     /^(b|6)(E2?|C2)$/.test(r.code)
   )
     assert.equal(r.issue, 'dryerButton');
-  const reuse = records.filter((x) => issues[x.issue][0] === labels[0]).length;
+  const reuse = records.filter((x) => (x.meaning||issues[x.issue])[0] === labels[0]).length;
   lines.push(
     '| [' +
       r.slug +

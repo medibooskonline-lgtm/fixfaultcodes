@@ -1,5 +1,5 @@
 export const langs=['en','fr','ar','es'];
-export const categories={washer:['Washing machines','Lave-linge','غسالات الملابس','Lavadoras'],fridge:['Refrigerators','Réfrigérateurs','ثلاجات','Frigoríficos'],dishwasher:['Dishwashers','Lave-vaisselle','غسالات الصحون','Lavavajillas'],dryer:['Dryers','Sèche-linge','مجففات الملابس','Secadoras'],ac:['Air conditioners','Climatiseurs','مكيفات الهواء','Aires acondicionados'],oven:['Ovens','Fours','أفران','Hornos']};
+export const categories={boiler:['Gas boilers','Chaudières gaz','غلايات الغاز','Calderas de gas'],engine:['Automotive OBD-II','Automobile OBD-II','السيارات OBD-II','Automoción OBD-II'],washer:['Washing machines','Lave-linge','غسالات الملابس','Lavadoras'],fridge:['Refrigerators','Réfrigérateurs','ثلاجات','Frigoríficos'],dishwasher:['Dishwashers','Lave-vaisselle','غسالات الصحون','Lavavajillas'],dryer:['Dryers','Sèche-linge','مجففات الملابس','Secadoras'],ac:['Air conditioners','Climatiseurs','مكيفات الهواء','Aires acondicionados'],oven:['Ovens','Fours','أفران','Hornos']};
 export const labels=[
 ['Find your appliance fault code','Trouvez le code de panne de votre appareil','ابحث عن رمز عطل جهازك','Encuentra el código de avería de tu aparato'],
 ['Search brand, appliance or code','Rechercher une marque, un appareil ou un code','ابحث بالعلامة أو الجهاز أو الرمز','Busca marca, aparato o código'],
@@ -51,6 +51,8 @@ export const legal=[
 ];
 
 export const appliance = {
+ boiler:['gas boiler','chaudière gaz','غلاية غاز','caldera de gas'],
+ engine:['engine','moteur','محرك','motor'],
  washer:['washing machine','lave-linge','غسالة ملابس','lavadora'],
  dryer:['dryer','sèche-linge','مجفف ملابس','secadora'],
  dishwasher:['dishwasher','lave-vaisselle','غسالة صحون','lavavajillas'],

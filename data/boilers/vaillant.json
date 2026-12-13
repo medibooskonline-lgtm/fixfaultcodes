@@ -1,0 +1,94 @@
+[
+  {
+    "brand": "Vaillant",
+    "category": "boiler",
+    "code": "F.22",
+    "slug": "vaillant-boiler-f22",
+    "issue": "wave1-vaillant-boiler-f22",
+    "meaning": [
+      "Insufficient system water pressure",
+      "Pression d’eau insuffisante",
+      "ضغط ماء النظام غير كافٍ",
+      "Presión de agua insuficiente"
+    ],
+    "scope": [
+      "Vaillant UK fault guide; applicability varies by boiler generation.",
+      "Guide Vaillant UK ; vérifier la génération de chaudière.",
+      "دليل Vaillant UK؛ تحقق من جيل الغلاية.",
+      "Guía Vaillant UK; confirma la generación de caldera."
+    ],
+    "source": "https://www.vaillant.co.uk/service/boiler-fault-codes/",
+    "status": "reference-listed",
+    "reviewed": "2026-12-13",
+    "wave1": true
+  },
+  {
+    "brand": "Vaillant",
+    "category": "boiler",
+    "code": "F.28",
+    "slug": "vaillant-boiler-f28",
+    "issue": "wave1-vaillant-boiler-f28",
+    "meaning": [
+      "Ignition failure",
+      "Échec de l’allumage",
+      "فشل الإشعال",
+      "Fallo de encendido"
+    ],
+    "scope": [
+      "Vaillant UK fault guide; applicability varies by boiler generation.",
+      "Guide Vaillant UK ; vérifier la génération de chaudière.",
+      "دليل Vaillant UK؛ تحقق من جيل الغلاية.",
+      "Guía Vaillant UK; confirma la generación de caldera."
+    ],
+    "source": "https://www.vaillant.co.uk/service/boiler-fault-codes/",
+    "status": "reference-listed",
+    "reviewed": "2026-12-13",
+    "wave1": true
+  },
+  {
+    "brand": "Vaillant",
+    "category": "boiler",
+    "code": "F.29",
+    "slug": "vaillant-boiler-f29",
+    "issue": "wave1-vaillant-boiler-f29",
+    "meaning": [
+      "Flame loss followed by unsuccessful reignition",
+      "Perte de flamme suivie d’un échec de rallumage",
+      "انطفاء اللهب وفشل إعادة الإشعال",
+      "Pérdida de llama seguida de fallo de reencendido"
+    ],
+    "scope": [
+      "Vaillant UK fault guide; applicability varies by boiler generation.",
+      "Guide Vaillant UK ; vérifier la génération de chaudière.",
+      "دليل Vaillant UK؛ تحقق من جيل الغلاية.",
+      "Guía Vaillant UK; confirma la generación de caldera."
+    ],
+    "source": "https://www.vaillant.co.uk/service/boiler-fault-codes/",
+    "status": "reference-listed",
+    "reviewed": "2026-12-13",
+    "wave1": true
+  },
+  {
+    "brand": "Vaillant",
+    "category": "boiler",
+    "code": "F.75",
+    "slug": "vaillant-boiler-f75",
+    "issue": "wave1-vaillant-boiler-f75",
+    "meaning": [
+      "Insufficient pressure change at pump start",
+      "Variation de pression insuffisante au démarrage de la pompe",
+      "تغير ضغط غير كافٍ عند بدء المضخة",
+      "Cambio de presión insuficiente al arrancar la bomba"
+    ],
+    "scope": [
+      "Vaillant UK fault guide; applicability varies by boiler generation.",
+      "Guide Vaillant UK ; vérifier la génération de chaudière.",
+      "دليل Vaillant UK؛ تحقق من جيل الغلاية.",
+      "Guía Vaillant UK; confirma la generación de caldera."
+    ],
+    "source": "https://www.vaillant.co.uk/service/boiler-fault-codes/",
+    "status": "reference-listed",
+    "reviewed": "2026-12-13",
+    "wave1": true
+  }
+]
