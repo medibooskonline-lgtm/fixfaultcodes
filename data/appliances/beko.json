@@ -1,0 +1,34 @@
+[
+  {
+    "brand": "Beko",
+    "category": "dishwasher",
+    "code": "E01",
+    "issue": "leak",
+    "source": "https://www.beko.com/content/dam/czechia-cz-aem/czechia-cz-aemProductCatalog/product-documents/7657303935-BDFS26121XQ/en-US-7657303935-202212142207236-User-Manual---File-Longen-US.pdf#page=38",
+    "scope": [
+      "Beko BDFS26121XQ dishwasher manual, p.38; E:01/E:02 display.",
+      "Notice Beko BDFS26121XQ, p.38 ; affichage E:01/E:02.",
+      "دليل غسالة صحون Beko BDFS26121XQ، ص38؛ عرض E:01/E:02.",
+      "Manual Beko BDFS26121XQ, p.38; pantalla E:01/E:02."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "beko-dishwasher-e01"
+  },
+  {
+    "brand": "Beko",
+    "category": "dishwasher",
+    "code": "E02",
+    "issue": "fill",
+    "source": "https://www.beko.com/content/dam/czechia-cz-aem/czechia-cz-aemProductCatalog/product-documents/7657303935-BDFS26121XQ/en-US-7657303935-202212142207236-User-Manual---File-Longen-US.pdf#page=38",
+    "scope": [
+      "Beko BDFS26121XQ dishwasher manual, p.38; E:01/E:02 display.",
+      "Notice Beko BDFS26121XQ, p.38 ; affichage E:01/E:02.",
+      "دليل غسالة صحون Beko BDFS26121XQ، ص38؛ عرض E:01/E:02.",
+      "Manual Beko BDFS26121XQ, p.38; pantalla E:01/E:02."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "beko-dishwasher-e02"
+  }
+]

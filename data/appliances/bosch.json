@@ -1,0 +1,1156 @@
+[
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E09",
+    "issue": "heatPump",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
+    "scope": [
+      "Bosch US dishwashers covered by the cited error guide.",
+      "Lave-vaisselle Bosch américains couverts par le guide.",
+      "غسالات صحون بوش الأمريكية المشمولة بالدليل.",
+      "Lavavajillas Bosch estadounidenses de la guía."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e09"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E15",
+    "issue": "leak",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
+    "scope": [
+      "Bosch US dishwashers covered by the cited error guide.",
+      "Lave-vaisselle Bosch américains couverts par le guide.",
+      "غسالات صحون بوش الأمريكية المشمولة بالدليل.",
+      "Lavavajillas Bosch estadounidenses de la guía."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e15"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E18",
+    "issue": "fill",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
+    "scope": [
+      "Bosch US dishwashers covered by the cited error guide.",
+      "Lave-vaisselle Bosch américains couverts par le guide.",
+      "غسالات صحون بوش الأمريكية المشمولة بالدليل.",
+      "Lavavajillas Bosch estadounidenses de la guía."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e18"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E22",
+    "issue": "filter",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
+    "scope": [
+      "Bosch US dishwashers covered by the cited error guide.",
+      "Lave-vaisselle Bosch américains couverts par le guide.",
+      "غسالات صحون بوش الأمريكية المشمولة بالدليل.",
+      "Lavavajillas Bosch estadounidenses de la guía."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e22"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E24",
+    "issue": "drain",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
+    "scope": [
+      "Bosch US dishwashers covered by the cited error guide.",
+      "Lave-vaisselle Bosch américains couverts par le guide.",
+      "غسالات صحون بوش الأمريكية المشمولة بالدليل.",
+      "Lavavajillas Bosch estadounidenses de la guía."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e24"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E25",
+    "issue": "drain",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
+    "scope": [
+      "Bosch US dishwashers covered by the cited error guide.",
+      "Lave-vaisselle Bosch américains couverts par le guide.",
+      "غسالات صحون بوش الأمريكية المشمولة بالدليل.",
+      "Lavavajillas Bosch estadounidenses de la guía."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e25"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E19",
+    "issue": "dispenserCircuit",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
+    "scope": [
+      "Bosch US dishwashers covered by the cited error guide.",
+      "Lave-vaisselle Bosch américains couverts par le guide.",
+      "غسالات صحون بوش الأمريكية المشمولة بالدليل.",
+      "Lavavajillas Bosch estadounidenses de la guía."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e19"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E27",
+    "issue": "voltageLow",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
+    "scope": [
+      "Bosch US dishwashers covered by the cited error guide.",
+      "Lave-vaisselle Bosch américains couverts par le guide.",
+      "غسالات صحون بوش الأمريكية المشمولة بالدليل.",
+      "Lavavajillas Bosch estadounidenses de la guía."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e27"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E04",
+    "issue": "heaterElectronics",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
+    "scope": [
+      "Bosch US dishwashers covered by the cited error guide.",
+      "Lave-vaisselle Bosch américains couverts par le guide.",
+      "غسالات صحون بوش الأمريكية المشمولة بالدليل.",
+      "Lavavajillas Bosch estadounidenses de la guía."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e04"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E05",
+    "issue": "diverter",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
+    "scope": [
+      "Bosch US dishwashers covered by the cited error guide.",
+      "Lave-vaisselle Bosch américains couverts par le guide.",
+      "غسالات صحون بوش الأمريكية المشمولة بالدليل.",
+      "Lavavajillas Bosch estadounidenses de la guía."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e05"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E06",
+    "issue": "doorSensor",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
+    "scope": [
+      "Bosch US dishwashers covered by the cited error guide.",
+      "Lave-vaisselle Bosch américains couverts par le guide.",
+      "غسالات صحون بوش الأمريكية المشمولة بالدليل.",
+      "Lavavajillas Bosch estadounidenses de la guía."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e06"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E07",
+    "issue": "dryFan",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
+    "scope": [
+      "Bosch US dishwashers covered by the cited error guide.",
+      "Lave-vaisselle Bosch américains couverts par le guide.",
+      "غسالات صحون بوش الأمريكية المشمولة بالدليل.",
+      "Lavavajillas Bosch estadounidenses de la guía."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e07"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E10",
+    "issue": "dryHeater",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
+    "scope": [
+      "Bosch US dishwashers covered by the cited error guide.",
+      "Lave-vaisselle Bosch américains couverts par le guide.",
+      "غسالات صحون بوش الأمريكية المشمولة بالدليل.",
+      "Lavavajillas Bosch estadounidenses de la guía."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e10"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E14",
+    "issue": "flowMeter",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
+    "scope": [
+      "Bosch US dishwashers covered by the cited error guide.",
+      "Lave-vaisselle Bosch américains couverts par le guide.",
+      "غسالات صحون بوش الأمريكية المشمولة بالدليل.",
+      "Lavavajillas Bosch estadounidenses de la guía."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e14"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E16",
+    "issue": "fill",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
+    "scope": [
+      "Bosch US dishwashers covered by the cited error guide.",
+      "Lave-vaisselle Bosch américains couverts par le guide.",
+      "غسالات صحون بوش الأمريكية المشمولة بالدليل.",
+      "Lavavajillas Bosch estadounidenses de la guía."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e16"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E17",
+    "issue": "fill",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
+    "scope": [
+      "Bosch US dishwashers covered by the cited error guide.",
+      "Lave-vaisselle Bosch américains couverts par le guide.",
+      "غسالات صحون بوش الأمريكية المشمولة بالدليل.",
+      "Lavavajillas Bosch estadounidenses de la guía."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e17"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E20",
+    "issue": "heatPump",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
+    "scope": [
+      "Bosch US dishwashers covered by the cited error guide.",
+      "Lave-vaisselle Bosch américains couverts par le guide.",
+      "غسالات صحون بوش الأمريكية المشمولة بالدليل.",
+      "Lavavajillas Bosch estadounidenses de la guía."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e20"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E23",
+    "issue": "drainMotor",
+    "source": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes",
+    "scope": [
+      "Bosch US dishwashers covered by the cited error guide.",
+      "Lave-vaisselle Bosch américains couverts par le guide.",
+      "غسالات صحون بوش الأمريكية المشمولة بالدليل.",
+      "Lavavajillas Bosch estadounidenses de la guía."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e23"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "E16",
+    "issue": "door",
+    "source": "https://www.bosch-home.com/us/en/c/spotlight/blt6c1ab9aa05023c1f/tips-and-tricks-washer-error-codes",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-e16"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "F16",
+    "issue": "door",
+    "source": "https://www.bosch-home.com/us/en/c/spotlight/blt6c1ab9aa05023c1f/tips-and-tricks-washer-error-codes",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-f16"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "E19",
+    "issue": "heat",
+    "source": "https://www.bosch-home.com/us/en/c/spotlight/blt6c1ab9aa05023c1f/tips-and-tricks-washer-error-codes",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-e19"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "F19",
+    "issue": "heat",
+    "source": "https://www.bosch-home.com/us/en/c/spotlight/blt6c1ab9aa05023c1f/tips-and-tricks-washer-error-codes",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-f19"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "E20",
+    "issue": "overheat",
+    "source": "https://www.bosch-home.com/us/en/c/spotlight/blt6c1ab9aa05023c1f/tips-and-tricks-washer-error-codes",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-e20"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "F20",
+    "issue": "overheat",
+    "source": "https://www.bosch-home.com/us/en/c/spotlight/blt6c1ab9aa05023c1f/tips-and-tricks-washer-error-codes",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-f20"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "E23",
+    "issue": "leak",
+    "source": "https://www.bosch-home.com/us/en/c/spotlight/blt6c1ab9aa05023c1f/tips-and-tricks-washer-error-codes",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-e23"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "F23",
+    "issue": "leak",
+    "source": "https://www.bosch-home.com/us/en/c/spotlight/blt6c1ab9aa05023c1f/tips-and-tricks-washer-error-codes",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-f23"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "E25",
+    "issue": "turbidity",
+    "source": "https://www.bosch-home.com/us/en/c/spotlight/blt6c1ab9aa05023c1f/tips-and-tricks-washer-error-codes",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-e25"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "F25",
+    "issue": "turbidity",
+    "source": "https://www.bosch-home.com/us/en/c/spotlight/blt6c1ab9aa05023c1f/tips-and-tricks-washer-error-codes",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-f25"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "E26",
+    "issue": "pressure",
+    "source": "https://www.bosch-home.com/us/en/c/spotlight/blt6c1ab9aa05023c1f/tips-and-tricks-washer-error-codes",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-e26"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "F26",
+    "issue": "pressure",
+    "source": "https://www.bosch-home.com/us/en/c/spotlight/blt6c1ab9aa05023c1f/tips-and-tricks-washer-error-codes",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-f26"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "E17",
+    "issue": "fill",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/washers/",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-e17"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "F17",
+    "issue": "fill",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/washers/",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-f17"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "F29",
+    "issue": "fill",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/washers/",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-f29"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "E34",
+    "issue": "door",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/washers/",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-e34"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "F34",
+    "issue": "door",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/washers/",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-f34"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "E32",
+    "issue": "balance",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/washers/",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-e32"
+  },
+  {
+    "brand": "Bosch",
+    "category": "washer",
+    "code": "F32",
+    "issue": "balance",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/washers/",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-washer-f32"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E01",
+    "issue": "motorCircuit",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e01"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E02",
+    "issue": "control",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e02"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E03",
+    "issue": "control",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Bosch ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Bosch؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Bosch; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e03"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dryer",
+    "code": "E01",
+    "issue": "filter",
+    "source": "https://www.bosch-home.com/eg/en/service/get-support/28_support_error_codes_dryers_seo_update",
+    "scope": [
+      "Bosch regional dryer support; confirm exact model and display.",
+      "Assistance Bosch, sèche-linge ; vérifier le modèle exact.",
+      "دعم Bosch، مجففات الملابس؛ تحقق من الطراز الدقيق.",
+      "Soporte Bosch, secadora; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dryer-e01"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dryer",
+    "code": "E02",
+    "issue": "filter",
+    "source": "https://www.bosch-home.com/eg/en/service/get-support/28_support_error_codes_dryers_seo_update",
+    "scope": [
+      "Bosch regional dryer support; confirm exact model and display.",
+      "Assistance Bosch, sèche-linge ; vérifier le modèle exact.",
+      "دعم Bosch، مجففات الملابس؛ تحقق من الطراز الدقيق.",
+      "Soporte Bosch, secadora; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dryer-e02"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dryer",
+    "code": "E03",
+    "issue": "drainSetup",
+    "source": "https://www.bosch-home.com/eg/en/service/get-support/28_support_error_codes_dryers_seo_update",
+    "scope": [
+      "Bosch regional dryer support; confirm exact model and display.",
+      "Assistance Bosch, sèche-linge ; vérifier le modèle exact.",
+      "دعم Bosch، مجففات الملابس؛ تحقق من الطراز الدقيق.",
+      "Soporte Bosch, secadora; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dryer-e03"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dryer",
+    "code": "E06",
+    "issue": "heat",
+    "source": "https://www.bosch-home.com/eg/en/service/get-support/28_support_error_codes_dryers_seo_update",
+    "scope": [
+      "Bosch regional dryer support; confirm exact model and display.",
+      "Assistance Bosch, sèche-linge ; vérifier le modèle exact.",
+      "دعم Bosch، مجففات الملابس؛ تحقق من الطراز الدقيق.",
+      "Soporte Bosch, secadora; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dryer-e06"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dryer",
+    "code": "E56",
+    "issue": "moistureSensor",
+    "source": "https://www.bosch-home.com/us/en/c/spotlight/blt56ded3b491bda225/owner-support/dryers/error-codes",
+    "scope": [
+      "Bosch US dryer support; confirm exact model and display.",
+      "Assistance Bosch, sèche-linge ; vérifier le modèle exact.",
+      "دعم Bosch، مجففات الملابس؛ تحقق من الطراز الدقيق.",
+      "Soporte Bosch, secadora; confirma el modelo exacto."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dryer-e56"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E12",
+    "issue": "scaleHeat",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e12"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E21",
+    "issue": "washMotor",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "verification": "needs verification",
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e21"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E0100",
+    "issue": "motorCircuit",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e0100"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E0103",
+    "issue": "control",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e0103"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E0105",
+    "issue": "heaterElectronics",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e0105"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E0106",
+    "issue": "diverter",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e0106"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E0107",
+    "issue": "control",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e0107"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E0110",
+    "issue": "communication",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e0110"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E2030",
+    "issue": "heatPump",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e2030"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E2060",
+    "issue": "scaleHeat",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e2060"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E2120",
+    "issue": "dryHeater",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e2120"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E2130",
+    "issue": "dryFan",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e2130"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E3000",
+    "issue": "flowMeter",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e3000"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E3100",
+    "issue": "leak",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e3100"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E3200",
+    "issue": "fill",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e3200"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E3300",
+    "issue": "fill",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e3300"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E3400",
+    "issue": "fill",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e3400"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E6001",
+    "issue": "heatPump",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e6001"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E6002",
+    "issue": "washMotor",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "verification": "needs verification",
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e6002"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E6101",
+    "issue": "drainMotor",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e6101"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E6102",
+    "issue": "drain",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e6102"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E6103",
+    "issue": "drain",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e6103"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E6160",
+    "issue": "sprayPosition",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e6160"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E6900",
+    "issue": "dispenserCircuit",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e6900"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E8000",
+    "issue": "doorSensor",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e8000"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E9001",
+    "issue": "voltageLow",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e9001"
+  },
+  {
+    "brand": "Bosch",
+    "category": "dishwasher",
+    "code": "E9240",
+    "issue": "filter",
+    "source": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers/",
+    "scope": [
+      "Bosch US dishwasher error guide; exact display and model required.",
+      "Guide Bosch US lave-vaisselle ; vérifier affichage et modèle.",
+      "دليل غسالات صحون بوش الأمريكي؛ تحقق من الرمز والطراز.",
+      "Guía Bosch US de lavavajillas; verifica pantalla y modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "bosch-dishwasher-e9240"
+  }
+]

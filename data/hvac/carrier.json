@@ -1,0 +1,114 @@
+[
+  {
+    "brand": "Carrier",
+    "category": "ac",
+    "code": "E1",
+    "issue": "communication",
+    "source": "https://www.carrier.com/commercial/en/ae/media/ClassiCool%20%2060-72-84-90%20R410A%20-%20IOM_tcm478-51422.pdf#page=54",
+    "scope": [
+      "Carrier ClassiCool 60/72/84/90 R410A ducted systems, self-diagnostic table p.52–53; not universal.",
+      "Carrier ClassiCool 60/72/84/90 R410A gainable, tableau p.52–53 ; non universel.",
+      "أنظمة Carrier ClassiCool 60/72/84/90 R410A، جدول ص52–53؛ ليس عاماً.",
+      "Carrier ClassiCool 60/72/84/90 R410A por conductos, tabla p.52–53; no universal."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "carrier-ac-e1"
+  },
+  {
+    "brand": "Carrier",
+    "category": "ac",
+    "code": "E2",
+    "issue": "roomThermistor",
+    "source": "https://www.carrier.com/commercial/en/ae/media/ClassiCool%20%2060-72-84-90%20R410A%20-%20IOM_tcm478-51422.pdf#page=54",
+    "scope": [
+      "Carrier ClassiCool 60/72/84/90 R410A ducted systems, self-diagnostic table p.52–53; not universal.",
+      "Carrier ClassiCool 60/72/84/90 R410A gainable, tableau p.52–53 ; non universel.",
+      "أنظمة Carrier ClassiCool 60/72/84/90 R410A، جدول ص52–53؛ ليس عاماً.",
+      "Carrier ClassiCool 60/72/84/90 R410A por conductos, tabla p.52–53; no universal."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "carrier-ac-e2"
+  },
+  {
+    "brand": "Carrier",
+    "category": "ac",
+    "code": "E3",
+    "issue": "coilThermistor",
+    "source": "https://www.carrier.com/commercial/en/ae/media/ClassiCool%20%2060-72-84-90%20R410A%20-%20IOM_tcm478-51422.pdf#page=54",
+    "scope": [
+      "Carrier ClassiCool 60/72/84/90 R410A ducted systems, self-diagnostic table p.52–53; not universal.",
+      "Carrier ClassiCool 60/72/84/90 R410A gainable, tableau p.52–53 ; non universel.",
+      "أنظمة Carrier ClassiCool 60/72/84/90 R410A، جدول ص52–53؛ ليس عاماً.",
+      "Carrier ClassiCool 60/72/84/90 R410A por conductos, tabla p.52–53; no universal."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "carrier-ac-e3"
+  },
+  {
+    "brand": "Carrier",
+    "category": "ac",
+    "code": "E4",
+    "issue": "coilThermistor",
+    "source": "https://www.carrier.com/commercial/en/ae/media/ClassiCool%20%2060-72-84-90%20R410A%20-%20IOM_tcm478-51422.pdf#page=54",
+    "scope": [
+      "Carrier ClassiCool 60/72/84/90 R410A ducted systems, self-diagnostic table p.52–53; not universal.",
+      "Carrier ClassiCool 60/72/84/90 R410A gainable, tableau p.52–53 ; non universel.",
+      "أنظمة Carrier ClassiCool 60/72/84/90 R410A، جدول ص52–53؛ ليس عاماً.",
+      "Carrier ClassiCool 60/72/84/90 R410A por conductos, tabla p.52–53; no universal."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "carrier-ac-e4"
+  },
+  {
+    "brand": "Carrier",
+    "category": "ac",
+    "code": "E7",
+    "issue": "control",
+    "source": "https://www.carrier.com/commercial/en/ae/media/ClassiCool%20%2060-72-84-90%20R410A%20-%20IOM_tcm478-51422.pdf#page=54",
+    "scope": [
+      "Carrier ClassiCool 60/72/84/90 R410A ducted systems, self-diagnostic table p.52–53; not universal.",
+      "Carrier ClassiCool 60/72/84/90 R410A gainable, tableau p.52–53 ; non universel.",
+      "أنظمة Carrier ClassiCool 60/72/84/90 R410A، جدول ص52–53؛ ليس عاماً.",
+      "Carrier ClassiCool 60/72/84/90 R410A por conductos, tabla p.52–53; no universal."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "carrier-ac-e7"
+  },
+  {
+    "brand": "Carrier",
+    "category": "ac",
+    "code": "Ed",
+    "issue": "voltage",
+    "source": "https://www.carrier.com/commercial/en/ae/media/ClassiCool%20%2060-72-84-90%20R410A%20-%20IOM_tcm478-51422.pdf#page=54",
+    "scope": [
+      "Carrier ClassiCool 60/72/84/90 R410A ducted systems, self-diagnostic table p.52–53; not universal.",
+      "Carrier ClassiCool 60/72/84/90 R410A gainable, tableau p.52–53 ; non universel.",
+      "أنظمة Carrier ClassiCool 60/72/84/90 R410A، جدول ص52–53؛ ليس عاماً.",
+      "Carrier ClassiCool 60/72/84/90 R410A por conductos, tabla p.52–53; no universal."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "carrier-ac-ed"
+  },
+  {
+    "brand": "Carrier",
+    "category": "ac",
+    "code": "EE",
+    "issue": "drainLevel",
+    "source": "https://www.carrier.com/commercial/en/ae/media/ClassiCool%20%2060-72-84-90%20R410A%20-%20IOM_tcm478-51422.pdf#page=54",
+    "scope": [
+      "Carrier ClassiCool 60/72/84/90 R410A ducted systems, self-diagnostic table p.52–53; not universal.",
+      "Carrier ClassiCool 60/72/84/90 R410A gainable, tableau p.52–53 ; non universel.",
+      "أنظمة Carrier ClassiCool 60/72/84/90 R410A، جدول ص52–53؛ ليس عاماً.",
+      "Carrier ClassiCool 60/72/84/90 R410A por conductos, tabla p.52–53; no universal."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "carrier-ac-ee"
+  }
+]

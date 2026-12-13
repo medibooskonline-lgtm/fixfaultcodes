@@ -1,0 +1,754 @@
+[
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E01",
+    "issue": "control",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e01"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E02",
+    "issue": "control",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e02"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E03",
+    "issue": "control",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e03"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E04",
+    "issue": "control",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e04"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E05",
+    "issue": "control",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e05"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E06",
+    "issue": "doorSensor",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e06"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E07",
+    "issue": "dryerSystem",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e07"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E08",
+    "issue": "lowRinse",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e08"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E09",
+    "issue": "heat",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e09"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E11",
+    "issue": "heat",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e11"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E10",
+    "issue": "dryerSystem",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e10"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E12",
+    "issue": "scaleHeat",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e12"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E14",
+    "issue": "fill",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e14"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E15",
+    "issue": "leak",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e15"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E16",
+    "issue": "fill",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e16"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E18",
+    "issue": "fill",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e18"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E19",
+    "issue": "dispenser",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e19"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E20",
+    "issue": "rinseCircuit",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e20"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E21",
+    "issue": "rinseCircuit",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e21"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E22",
+    "issue": "filter",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e22"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E23",
+    "issue": "drainMotor",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e23"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E26",
+    "issue": "waterCircuit",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e26"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "E16",
+    "issue": "door",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-e16"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "F16",
+    "issue": "door",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-f16"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "E17",
+    "issue": "fill",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-e17"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "F17",
+    "issue": "fill",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-f17"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "E18",
+    "issue": "drain",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-e18"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "F18",
+    "issue": "drain",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-f18"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "E19",
+    "issue": "heat",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-e19"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "F19",
+    "issue": "heat",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-f19"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "E20",
+    "issue": "overheat",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-e20"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "F20",
+    "issue": "overheat",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-f20"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "E23",
+    "issue": "leak",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-e23"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "E25",
+    "issue": "turbidity",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-e25"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "F25",
+    "issue": "turbidity",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-f25"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "E26",
+    "issue": "pressure",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-e26"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "F26",
+    "issue": "pressure",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-f26"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "E27",
+    "issue": "pressure",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-e27"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "F27",
+    "issue": "pressure",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-f27"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "E29",
+    "issue": "fill",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-e29"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "E33",
+    "issue": "suds",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-e33"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "E34",
+    "issue": "door",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Siemens ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Siemens؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Siemens; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-e34"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E24",
+    "issue": "drain",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens Ireland dishwasher support",
+      "Assistance Siemens lave-vaisselle ; confirmer le modèle.",
+      "دعم سيمنز غسالات الصحون؛ تحقق من الطراز.",
+      "Soporte Siemens lavavajillas; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e24"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E25",
+    "issue": "drain",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens Ireland dishwasher support",
+      "Assistance Siemens lave-vaisselle ; confirmer le modèle.",
+      "دعم سيمنز غسالات الصحون؛ تحقق من الطراز.",
+      "Soporte Siemens lavavajillas; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e25"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E27",
+    "issue": "voltageLow",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens Ireland dishwasher support",
+      "Assistance Siemens lave-vaisselle ; confirmer le modèle.",
+      "دعم سيمنز غسالات الصحون؛ تحقق من الطراز.",
+      "Soporte Siemens lavavajillas; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e27"
+  },
+  {
+    "brand": "Siemens",
+    "category": "dishwasher",
+    "code": "E31",
+    "issue": "dryerSystem",
+    "source": "https://www.siemens-home.bsh-group.com/ie/customer-service/support/troubleshooting/problems/dishcare/dishcare-error-codes",
+    "scope": [
+      "Siemens Ireland dishwasher support",
+      "Assistance Siemens lave-vaisselle ; confirmer le modèle.",
+      "دعم سيمنز غسالات الصحون؛ تحقق من الطراز.",
+      "Soporte Siemens lavavajillas; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-dishwasher-e31"
+  },
+  {
+    "brand": "Siemens",
+    "category": "washer",
+    "code": "E32",
+    "issue": "balance",
+    "source": "https://www.siemens-home.bsh-group.com/ae/customer-service/support/troubleshooting/washing-machines/error-codes-symbols",
+    "scope": [
+      "Siemens UAE washing machine support",
+      "Assistance Siemens lave-linge ; confirmer le modèle.",
+      "دعم سيمنز غسالات الملابس؛ تحقق من الطراز.",
+      "Soporte Siemens lavadoras; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "siemens-washer-e32"
+  }
+]

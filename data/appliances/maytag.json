@@ -1,0 +1,530 @@
+[
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F8 E1",
+    "issue": "fill",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Maytag front-load washer family; verify model manual.",
+      "Famille Maytag à chargement frontal ; vérifier la notice.",
+      "غسالات ميتاغ ذات التحميل الأمامي؛ راجع الدليل.",
+      "Familia Maytag de carga frontal; consulta el manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f8-e1"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F9 E1",
+    "issue": "drain",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Maytag front-load washer family; verify model manual.",
+      "Famille Maytag à chargement frontal ; vérifier la notice.",
+      "غسالات ميتاغ ذات التحميل الأمامي؛ راجع الدليل.",
+      "Familia Maytag de carga frontal; consulta el manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f9-e1"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F5 E2",
+    "issue": "door",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Maytag front-load washer family; verify model manual.",
+      "Famille Maytag à chargement frontal ; vérifier la notice.",
+      "غسالات ميتاغ ذات التحميل الأمامي؛ راجع الدليل.",
+      "Familia Maytag de carga frontal; consulta el manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f5-e2"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F0 E5",
+    "issue": "balance",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F0_E5_-_Front_Load_Washer",
+    "scope": [
+      "Maytag front-load washer family; verify model manual.",
+      "Famille Maytag à chargement frontal ; vérifier la notice.",
+      "غسالات ميتاغ ذات التحميل الأمامي؛ راجع الدليل.",
+      "Familia Maytag de carga frontal; consulta el manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f0-e5"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F7 E1",
+    "issue": "motor",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Maytag front-load washer family; verify model manual.",
+      "Famille Maytag à chargement frontal ; vérifier la notice.",
+      "غسالات ميتاغ ذات التحميل الأمامي؛ راجع الدليل.",
+      "Familia Maytag de carga frontal; consulta el manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f7-e1"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F8 E2",
+    "issue": "dispenser",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Maytag front-load washer family; verify model manual.",
+      "Famille Maytag à chargement frontal ; vérifier la notice.",
+      "غسالات ميتاغ ذات التحميل الأمامي؛ راجع الدليل.",
+      "Familia Maytag de carga frontal; consulta el manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f8-e2"
+  },
+  {
+    "brand": "Maytag",
+    "category": "dryer",
+    "source": "https://producthelp.maytag.com/Laundry/Dryers/Product_Info/Dryer_Product_Assistance/Error_Codes_in_Dryers",
+    "code": "AF",
+    "issue": "airflow",
+    "scope": [
+      "Maytag manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Maytag ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Maytag؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Maytag; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-dryer-af"
+  },
+  {
+    "brand": "Maytag",
+    "category": "dryer",
+    "source": "https://producthelp.maytag.com/Laundry/Dryers/Product_Info/Dryer_Product_Assistance/Error_Codes_in_Dryers",
+    "code": "F4 E3",
+    "issue": "airflow",
+    "scope": [
+      "Maytag manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Maytag ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Maytag؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Maytag; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-dryer-f4-e3"
+  },
+  {
+    "brand": "Maytag",
+    "category": "dryer",
+    "source": "https://producthelp.maytag.com/Laundry/Dryers/Product_Info/Dryer_Product_Assistance/Error_Codes_in_Dryers",
+    "code": "L2",
+    "issue": "heaterSupply",
+    "scope": [
+      "Maytag manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Maytag ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Maytag؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Maytag; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-dryer-l2"
+  },
+  {
+    "brand": "Maytag",
+    "category": "dryer",
+    "source": "https://producthelp.maytag.com/Laundry/Dryers/Product_Info/Dryer_Product_Assistance/Error_Codes_in_Dryers",
+    "code": "PF",
+    "issue": "powerInterrupted",
+    "scope": [
+      "Maytag manufacturer support guide; only models covered by the linked article.",
+      "Guide fabricant Maytag ; uniquement les modèles couverts par l’article.",
+      "دليل الشركة Maytag؛ للطرازات المشمولة بالمقال فقط.",
+      "Guía del fabricante Maytag; solo modelos incluidos en el artículo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-dryer-pf"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "LO FL",
+    "issue": "fill",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Front_Load_Washer_Door_Will_Not_Open",
+    "scope": [
+      "Maytag support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Maytag ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Maytag؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Maytag; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-lo-fl"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F5 E3",
+    "issue": "door",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%2522F%2522_Error_Codes/F5_E3_-_Front_Load_Washer",
+    "scope": [
+      "Maytag support article; applies only to models covered by the linked guide. Confirm the exact model and display.",
+      "Assistance Maytag ; uniquement modèles couverts par le guide. Vérifiez le modèle et l’affichage exacts.",
+      "دعم Maytag؛ فقط للطرازات المشمولة بالدليل. تحقق من الطراز والرمز الدقيقين.",
+      "Soporte Maytag; solo modelos incluidos en la guía. Confirma modelo y pantalla exactos."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f5-e3"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "dET",
+    "issue": "cartridgeMissing",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Maytag front-load washer support",
+      "Assistance Maytag, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-det"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "rL",
+    "issue": "cleanLoad",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Maytag front-load washer support",
+      "Assistance Maytag, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-rl"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F34",
+    "issue": "cleanLoad",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Maytag front-load washer support",
+      "Assistance Maytag, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f34"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "Sud",
+    "issue": "suds",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Maytag front-load washer support",
+      "Assistance Maytag, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-sud"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "Sd",
+    "issue": "suds",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Front_Load_Washers",
+    "scope": [
+      "Maytag front-load washer support",
+      "Assistance Maytag, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-sd"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F0 E1",
+    "issue": "cleanLoad",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F0_E1_or_rL_-_Front_Load_Washer",
+    "scope": [
+      "Maytag front-load washer Clean Washer cycle",
+      "Assistance Maytag, lave-linge à chargement frontal ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل الأمامي؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga frontal; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f0-e1"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "drn",
+    "issue": "drain",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Maytag top-load HE washer support",
+      "Assistance Maytag, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-drn"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "HC",
+    "issue": "reversedHoses",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Maytag top-load HE washer support",
+      "Assistance Maytag, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-hc"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "LdL",
+    "issue": "lidLock",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Maytag top-load HE washer support",
+      "Assistance Maytag, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-ldl"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "LdU",
+    "issue": "lidUnlock",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Maytag top-load HE washer support",
+      "Assistance Maytag, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-ldu"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "LF",
+    "issue": "fill",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Maytag top-load HE washer support",
+      "Assistance Maytag, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-lf"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "lid",
+    "issue": "lidOpen",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Maytag top-load HE washer support",
+      "Assistance Maytag, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-lid"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "Ofb",
+    "issue": "balance",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Maytag top-load HE washer support",
+      "Assistance Maytag, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-ofb"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "OL",
+    "issue": "overload",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Maytag top-load HE washer support",
+      "Assistance Maytag, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-ol"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "PF",
+    "issue": "powerInterrupted",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Product_Info/Washer_Product_Assistance/Error_Codes_in_Top_Load_HE_Washers",
+    "scope": [
+      "Maytag top-load HE washer support",
+      "Assistance Maytag, lave-linge à chargement supérieur HE ; confirmer la notice.",
+      "دعم Maytag، غسالات التحميل العلوي HE؛ تحقق من الدليل.",
+      "Soporte Maytag, lavadora de carga superior HE; confirma manual."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-pf"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F0 E2",
+    "issue": "suds",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F0_E2_-_Front_Load_Washer",
+    "scope": [
+      "Maytag front-load washer support; confirm exact model.",
+      "Assistance Maytag, lave-linge frontal ; vérifier le modèle.",
+      "دعم Maytag لغسالات التحميل الأمامي؛ تحقق من الطراز.",
+      "Soporte Maytag lavadora frontal; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f0-e2"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F5 E1",
+    "issue": "doorSensor",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F5_E1_-_Front_Load_Washer",
+    "scope": [
+      "Maytag front-load washer support; confirm exact model.",
+      "Assistance Maytag, lave-linge frontal ; vérifier le modèle.",
+      "دعم Maytag لغسالات التحميل الأمامي؛ تحقق من الطراز.",
+      "Soporte Maytag lavadora frontal; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f5-e1"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F20",
+    "issue": "fill",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F20_-_Front_Load_Washer",
+    "scope": [
+      "Maytag front-load washer support; confirm exact model.",
+      "Assistance Maytag, lave-linge frontal ; vérifier le modèle.",
+      "دعم Maytag لغسالات التحميل الأمامي؛ تحقق من الطراز.",
+      "Soporte Maytag lavadora frontal; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f20"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F21",
+    "issue": "drain",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F21_-_Front_Load_Washer",
+    "scope": [
+      "Maytag front-load washer support; confirm exact model.",
+      "Assistance Maytag, lave-linge frontal ; vérifier le modèle.",
+      "دعم Maytag لغسالات التحميل الأمامي؛ تحقق من الطراز.",
+      "Soporte Maytag lavadora frontal; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f21"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F8 E3",
+    "issue": "overflow",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F8_E3_-_Front_Load_Washer",
+    "scope": [
+      "Maytag front-load washer support; confirm exact model.",
+      "Assistance Maytag, lave-linge frontal ; vérifier le modèle.",
+      "دعم Maytag لغسالات التحميل الأمامي؛ تحقق من الطراز.",
+      "Soporte Maytag lavadora frontal; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f8-e3"
+  },
+  {
+    "brand": "Maytag",
+    "category": "washer",
+    "code": "F22",
+    "issue": "door",
+    "source": "https://producthelp.maytag.com/Laundry/Washers/Front_Load_Washers/Error_Codes/%22F%22_Error_Codes/F22_-_Front_Load_Washer",
+    "scope": [
+      "Maytag front-load washer support; confirm exact model.",
+      "Assistance Maytag, lave-linge frontal ; vérifier le modèle.",
+      "دعم Maytag لغسالات التحميل الأمامي؛ تحقق من الطراز.",
+      "Soporte Maytag lavadora frontal; confirma modelo."
+    ],
+    "status": "reference-listed",
+    "reviewed": "2026-12-10",
+    "slug": "maytag-washer-f22"
+  }
+]
