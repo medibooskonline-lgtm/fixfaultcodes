@@ -1,12 +1,12 @@
 # Fault code audit
 
-654 public records. Structural and text audit across EN, FR, AR and ES. A reference listing does not establish a model-specific diagnosis. This is not a fresh manual review of every record.
+669 public records. Structural and text audit across EN, FR, AR and ES. A reference listing does not establish a model-specific diagnosis. This is not a fresh manual review of every record.
 
 ## Coverage
 
-AEG 28, Beko 2, Bosch 70, Carrier 7, Daikin 109, Electrolux 14, Frigidaire 5, GE 34, Haier 31, Hisense 2, Indesit 11, KitchenAid 5, LG 92, Maytag 33, Midea 39, Samsung 93, Siemens 47, Whirlpool 32
+AEG 28, Beko 2, Bosch 70, Carrier 7, Daikin 109, Electrolux 14, Frigidaire 5, GE 34, Gree 6, Haier 31, Hisense 2, Indesit 11, KitchenAid 5, LG 92, Maytag 33, Midea 39, OBD-II 5, Samsung 93, Siemens 47, Vaillant 4, Whirlpool 32
 
-ac 190, dishwasher 122, dryer 86, fridge 57, oven 15, washer 184
+ac 196, boiler 4, dishwasher 122, dryer 86, engine 5, fridge 57, oven 15, washer 184
 
 Coverage is particularly thin for Hisense, Beko, KitchenAid, Frigidaire and ovens. Counts include aliases. No codes added to inflate coverage.
 
@@ -802,3 +802,18 @@ Matches compare same-appliance English meanings plus editorial observation and c
 | [haier-ac-f28](https://www.haier.com/in/service-support/self-service/20160120_102612.shtml) | Compressor position protection | 3 | 2026-12-10 | — |
 | [hisense-washer-f01](https://dtc-aus-api.hisense.com/medias/manual-HWFY1014-UM.pdf?context=bWFzdGVyfG1hbnVhbHwyODg0MzM0fGFwcGxpY2F0aW9uL3BkZnxhRGxpTDJoa1lTODROems1TVRjMk1qazBORE13TDBoWFJsa3hNREUwTFZWTkxuQmtaZ3xmOGE0Y2U1MmExMDc5N2FhMjJhZDUyZGUzMjZhNDAxMjg3NjI5ZGZkOGJmZmQxMzUxZmMwOTAxZjZiYzZkODAz#page=2) | Water supply or filling fault | 46 | 2026-12-10 | — |
 | [hisense-washer-f03](https://dtc-aus-api.hisense.com/medias/manual-HWFY1014-UM.pdf?context=bWFzdGVyfG1hbnVhbHwyODg0MzM0fGFwcGxpY2F0aW9uL3BkZnxhRGxpTDJoa1lTODROems1TVRjMk1qazBORE13TDBoWFJsa3hNREUwTFZWTkxuQmtaZ3xmOGE0Y2U1MmExMDc5N2FhMjJhZDUyZGUzMjZhNDAxMjg3NjI5ZGZkOGJmZmQxMzUxZmMwOTAxZjZiYzZkODAz#page=2) | Water is not draining as expected. The code alone cannot identify a blockage or pump failure | 43 | 2026-12-10 | — |
+| [gree-ac-f1](https://www.greecomfort.com/faqs/) | Indoor ambient temperature sensor fault | 1 | 2026-12-13 | — |
+| [gree-ac-f2](https://www.greecomfort.com/faqs/) | Indoor coil temperature sensor fault | 1 | 2026-12-13 | — |
+| [gree-ac-f3](https://www.greecomfort.com/faqs/) | Outdoor ambient temperature sensor fault | 1 | 2026-12-13 | — |
+| [gree-ac-h3](https://www.greecomfort.com/faqs/) | Compressor overload protection | 1 | 2026-12-13 | — |
+| [gree-ac-h5](https://www.greecomfort.com/faqs/) | Inverter IPM protection | 1 | 2026-12-13 | — |
+| [gree-ac-h6](https://www.greecomfort.com/faqs/) | Indoor airflow fault | 1 | 2026-12-13 | — |
+| [vaillant-boiler-f22](https://www.vaillant.co.uk/service/boiler-fault-codes/) | Insufficient system water pressure | 1 | 2026-12-13 | — |
+| [vaillant-boiler-f28](https://www.vaillant.co.uk/service/boiler-fault-codes/) | Ignition failure | 1 | 2026-12-13 | — |
+| [vaillant-boiler-f29](https://www.vaillant.co.uk/service/boiler-fault-codes/) | Flame loss followed by unsuccessful reignition | 1 | 2026-12-13 | — |
+| [vaillant-boiler-f75](https://www.vaillant.co.uk/service/boiler-fault-codes/) | Insufficient pressure change at pump start | 1 | 2026-12-13 | — |
+| [obd-ii-engine-p0300](https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf) | Random or multiple cylinder misfire | 1 | 2026-12-13 | — |
+| [obd-ii-engine-p0301](https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf) | Cylinder 1 misfire | 1 | 2026-12-13 | — |
+| [obd-ii-engine-p0302](https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf) | Cylinder 2 misfire | 1 | 2026-12-13 | — |
+| [obd-ii-engine-p0303](https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf) | Cylinder 3 misfire | 1 | 2026-12-13 | — |
+| [obd-ii-engine-p0304](https://static.nhtsa.gov/odi/tsbs/2020/MC-10176607-9999.pdf) | Cylinder 4 misfire | 1 | 2026-12-13 | — |

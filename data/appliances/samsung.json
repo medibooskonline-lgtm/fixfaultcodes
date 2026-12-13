@@ -45,7 +45,46 @@
     ],
     "status": "reference-listed",
     "reviewed": "2026-12-10",
-    "slug": "samsung-washer-5e"
+    "slug": "samsung-washer-5e",
+    "aliases": [
+      "SE",
+      "5C",
+      "SC",
+      "nd",
+      "1 5C"
+    ],
+    "faultFamily": "samsung-washer-drainage",
+    "primaryCode": "5E",
+    "regions": [
+      "US",
+      "GB",
+      "Latin America"
+    ],
+    "modelFamilies": [],
+    "modelExceptions": [
+      "Confirm exact model and operating mode; regional lists are not universal.",
+      "Confirmer le modèle et le mode exacts ; les listes régionales ne sont pas universelles.",
+      "تحقق من الطراز ووضع التشغيل؛ القوائم الإقليمية ليست عامة.",
+      "Confirma el modelo y modo exactos; las listas regionales no son universales."
+    ],
+    "sources": [
+      {
+        "title": "Samsung US: nd, 5E, SE, 5C, SC, 1 5C",
+        "url": "https://www.samsung.com/us/support/troubleshoot/TSG10000997/"
+      },
+      {
+        "title": "Samsung UK: 5E / 5C",
+        "url": "https://www.samsung.com/uk/support/home-appliances/how-to-resolve-a-5e-or-5c-error-code-on-a-washing-machine/"
+      },
+      {
+        "title": "Samsung Latin America: 5C / 5E / SE / SC",
+        "url": "https://www.samsung.com/latin/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/"
+      }
+    ],
+    "lastVerified": "2026-12-13",
+    "lastUpdated": "2026-12-13",
+    "confidence": "manufacturer-reference",
+    "safetyLevel": "external-observation"
   },
   {
     "brand": "Samsung",
@@ -61,7 +100,46 @@
     ],
     "status": "reference-listed",
     "reviewed": "2026-12-10",
-    "slug": "samsung-washer-5c"
+    "slug": "samsung-washer-5c",
+    "aliases": [
+      "5E",
+      "SE",
+      "SC",
+      "nd",
+      "1 5C"
+    ],
+    "faultFamily": "samsung-washer-drainage",
+    "primaryCode": "5E",
+    "regions": [
+      "US",
+      "GB",
+      "Latin America"
+    ],
+    "modelFamilies": [],
+    "modelExceptions": [
+      "Confirm exact model and operating mode; regional lists are not universal.",
+      "Confirmer le modèle et le mode exacts ; les listes régionales ne sont pas universelles.",
+      "تحقق من الطراز ووضع التشغيل؛ القوائم الإقليمية ليست عامة.",
+      "Confirma el modelo y modo exactos; las listas regionales no son universales."
+    ],
+    "sources": [
+      {
+        "title": "Samsung US: nd, 5E, SE, 5C, SC, 1 5C",
+        "url": "https://www.samsung.com/us/support/troubleshoot/TSG10000997/"
+      },
+      {
+        "title": "Samsung UK: 5E / 5C",
+        "url": "https://www.samsung.com/uk/support/home-appliances/how-to-resolve-a-5e-or-5c-error-code-on-a-washing-machine/"
+      },
+      {
+        "title": "Samsung Latin America: 5C / 5E / SE / SC",
+        "url": "https://www.samsung.com/latin/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/"
+      }
+    ],
+    "lastVerified": "2026-12-13",
+    "lastUpdated": "2026-12-13",
+    "confidence": "manufacturer-reference",
+    "safetyLevel": "external-observation"
   },
   {
     "brand": "Samsung",
