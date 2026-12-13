@@ -1,0 +1,140 @@
+[
+  {
+    "brand": "Gree",
+    "category": "ac",
+    "code": "F1",
+    "slug": "gree-ac-f1",
+    "issue": "wave1-gree-ac-f1",
+    "meaning": [
+      "Indoor ambient temperature sensor fault",
+      "Défaut de sonde de température ambiante intérieure",
+      "خلل مستشعر حرارة الهواء الداخلي",
+      "Fallo del sensor de temperatura ambiente interior"
+    ],
+    "scope": [
+      "Gree Comfort FAQ; confirm exact indoor/outdoor model and regional manual.",
+      "FAQ Gree Comfort ; vérifier les modèles intérieur et extérieur et la notice régionale.",
+      "مرجع Gree Comfort؛ تحقق من طراز الوحدتين والدليل الإقليمي.",
+      "FAQ Gree Comfort; confirma los modelos interior y exterior y el manual regional."
+    ],
+    "source": "https://www.greecomfort.com/faqs/",
+    "status": "reference-listed",
+    "reviewed": "2026-12-13",
+    "wave1": true
+  },
+  {
+    "brand": "Gree",
+    "category": "ac",
+    "code": "F2",
+    "slug": "gree-ac-f2",
+    "issue": "wave1-gree-ac-f2",
+    "meaning": [
+      "Indoor coil temperature sensor fault",
+      "Défaut de sonde de température de batterie intérieure",
+      "خلل مستشعر حرارة المبادل الداخلي",
+      "Fallo del sensor de temperatura del serpentín interior"
+    ],
+    "scope": [
+      "Gree Comfort FAQ; confirm exact indoor/outdoor model and regional manual.",
+      "FAQ Gree Comfort ; vérifier les modèles intérieur et extérieur et la notice régionale.",
+      "مرجع Gree Comfort؛ تحقق من طراز الوحدتين والدليل الإقليمي.",
+      "FAQ Gree Comfort; confirma los modelos interior y exterior y el manual regional."
+    ],
+    "source": "https://www.greecomfort.com/faqs/",
+    "status": "reference-listed",
+    "reviewed": "2026-12-13",
+    "wave1": true
+  },
+  {
+    "brand": "Gree",
+    "category": "ac",
+    "code": "F3",
+    "slug": "gree-ac-f3",
+    "issue": "wave1-gree-ac-f3",
+    "meaning": [
+      "Outdoor ambient temperature sensor fault",
+      "Défaut de sonde de température extérieure",
+      "خلل مستشعر حرارة الهواء الخارجي",
+      "Fallo del sensor de temperatura ambiente exterior"
+    ],
+    "scope": [
+      "Gree Comfort FAQ; confirm exact indoor/outdoor model and regional manual.",
+      "FAQ Gree Comfort ; vérifier les modèles intérieur et extérieur et la notice régionale.",
+      "مرجع Gree Comfort؛ تحقق من طراز الوحدتين والدليل الإقليمي.",
+      "FAQ Gree Comfort; confirma los modelos interior y exterior y el manual regional."
+    ],
+    "source": "https://www.greecomfort.com/faqs/",
+    "status": "reference-listed",
+    "reviewed": "2026-12-13",
+    "wave1": true
+  },
+  {
+    "brand": "Gree",
+    "category": "ac",
+    "code": "H3",
+    "slug": "gree-ac-h3",
+    "issue": "wave1-gree-ac-h3",
+    "meaning": [
+      "Compressor overload protection",
+      "Protection contre la surcharge du compresseur",
+      "حماية من الحمل الزائد للضاغط",
+      "Protección por sobrecarga del compresor"
+    ],
+    "scope": [
+      "Gree Comfort FAQ; confirm exact indoor/outdoor model and regional manual.",
+      "FAQ Gree Comfort ; vérifier les modèles intérieur et extérieur et la notice régionale.",
+      "مرجع Gree Comfort؛ تحقق من طراز الوحدتين والدليل الإقليمي.",
+      "FAQ Gree Comfort; confirma los modelos interior y exterior y el manual regional."
+    ],
+    "source": "https://www.greecomfort.com/faqs/",
+    "status": "reference-listed",
+    "reviewed": "2026-12-13",
+    "wave1": true
+  },
+  {
+    "brand": "Gree",
+    "category": "ac",
+    "code": "H5",
+    "slug": "gree-ac-h5",
+    "issue": "wave1-gree-ac-h5",
+    "meaning": [
+      "Inverter IPM protection",
+      "Protection du module de puissance IPM",
+      "حماية وحدة القدرة IPM",
+      "Protección del módulo de potencia IPM"
+    ],
+    "scope": [
+      "Gree Comfort FAQ; confirm exact indoor/outdoor model and regional manual.",
+      "FAQ Gree Comfort ; vérifier les modèles intérieur et extérieur et la notice régionale.",
+      "مرجع Gree Comfort؛ تحقق من طراز الوحدتين والدليل الإقليمي.",
+      "FAQ Gree Comfort; confirma los modelos interior y exterior y el manual regional."
+    ],
+    "source": "https://www.greecomfort.com/faqs/",
+    "status": "reference-listed",
+    "reviewed": "2026-12-13",
+    "wave1": true
+  },
+  {
+    "brand": "Gree",
+    "category": "ac",
+    "code": "H6",
+    "slug": "gree-ac-h6",
+    "issue": "wave1-gree-ac-h6",
+    "meaning": [
+      "Indoor airflow fault",
+      "Défaut de circulation d’air intérieur",
+      "خلل تدفق الهواء الداخلي",
+      "Fallo de flujo de aire interior"
+    ],
+    "scope": [
+      "Gree Comfort FAQ; confirm exact indoor/outdoor model and regional manual.",
+      "FAQ Gree Comfort ; vérifier les modèles intérieur et extérieur et la notice régionale.",
+      "مرجع Gree Comfort؛ تحقق من طراز الوحدتين والدليل الإقليمي.",
+      "FAQ Gree Comfort; confirma los modelos interior y exterior y el manual regional."
+    ],
+    "source": "https://www.greecomfort.com/faqs/",
+    "status": "reference-listed",
+    "reviewed": "2026-12-13",
+    "wave1": true
+  }
+]
